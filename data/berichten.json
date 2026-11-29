@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-28T18:50:10.463Z",
+  "gegenereerdOp": "2026-11-29T00:27:41.662Z",
   "promptVersie": "2026-11-22-batch-tekst6000-kop-soort-tag-checklist-agendapunten",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -425,7 +425,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-28T18:50:10.463Z",
+      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
       "bronTitel": "Duels afgelast vanwege het weer ⚽️- UPDATE",
       "bronLengte": 1158,
       "checklist": {
@@ -441,7 +441,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "7586629841-v1",
@@ -463,7 +464,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-28T18:50:10.463Z",
+      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
       "bronTitel": "Stroomstoring in Krommenie",
       "bronLengte": 366,
       "rood": {
@@ -472,7 +473,8 @@
         "route": "regel",
         "reden": "Stroomstoring in Zaanstreek-Waterland",
         "label": "stroomstoring"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "d65f35f7c2-v1",
@@ -494,7 +496,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-28T18:50:10.463Z",
+      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
       "bronTitel": "Stroomstoring in Kwadijk",
       "bronLengte": 310,
       "rood": {
@@ -503,7 +505,8 @@
         "route": "regel",
         "reden": "Stroomstoring in Zaanstreek-Waterland",
         "label": "stroomstoring"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "ac00a0eef0-v1",
@@ -525,7 +528,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-11-28T10:11:44.844Z",
-      "gecontroleerdOp": "2026-11-28T18:50:10.463Z",
+      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
       "bronTitel": "Stroomstoring in Marken",
       "bronLengte": 336,
       "rood": {
@@ -557,7 +560,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-28T18:50:10.463Z",
+      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
       "bronTitel": "Rietbrand achter Vermaning Westzaan, brandstichting vermoed",
       "bronLengte": 845,
       "checklist": {
@@ -573,7 +576,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "065f632a73-v1",
@@ -595,7 +599,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-28T18:50:10.463Z",
+      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
       "bronTitel": "Accu opgeladen, tractor in brand",
       "bronLengte": 468,
       "checklist": {
@@ -611,7 +615,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "248b2a30c9-v1",
@@ -633,7 +638,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-28T18:50:10.463Z",
+      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
       "bronTitel": "‘Het liberalisme verdient beter’: VVD-koers onder vuur onder Zaanse aanvoering",
       "bronLengte": 3117,
       "checklist": {
@@ -649,7 +654,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "2cadb0660d-v1",
@@ -671,7 +677,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-28T18:50:10.463Z",
+      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
       "bronTitel": "De eerste schaatsmeters in het Twiske! 🎥",
       "bronLengte": 544,
       "checklist": {
@@ -687,7 +693,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "db65f8e5ad-v1",
@@ -709,7 +716,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-28T18:50:10.463Z",
+      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
       "bronTitel": "Vuurwerkpost onderschept in Wormerveer",
       "bronLengte": 1259,
       "checklist": {
@@ -725,7 +732,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "953011f0a4-v1",
@@ -747,7 +755,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-28T18:50:10.463Z",
+      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
       "bronTitel": "Vier centimeter ijs in Oostknollendam",
       "bronLengte": 747,
       "checklist": {
@@ -763,7 +771,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "e9a7d319e4-v1",
@@ -785,7 +794,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-28T18:50:10.463Z",
+      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
       "bronTitel": "Schiphol, poller en Zaanse Schans in de Week van De Orkaan 🎧",
       "bronLengte": 841,
       "checklist": {
@@ -801,7 +810,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "79009d07ba-v1",
@@ -823,7 +833,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-28T18:50:10.463Z",
+      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
       "bronTitel": "Weer raak op Kolkweg, bestuurder gewond naar ziekenhuis",
       "bronLengte": 827,
       "checklist": {
@@ -839,7 +849,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "ffd9ca220c-v1",
@@ -861,7 +872,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-11-28T10:11:44.844Z",
-      "gecontroleerdOp": "2026-11-28T18:50:10.463Z",
+      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
       "bronTitel": "Geluidsoverlast nieuwbouw Houthavenkade, bewoners van kastje naar muur gestuurd",
       "bronLengte": 3700,
       "checklist": {
@@ -900,7 +911,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-11-28T10:11:44.844Z",
-      "gecontroleerdOp": "2026-11-28T18:50:10.463Z",
+      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
       "bronTitel": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
       "bronLengte": 1303,
       "checklist": {
@@ -939,7 +950,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-11-28T10:11:44.844Z",
-      "gecontroleerdOp": "2026-11-28T18:50:10.463Z",
+      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
       "bronTitel": "Waarheen: trimloop, Boban Benjamin Braspenning, Franks & Maddogs 🎙",
       "bronLengte": 1325,
       "checklist": {
@@ -9713,9 +9724,6 @@
       ],
       "analyse": true,
       "alleenAgenda": true,
-      "agendaIds": [
-        "6157987fdf"
-      ],
       "tagVersie": 2
     },
     {
