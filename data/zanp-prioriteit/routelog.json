@@ -1,104 +1,113 @@
 {
-  "gegenereerdOp": "2026-11-29T08:37:46.823Z",
+  "gegenereerdOp": "2026-11-29T17:40:27.812Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 811,
-    "verhalen": 639,
-    "metMeerStukken": 86,
+    "stukken": 823,
+    "verhalen": 647,
+    "metMeerStukken": 87,
     "bijgesneden": 0,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 1,
+    "metRoute": 2,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 3
   },
   "verhalen": [
     {
-      "id": "n:https://www.deorkaan.nl/de-duinkaart-is-terug-vanaf-maart-2027-vrijwillige-bijdrage-voor-zaanse-schans/",
-      "kop": "De Duinkaart is terug! Vanaf maart 2027 ‘vrijwillige bijdrage’ voor Zaanse Schans",
+      "id": "n:https://www.deorkaan.nl/de-rietkraag-krijgt-gezondheidsprijs-ondanks-schimmel-en-slechte-lucht/",
+      "kop": "De Rietkraag krijgt gezondheidsprijs ondanks schimmel en slechte lucht",
       "meting": {
-        "stukken": 9,
-        "media": 2,
-        "mediaStukken": 6,
+        "stukken": 4,
+        "media": 1,
+        "mediaStukken": 4,
         "echo": 0,
-        "onafhankelijk": 4,
-        "dagen": 5,
-        "eerste": "2026-11-12T23:00:00.000Z",
-        "laatste": "2026-11-28T11:33:00.000Z"
+        "onafhankelijk": 1,
+        "dagen": 3,
+        "eerste": "2026-11-01T23:00:00.000Z",
+        "laatste": "2026-11-28T23:00:00.000Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 16 dagen met stukken op 5 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 27 dagen met stukken op 3 dagen en een nieuw stuk",
           "doel": null
         }
       ],
       "leden": [
         {
-          "k": "n:https://www.deorkaan.nl/de-duinkaart-is-terug-vanaf-maart-2027-vrijwillige-bijdrage-voor-zaanse-schans/",
+          "k": "n:https://www.deorkaan.nl/de-rietkraag-krijgt-gezondheidsprijs-ondanks-schimmel-en-slechte-lucht/",
           "bron": "DeOrkaan",
-          "datum": "2026-11-12T23:00:00.000Z",
+          "datum": "2026-11-01T23:00:00.000Z",
           "type": null,
-          "titel": "De Duinkaart is terug! Vanaf maart 2027 ‘vrijwillige bijdrage’ voor Z…"
+          "titel": "De Rietkraag krijgt gezondheidsprijs ondanks schimmel en slechte lucht"
         },
         {
-          "k": "n:https://www.deorkaan.nl/de-orkaan-in-2-minuten-13-november-%f0%9f%8e%a7/",
+          "k": "n:https://www.deorkaan.nl/drie-oostzaanse-wethouders-bij-radio-9/",
           "bron": "DeOrkaan",
-          "datum": "2026-11-12T23:00:00.000Z",
+          "datum": "2026-11-23T14:00:56.794Z",
           "type": null,
-          "titel": "De Orkaan in 2 minuten: 13 november 🎧"
+          "titel": "Drie Oostzaanse wethouders bij Radio 9 📻"
         },
         {
-          "k": "n:https://www.deorkaan.nl/wethouder-karst-onderworpen-aan-vragenvuur-over-zaanse-schans/",
+          "k": "n:https://www.deorkaan.nl/vvd-oostzaan-zet-vraagtekens-bij-fusieonderzoek-purmerend/",
           "bron": "DeOrkaan",
-          "datum": "2026-11-19T23:00:00.000Z",
+          "datum": "2026-11-23T23:00:00.000Z",
           "type": null,
-          "titel": "Wethouder Karst onderworpen aan vragenvuur over Zaanse Schans"
+          "titel": "VVD Oostzaan zet vraagtekens bij fusieonderzoek Purmerend"
         },
         {
-          "k": "n:https://www.deorkaan.nl/zaanse-schans-vrijwillige-bijdrage-werkt-eigenlijk-nergens-en-is-nooit-kostendekkend/",
+          "k": "n:https://www.deorkaan.nl/bestuurlijke-fusie-oostzaan-cda-tekent-niet-zomaar-bij-het-kruisje/",
           "bron": "DeOrkaan",
-          "datum": "2026-11-24T23:00:00.000Z",
+          "datum": "2026-11-28T23:00:00.000Z",
           "type": null,
-          "titel": "Zaanse Schans: vrijwillige bijdrage werkt eigenlijk nergens en is noo…"
-        },
+          "titel": "Bestuurlijke fusie Oostzaan; CDA tekent niet zomaar bij het kruisje"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/fototijdreis-guisweg-ter-hoogte-van-spoorwegovergang-zaandijk/",
+      "kop": "Fototijdreis: Guisweg ter hoogte van spoorwegovergang (Zaandijk)",
+      "meting": {
+        "stukken": 3,
+        "media": 1,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 1,
+        "dagen": 3,
+        "eerste": "2026-11-07T23:00:00.000Z",
+        "laatste": "2026-11-28T23:00:00.000Z"
+      },
+      "routes": [
         {
-          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547364.html",
-          "bron": "bekendmakingen",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "type": "uitkomst",
-          "titel": "Verordening vermakelijkhedenretributie Zaanse Schans 2026"
-        },
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 21 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
         {
-          "k": "n:https://www.deorkaan.nl/raad-kiest-voor-nieuwe-koers-zaanse-schans/",
+          "k": "n:https://www.deorkaan.nl/fototijdreis-guisweg-ter-hoogte-van-spoorwegovergang-zaandijk/",
           "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
+          "datum": "2026-11-07T23:00:00.000Z",
           "type": null,
-          "titel": "Zaanstad wil vrijwillige bijdragen voor Zaanse Schans"
+          "titel": "Fototijdreis: Guisweg ter hoogte van spoorwegovergang (Zaandijk)"
         },
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/b8de4ab0-799c-47ab-a539-bca0d23252a6",
-          "bron": "zaanstad-moties",
-          "datum": "2026-11-26T23:44:02.859Z",
-          "type": "uitkomst",
-          "titel": "Motie verworpen: vrijwillig blijft vrijwillig"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/c10b884e-a835-46d5-a7f4-824ffb421179",
-          "bron": "zaanstad-moties",
-          "datum": "2026-11-26T23:44:02.859Z",
-          "type": "uitkomst",
-          "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Sc…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/vermakelijkhedentaks-schans-ongewijzigd-ondanks-tekort",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-28T11:33:00.000Z",
+          "k": "n:https://www.deorkaan.nl/fototijdreis-militaireweg-krommenie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-21T23:00:00.000Z",
           "type": null,
-          "titel": "Vermakelijkhedentaks Schans ongewijzigd ondanks tekort"
+          "titel": "Fototijdreis: Militaireweg Krommenie"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fototijdreis-zuiderkerk-zaandam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-28T23:00:00.000Z",
+          "type": null,
+          "titel": "Fototijdreis: Zuiderkerk Zaandam"
         }
       ]
     },
@@ -363,6 +372,86 @@
           "datum": "2026-11-26T13:00:00.000Z",
           "type": null,
           "titel": "Nog geen aannemer voor bouw parkeergarage Peperstraat"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/de-duinkaart-is-terug-vanaf-maart-2027-vrijwillige-bijdrage-voor-zaanse-schans/",
+      "kop": "De Duinkaart is terug! Vanaf maart 2027 ‘vrijwillige bijdrage’ voor Zaanse Schans",
+      "meting": {
+        "stukken": 9,
+        "media": 2,
+        "mediaStukken": 6,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 5,
+        "eerste": "2026-11-12T23:00:00.000Z",
+        "laatste": "2026-11-28T11:33:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/de-duinkaart-is-terug-vanaf-maart-2027-vrijwillige-bijdrage-voor-zaanse-schans/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-12T23:00:00.000Z",
+          "type": null,
+          "titel": "De Duinkaart is terug! Vanaf maart 2027 ‘vrijwillige bijdrage’ voor Z…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/de-orkaan-in-2-minuten-13-november-%f0%9f%8e%a7/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-12T23:00:00.000Z",
+          "type": null,
+          "titel": "De Orkaan in 2 minuten: 13 november 🎧"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/wethouder-karst-onderworpen-aan-vragenvuur-over-zaanse-schans/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-19T23:00:00.000Z",
+          "type": null,
+          "titel": "Wethouder Karst onderworpen aan vragenvuur over Zaanse Schans"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaanse-schans-vrijwillige-bijdrage-werkt-eigenlijk-nergens-en-is-nooit-kostendekkend/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanse Schans: vrijwillige bijdrage werkt eigenlijk nergens en is noo…"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547364.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": "uitkomst",
+          "titel": "Verordening vermakelijkhedenretributie Zaanse Schans 2026"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/raad-kiest-voor-nieuwe-koers-zaanse-schans/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad wil vrijwillige bijdragen voor Zaanse Schans"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/b8de4ab0-799c-47ab-a539-bca0d23252a6",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-26T23:44:02.859Z",
+          "type": "uitkomst",
+          "titel": "Motie verworpen: vrijwillig blijft vrijwillig"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/c10b884e-a835-46d5-a7f4-824ffb421179",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-26T23:44:02.859Z",
+          "type": "uitkomst",
+          "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Sc…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/vermakelijkhedentaks-schans-ongewijzigd-ondanks-tekort",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-28T11:33:00.000Z",
+          "type": null,
+          "titel": "Vermakelijkhedentaks Schans ongewijzigd ondanks tekort"
         }
       ]
     },
@@ -671,6 +760,44 @@
           "datum": "2026-11-26T08:39:00.000Z",
           "type": null,
           "titel": "Edith en Roy uit Zaandam schrijven boek over hun plotseling overleden…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a639c4a4-62ad-4be1-b4de-b527055da407",
+      "kop": "Verzoek om beroep in te stellen tegen het Luchthavenverkeerbesluit Schiphol (LVB)",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-24T23:00:00.000Z",
+        "laatste": "2026-11-29T15:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a639c4a4-62ad-4be1-b4de-b527055da407",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": "overig",
+          "titel": "Verzoek om beroep in te stellen tegen het Luchthavenverkeerbesluit Sc…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaanstad-tegen-schiphol-plannen-stop-nachtvluchten/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad tegen Schiphol-plannen: stop nachtvluchten"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/zaanstad-wil-nog-steeds-van-nachtvluchten-schiphol-af",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-29T15:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad wil nog steeds van nachtvluchten Schiphol af"
         }
       ]
     },
