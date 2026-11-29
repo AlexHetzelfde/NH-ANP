@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-29T17:40:27.812Z",
+  "gegenereerdOp": "2026-11-29T23:58:16.771Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,20 +10,20 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 9,
-      "lokaal": 8,
-      "opgehaald": 1,
+      "werklijst": 2,
+      "lokaal": 2,
+      "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 6,
-    "vergeten": 3,
-    "tekstenOpgeruimd": 0,
+    "bewijsNieuw": 0,
+    "vergeten": 12,
+    "tekstenOpgeruimd": 1,
     "tekstDekkingPct": 100,
-    "stukken": 769,
+    "stukken": 759,
     "bewijsStukken": 122,
-    "kandidaten": 26,
-    "metAnker": 26,
+    "kandidaten": 17,
+    "metAnker": 17,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,14 +38,14 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 823,
-      "verhalen": 647,
-      "metMeerStukken": 87,
+      "stukken": 812,
+      "verhalen": 642,
+      "metMeerStukken": 86,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 24,
+      "aiGevraagd": 23,
       "aiBanden": 0,
-      "metRoute": 2,
+      "metRoute": 0,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 3
@@ -53,47 +53,11 @@
   },
   "top": [
     {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-11-27-799f83",
-      "soort": "nieuws",
-      "kop": "Stroomstoring in Middenbeemster",
-      "S": 0.21,
-      "Sa": 0.21,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.73,
-      "Kp": 0.56,
-      "n": 2,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "middenbemster",
-        "churchillpark",
-        "randwijklan",
-        "rijperweg"
-      ],
-      "bewijs": [
-        {
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-26T11:44:00.000Z",
-          "c": 0.88,
-          "plek": "kop",
-          "titel": "Stroomstoring in De Rijp, Den Ilp, Jisp, Middenbeemster, Oost-Graftdijk, Oostknollendam, Purmerland, Spijkerboor, Starnmeer, Westbeemster, W"
-        },
-        {
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-26T11:44:00.000Z",
-          "c": 0.88,
-          "plek": "kop",
-          "titel": "Stroomstoring in Amsterdam, Beets, Broek in Waterland, De Rijp, Den Ilp, Ilpendam, Jisp, Landsmeer, Middenbeemster, Monnickendam, Noordbeems"
-        }
-      ]
-    },
-    {
       "key": "a:aea0d9f918",
       "soort": "agenda",
       "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
-      "S": 0.16,
-      "Sa": 0.16,
+      "S": 0.15,
+      "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.17,
@@ -130,42 +94,6 @@
       ]
     },
     {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/4b6ce4b9-f340-42c8-93c2-ac43599b2f3f",
-      "soort": "nieuws",
-      "kop": "Motie verworpen: Kies voor leefbaarheid en daarom tegen erfgoedstatus schootsvelden",
-      "S": 0.13,
-      "Sa": 0.13,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.38,
-      "Kp": 0.13,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "erfgoedstatus",
-        "schotsveld",
-        "icomos",
-        "luengo",
-        "lefbarheid",
-        "kies",
-        "stelling",
-        "unesco",
-        "casper",
-        "davelar",
-        "26m95"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "c": 0.32,
-          "plek": "tekst",
-          "titel": "Hoogspanning Assendelft: raad unaniem tegen, verdeeld over aanpak"
-        }
-      ]
-    },
-    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/573416a1-18c7-4f14-b178-98a9d74249a6",
       "soort": "nieuws",
       "kop": "Het laatste nieuws uit Zaanstad / 27 november 2026",
@@ -173,7 +101,7 @@
       "Sa": 0.1,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.66,
+      "K": 0.65,
       "Kp": 0.36,
       "n": 1,
       "dagen": 1,
@@ -370,30 +298,6 @@
       ]
     },
     {
-      "key": "a:93b5ea70bf",
-      "soort": "agenda",
-      "kop": "Mini-conferentie Nieuwe Normen, Oude Inzichten",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "inzicht",
-        "conferenti",
-        "mini",
-        "landgoederij",
-        "camminghalan",
-        "bunnik",
-        "norm"
-      ],
-      "bewijs": []
-    },
-    {
       "key": "a:07b798f88b",
       "soort": "agenda",
       "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
@@ -508,137 +412,6 @@
         "havenburt",
         "norderwerfstrat",
         "mark"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/c757efec-bc55-40d1-a12f-b789f8cb0df3",
-      "soort": "nieuws",
-      "kop": "Motie verworpen: Regie met een duidelijke grens geen voldongen feiten in de Assendelverpolder",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.47,
-      "Kp": 0.15,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "assendelverpolder",
-        "regie",
-        "voldong"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Onderzoeksresultaten_behoud_van_ruimte_voor_bedrijven_in_Noord_Holland",
-      "soort": "nieuws",
-      "kop": "Onderzoeksresultaten behoud van ruimte voor bedrijven in Noord-Holland",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.23,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "onderzoeksresultat",
-        "behoud",
-        "bedrijv",
-        "omgezet",
-        "terechtkun",
-        "verouderd",
-        "opknap"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Heel_Noord_Holland_gaat_weer_schaatsen",
-      "soort": "nieuws",
-      "kop": "Heel Noord-Holland gaat weer schaatsen",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.15,
-      "Kp": 0.15,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "schats",
-        "ijsban"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-27-df5260",
-      "soort": "nieuws",
-      "kop": "Stroomstoring in Zaandam",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.56,
-      "Kp": 0.44,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kanonnenlod",
-        "slaghoedj",
-        "hemkad",
-        "hulz"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Werkzaamheden_N247_bij_gemaal_Katwoude",
-      "soort": "nieuws",
-      "kop": "Werkzaamheden N247 bij gemaal Katwoude",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.53,
-      "Kp": 0.34,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "katwoud",
-        "gemal",
-        "n247"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Provincie_Noord_Holland_blijft_werken_aan_minder_grondstoffengebruik",
-      "soort": "nieuws",
-      "kop": "Provincie Noord-Holland blijft werken aan minder grondstoffengebruik",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.32,
-      "Kp": 0.15,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "grondstoffengebruik",
-        "vortgangsrapportag",
-        "metal",
-        "zalberg",
-        "monitor",
-        "circulair",
-        "economi",
-        "voruitgang",
-        "transiti",
-        "phoenix"
       ],
       "bewijs": []
     },
@@ -758,208 +531,6 @@
     "aiPerVerzoek": 6
   },
   "dagen": {
-    "2026-11-16": {
-      "n:https://www.deorkaan.nl/begroting-verzet-krommeniedijk-en-sprookje-in-de-week-van-de-orkaan-%f0%9f%8e%99/": {
-        "kop": "Begroting, verzet Krommeniedijk en sprookje in De Week van De Orkaan 🎙",
-        "S": 0.27,
-        "route": "aanhoudend",
-        "K": 0.64,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:a0100eb92c": {
-        "kop": "Molens openen deuren ter ere van 80 jaar UNESCO",
-        "S": 0.15,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:a931345543": {
-        "kop": "Recital met Vincent Kusters en Reinhild Mees",
-        "S": 0.1,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:ce4ae67b87": {
-        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-        "S": 0.08,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:4b9ea65ea4": {
-        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-        "S": 0.08,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:df64e6f44d": {
-        "kop": "Zaanstad Beraad",
-        "S": 0.07,
-        "route": "aanhoudend",
-        "K": 0.14,
-        "n": 2,
-        "bronnen": 1
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-530067.html": {
-        "kop": "Melding graven bodem - Nabij Dorpsstraat 742 Assendelft , 34 meter richting noorden",
-        "S": 0.05,
-        "route": "aanhoudend",
-        "K": 0.17,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:4e43e184bd": {
-        "kop": "Raadsvergadering",
-        "S": 0.04,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:e26813c04c": {
-        "kop": "Geweigerde huisvestingsvergunning Klipperstraat 37 te Zaandam - Microsoft Teams",
-        "S": 0.03,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:54bf0d34fe": {
-        "kop": "Verkeersbesluit plaatsen laadpaal voor elektrische auto's locatie Kaaikhof te Assendelft",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:7f80a7d896": {
-        "kop": "Webinar ‘De wooncoöperatie’",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:d687f6b7ef": {
-        "kop": "Bestuurlijke boete kamerverhuur Klipperstraat 37 te Zaandam - Microsoft Teams",
-        "S": 0,
-        "route": "geen",
-        "K": 0.15,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:e92c9914b6": {
-        "kop": "Zaanstad Beraad",
-        "S": 0,
-        "route": "geen",
-        "K": 0.13,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:63d1539b24": {
-        "kop": "Dag van de Mantelzorg",
-        "S": 0,
-        "route": "geen",
-        "K": 0.2,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:e41b9aa2a8": {
-        "kop": "Kelapa Muda: Kinderen van de Molukken",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:a1d48a4237": {
-        "kop": "Besluit tot invordering last onder dwangsom illegale woningsplitsing De Weer 23 Zaandam",
-        "S": 0,
-        "route": "geen",
-        "K": 0.15,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:85028be697": {
-        "kop": "Regionale Raadsledenbijeenkomst",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:0a13415ebf": {
-        "kop": "Pokertoernooi in de Pelikaan",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:f6354ef2ca": {
-        "kop": "Nationaal Congres Bodemdaling",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:3acacdce09": {
-        "kop": "lunchwebinar: dilemma’s voorleggen aan inwoners",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:37e36d019e": {
-        "kop": "Zaanstad Beraad",
-        "S": 0,
-        "route": "geen",
-        "K": 0.25,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:cabf81de91": {
-        "kop": "Zaans & Reüniek De Waakzaamheid: Hans & Candy Dulfer",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:822c3f1bd8": {
-        "kop": "Werkbezoek: Werkom",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:daf1d6b222": {
-        "kop": "Coverband Back Noise",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:e05ce9e961": {
-        "kop": "De Fabriek: Laatbloeier met High Tea",
-        "S": 0,
-        "route": "geen",
-        "K": 0.1,
-        "n": 0,
-        "bronnen": 0
-      }
-    },
     "2026-11-17": {
       "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/593d6a59-4139-4b53-b3f6-9f52ba69d796": {
         "kop": "Implementatie nieuw metronetwerk en maatregelen",
@@ -3582,6 +3153,144 @@
         "S": 0,
         "route": "geen",
         "K": 0.81,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-11-30": {
+      "a:aea0d9f918": {
+        "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
+        "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0.17,
+        "n": 3,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/573416a1-18c7-4f14-b178-98a9d74249a6": {
+        "kop": "Het laatste nieuws uit Zaanstad / 27 november 2026",
+        "S": 0.1,
+        "route": "aanhoudend",
+        "K": 0.65,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:860bf35798": {
+        "kop": "Tegen verkeersbesluit 10407261 plaatsen laadpaal locatie Saendelverlaan Assendelft",
+        "S": 0.07,
+        "route": "aanhoudend",
+        "K": 0.31,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:e38b5e1899": {
+        "kop": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam",
+        "S": 0.06,
+        "route": "aanhoudend",
+        "K": 0.16,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:13de5744fa": {
+        "kop": "Afwijzing verzoek tot handhaving verwijderen laadpaal Leverkruidweg t.h.v. Fluitekruidweg 1.",
+        "S": 0.05,
+        "route": "aanhoudend",
+        "K": 0.16,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-553094.html": {
+        "kop": "Melding graven bodem - Nabij Zeemansstraat 79 Zaandam , 4 meter richting noordoosten",
+        "S": 0.05,
+        "route": "aanhoudend",
+        "K": 0.32,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:4b9ea65ea4": {
+        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
+        "S": 0.02,
+        "route": "aanhoudend",
+        "K": 0,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:17ea10e19c": {
+        "kop": "Invordering dwangsom m.b.t. locatie Kopermolenstraat 44 te Zaandam",
+        "S": 0.02,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:07b798f88b": {
+        "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
+        "S": 0,
+        "route": "geen",
+        "K": 0.48,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:e694b9a1f5": {
+        "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-28-2d23d7": {
+        "kop": "Stroomstoring in Zaandam",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-28-77117f": {
+        "kop": "Stroomstoring in Krommenie",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/kwadijk-2026-11-28-810713": {
+        "kop": "Stroomstoring in Kwadijk",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/marken-2026-11-28-ca55c5": {
+        "kop": "Stroomstoring in Marken",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/8b6a3981-4b54-450e-a1af-d02e113b7354": {
+        "kop": "Felicitatie aan raadsleden",
+        "S": 0,
+        "route": "geen",
+        "K": 0.33,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/bb6067e2-889a-4003-b331-137ba60cc98b": {
+        "kop": "Urgent: Afschrift handhavingsverzoek & SBR-meetrapport trillingsoverlast elektrische bussen Whitestraat Krommenie",
+        "S": 0,
+        "route": "geen",
+        "K": 0.81,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-553106.html": {
+        "kop": "Melding graven bodem - Nabij Jacob Israël de Haanstr 33 Zaandam , 17 meter richting zuidwesten",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
         "n": 0,
         "bronnen": 0
       }
