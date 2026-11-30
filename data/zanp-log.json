@@ -1,185 +1,7 @@
 {
-  "gegenereerdOp": "2026-11-30T07:56:07.435Z",
+  "gegenereerdOp": "2026-11-30T21:14:05.885Z",
   "uitleg": "Per run per onderdeel: tellers (optellend), waarden (meting van die run), voorbeelden en regels. De laatste 24 runs hebben voorbeelden en regels; 'dagen' telt de tellers per dag op.",
   "runs": [
-    {
-      "tijd": "2026-11-24T12:00:45.965Z",
-      "duurMs": 21873,
-      "onderdelen": {
-        "spelling": {
-          "tellers": {},
-          "waarden": {}
-        },
-        "bronnen": {
-          "tellers": {
-            "gescrapet": 9,
-            "fout": 0,
-            "leegZonderFout": 3
-          },
-          "waarden": {
-            "leegZonderFoutLijst": [
-              "zaanstad-moties",
-              "zaanstad-schriftelijke-vragen",
-              "zaanstad-camera"
-            ]
-          }
-        },
-        "tekst": {
-          "tellers": {
-            "aangeboden": 2,
-            "geschreven": 2,
-            "teOudOvergeslagen": 0,
-            "leegOvergeslagen": 0,
-            "rommelRegelsWeg": 0,
-            "alineasHerleid": 0,
-            "titelHerhalingWeg": 2,
-            "methode-lijst": 2,
-            "oudeBestandenOvergezet": 0,
-            "dagbestandenVerwijderd": 0,
-            "bytesVerwijderd": 0
-          },
-          "waarden": {
-            "oudsteDagbestand": "2026-11-10",
-            "dekkingPct": 100,
-            "berichtenZonderTekst": 0,
-            "dekkingPerBron": {
-              "stroomstoringkaart": {
-                "berichten": 46,
-                "metTekst": 46,
-                "pct": 100,
-                "gemTekens": 306
-              },
-              "DeOrkaan": {
-                "berichten": 140,
-                "metTekst": 140,
-                "pct": 100,
-                "gemTekens": 2623
-              },
-              "zaanstad-schriftelijke-vragen": {
-                "berichten": 5,
-                "metTekst": 5,
-                "pct": 100,
-                "gemTekens": 8437
-              },
-              "nh-actueel": {
-                "berichten": 24,
-                "metTekst": 24,
-                "pct": 100,
-                "gemTekens": 2868
-              },
-              "ibabs-collegeberichten": {
-                "berichten": 19,
-                "metTekst": 19,
-                "pct": 100,
-                "gemTekens": 6191
-              },
-              "bekendmakingen": {
-                "berichten": 14,
-                "metTekst": 14,
-                "pct": 100,
-                "gemTekens": 850
-              },
-              "vervoerregio-overzichten": {
-                "berichten": 4,
-                "metTekst": 4,
-                "pct": 100,
-                "gemTekens": 6985
-              },
-              "ibabs-ingekomen-stukken": {
-                "berichten": 17,
-                "metTekst": 17,
-                "pct": 100,
-                "gemTekens": 5370
-              },
-              "zaanstad-moties": {
-                "berichten": 43,
-                "metTekst": 43,
-                "pct": 100,
-                "gemTekens": 1054
-              },
-              "vervoerregio-persberichten": {
-                "berichten": 1,
-                "metTekst": 1,
-                "pct": 100,
-                "gemTekens": 194
-              },
-              "wetenregelgeving": {
-                "berichten": 1,
-                "metTekst": 1,
-                "pct": 100,
-                "gemTekens": 2965
-              },
-              "zaanstad-ted": {
-                "berichten": 1,
-                "metTekst": 1,
-                "pct": 100,
-                "gemTekens": 61
-              },
-              "zaansche-molen": {
-                "berichten": 1,
-                "metTekst": 1,
-                "pct": 100,
-                "gemTekens": 1620
-              },
-              "rechtspraak-noord-holland": {
-                "berichten": 1,
-                "metTekst": 1,
-                "pct": 100,
-                "gemTekens": 6002
-              }
-            }
-          }
-        },
-        "jubileum": {
-          "tellers": {
-            "nieuwsRood": 0,
-            "agendaRood": 0,
-            "uitgesloten": 0,
-            "alRoodDoorPrioriteit": 0
-          },
-          "waarden": {}
-        },
-        "bronRood": {
-          "tellers": {
-            "rood": 2,
-            "alRood": 47
-          },
-          "waarden": {}
-        },
-        "dossiers": {
-          "tellers": {
-            "stubsNieuw": 1,
-            "stubsVerlopen": 0,
-            "aiControles": 0,
-            "aiJa": 0,
-            "aiNee": 0,
-            "aiFout": 0,
-            "nieuweDossiers": 0,
-            "itemsToegevoegd": 0,
-            "dossiersVerlopen": 0
-          },
-          "waarden": {
-            "kandidatenDezeRun": [],
-            "stubsTotaal": 413,
-            "verhalen": 382,
-            "kandidaten": 0,
-            "dossiersActief": 0,
-            "modus": "log",
-            "dossiers": []
-          }
-        },
-        "run": {
-          "tellers": {},
-          "waarden": {
-            "berichten": 331,
-            "agendaItems": 129,
-            "aiVerzoeken": 1,
-            "geminiDagGebruikt": "11/80",
-            "duurSeconden": 22
-          }
-        }
-      }
-    },
     {
       "tijd": "2026-11-24T13:01:01.107Z",
       "duurMs": 124493,
@@ -11618,11 +11440,7 @@
             "gecontroleerd": 1,
             "ok": 1
           },
-          "waarden": {},
-          "voorbeelden": [],
-          "regels": [
-            "Nederlands woordenboek geladen."
-          ]
+          "waarden": {}
         },
         "ai": {
           "tellers": {},
@@ -11653,11 +11471,7 @@
               "gemini-flash-latest": 0,
               "gemini-3.6-flash": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": [
-            "Google kent 49 modellen; Flash/Pro: gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-pro, gemini-3-flash-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.6-flash, gemini-3.…"
-          ]
+          }
         },
         "bronnen": {
           "tellers": {
@@ -11672,9 +11486,7 @@
               "zaanstad-schriftelijke-vragen",
               "zaanstad-camera"
             ]
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "tekst": {
           "tellers": {
@@ -11757,48 +11569,7 @@
                 "gemTekens": 1070
               }
             }
-          },
-          "voorbeelden": [
-            {
-              "bron": "stroomstoringkaart",
-              "methode": "lijst",
-              "kop": "Stroomstoring in Volendam",
-              "tekensVoor": 410,
-              "tekensNa": 383,
-              "alineas": 1,
-              "rommelRegelsWeg": 0,
-              "alineasHerleid": false,
-              "begin": "De storing begon op 26 november 2026 om 08:21. Ongeveer 300 huishoudens zijn zonder stroom. Netbeheerder: Liander. Soort: gepland onderhoud, aangekondigd door de netbeheerder. Oorzaak: Geplande werkzaamheden. Postcodes: ",
-              "eind": "er, de Damcoogh, De Hemmes en 2 andere straten in die buurt. Bron: Stroomstoringkaart, met gegevens van de netbeheerder."
-            },
-            {
-              "bron": "DeOrkaan",
-              "methode": "run",
-              "kop": "Groot onderhoud Rooswijk twintig weken vertraagd: pas in april 2028 klaar 📸",
-              "tekensVoor": 4304,
-              "tekensNa": 4312,
-              "alineas": 9,
-              "rommelRegelsWeg": 0,
-              "alineasHerleid": true,
-              "begin": "De grootschalige herinrichting van Rooswijk in Zaandijk heeft in negen maanden tijd al zo’n twintig weken vertraging opgelopen. Dat laat de gemeente Zaanstad weten na vragen van De Orkaan. De oplevering van het miljoenen",
-              "eind": "nze vragen door Zaanstad en het Orkaan-archief. De foto’s werden gisteren, 25 november 2026, gemaakt door Rens Kamminga."
-            },
-            {
-              "bron": "nh-actueel",
-              "methode": "run",
-              "kop": "Schoorldammerbrug bij Warmenhuizen meerdere dagen afgesloten wegens onderhoud",
-              "tekensVoor": 2280,
-              "tekensNa": 2068,
-              "alineas": 4,
-              "rommelRegelsWeg": 2,
-              "alineasHerleid": true,
-              "begin": "De Schoorldammerbrug aan de Kanaalweg (N504) in Warmenhuizen is in december 3 dagen gesloten voor autoverkeer wegens onderhoud. De brug is dicht op dinsdag 1 december van 7.00 uur tot 19.00 uur en van donderdag 10 decemb",
-              "eind": "800 0200 600 (gratis) of servicepunt@noord-holland.nl. Of kijk op de regionale Facebook-pagina van Alkmaar en omstreken."
-            }
-          ],
-          "regels": [
-            "Dekking volledige tekst: 296/296 berichten (100%)."
-          ]
+          }
         },
         "jubileum": {
           "tellers": {
@@ -11807,20 +11578,14 @@
             "uitgesloten": 0,
             "alRoodDoorPrioriteit": 0
           },
-          "waarden": {},
-          "voorbeelden": [],
-          "regels": []
+          "waarden": {}
         },
         "bronRood": {
           "tellers": {
             "rood": 1,
             "alRood": 56
           },
-          "waarden": {},
-          "voorbeelden": [],
-          "regels": [
-            "ROOD (stroomstoringkaart): Stroomstoring in Volendam (Stroomstoring in Zaanstreek-Waterland)"
-          ]
+          "waarden": {}
         },
         "samengesteld": {
           "tellers": {},
@@ -11839,9 +11604,7 @@
               "uitgesteld": 2,
               "geenAI": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "besluitenlijst": {
           "tellers": {},
@@ -11858,9 +11621,7 @@
               "klaar": 0,
               "fouten": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "verslag": {
           "tellers": {},
@@ -11878,9 +11639,7 @@
               "klaar": 0,
               "fouten": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "dossiers": {
           "tellers": {
@@ -11902,9 +11661,7 @@
             "dossiersActief": 0,
             "modus": "log",
             "dossiers": []
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "run": {
           "tellers": {},
@@ -11914,9 +11671,7 @@
             "aiVerzoeken": 3,
             "geminiDagGebruikt": "3/80",
             "duurSeconden": 29
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         }
       }
     },
@@ -19306,6 +19061,410 @@
           "regels": []
         }
       }
+    },
+    {
+      "tijd": "2026-11-30T21:14:05.885Z",
+      "duurMs": 71976,
+      "onderdelen": {
+        "spelling": {
+          "tellers": {},
+          "waarden": {},
+          "voorbeelden": [],
+          "regels": [
+            "Nederlands woordenboek geladen."
+          ]
+        },
+        "bronnen": {
+          "tellers": {
+            "gescrapet": 9,
+            "fout": 0,
+            "leegZonderFout": 1
+          },
+          "waarden": {
+            "leegZonderFoutLijst": [
+              "zaanstad-camera"
+            ]
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "ai": {
+          "tellers": {
+            "fout-http-401": 23
+          },
+          "waarden": {
+            "perModelVandaag": {
+              "gemini-flash-lite-latest": 0,
+              "gemini-3.1-flash-lite": 0,
+              "gemini-2.5-flash-lite": 0,
+              "gemini-flash-latest": 0,
+              "gemini-3.6-flash": 0,
+              "gemini-3-flash-preview": 0,
+              "gemini-3-flash": 0
+            }
+          },
+          "voorbeelden": [
+            {
+              "bron": "nh-actueel",
+              "kop": "Onderhoud busbaan Nieuw-Vennep loopt door tot 14 december",
+              "modus": "volledig",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "nh-actueel",
+              "kop": "Fietstunnel N201 Hoofddorp gesloten voor onderhoud",
+              "modus": "volledig",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "Zaanse Olifantenpaadjes XXX: Wibautstraat, Zaandam",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "In het land der blonde duinen… (Piggelmee in Krommenie)",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "Wonen op het Hembrugterrein? Tjebbe vraagt ’t 🎥",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "De Orkaan in 2 minuten: 30 november 🎧",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "Kaartje via PostNL bezorgen? Zelf brengen is sneller",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "Diamonds are not forever: Bye Bye DDI 🎥",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            }
+          ],
+          "regels": [
+            "23x http-401: HTTP 401: API key not valid. Please pass a valid API key. (bronnen: nh-actueel, DeOrkaan, vervoerregio-overzichten, zaanstad-moties, zaanstad-schriftelijke-vragen)"
+          ]
+        },
+        "tekst": {
+          "tellers": {
+            "aangeboden": 21,
+            "geschreven": 21,
+            "teOudOvergeslagen": 0,
+            "leegOvergeslagen": 0,
+            "rommelRegelsWeg": 4,
+            "alineasHerleid": 10,
+            "titelHerhalingWeg": 1,
+            "methode-lijst": 9,
+            "methode-run": 10,
+            "methode-artikel": 2,
+            "oudeBestandenOvergezet": 0,
+            "dagbestandenVerwijderd": 0,
+            "bytesVerwijderd": 0
+          },
+          "waarden": {
+            "oudsteDagbestand": "2026-11-16",
+            "dekkingPct": 100,
+            "berichtenZonderTekst": 0,
+            "dekkingPerBron": {
+              "zaanstad-schriftelijke-vragen": {
+                "berichten": 5,
+                "metTekst": 5,
+                "pct": 100,
+                "gemTekens": 8067
+              },
+              "zaanstad-moties": {
+                "berichten": 16,
+                "metTekst": 16,
+                "pct": 100,
+                "gemTekens": 1055
+              },
+              "stroomstoringkaart": {
+                "berichten": 67,
+                "metTekst": 67,
+                "pct": 100,
+                "gemTekens": 323
+              },
+              "nh-actueel": {
+                "berichten": 34,
+                "metTekst": 34,
+                "pct": 100,
+                "gemTekens": 2933
+              },
+              "DeOrkaan": {
+                "berichten": 171,
+                "metTekst": 171,
+                "pct": 100,
+                "gemTekens": 2501
+              },
+              "vervoerregio-overzichten": {
+                "berichten": 5,
+                "metTekst": 5,
+                "pct": 100,
+                "gemTekens": 4564
+              },
+              "ibabs-ingekomen-stukken": {
+                "berichten": 19,
+                "metTekst": 19,
+                "pct": 100,
+                "gemTekens": 5332
+              },
+              "bekendmakingen": {
+                "berichten": 22,
+                "metTekst": 22,
+                "pct": 100,
+                "gemTekens": 6148
+              },
+              "omgevingsdienstnoordzeekanaal": {
+                "berichten": 3,
+                "metTekst": 3,
+                "pct": 100,
+                "gemTekens": 2005
+              },
+              "ibabs-collegeberichten": {
+                "berichten": 16,
+                "metTekst": 16,
+                "pct": 100,
+                "gemTekens": 6010
+              }
+            }
+          },
+          "voorbeelden": [
+            {
+              "bron": "zaanstad-schriftelijke-vragen",
+              "methode": "lijst",
+              "kop": "Schriftelijke vragen: Artikel 51 vragen DZ-Forum inzake verbrakking",
+              "tekensVoor": 6099,
+              "tekensNa": 6110,
+              "alineas": 13,
+              "rommelRegelsWeg": 0,
+              "alineasHerleid": true,
+              "begin": "Schriftelijke vragen van Jahn, Ingrid, Kerkhoven, Jos (DZ, Forum voor democratie) aan het college. Onderwerp: Artikel 51 vragen DZ-Forum inzake verbrakking. Nummer: 1041. Datum vraag: 30-11-2026.\n\nBijlage \"Artikel 51 vra",
+              "eind": "er: Julië4e Rot Stadhuisplein 100 Inschr.nr. KvK 34188099 te Zaandam Email: j.rot@democra(schzaanstad.nl 1506 MZ Zaandam"
+            },
+            {
+              "bron": "zaanstad-moties",
+              "methode": "lijst",
+              "kop": "Motie verworpen: vrijwillig blijft vrijwillig",
+              "tekensVoor": 1135,
+              "tekensNa": 1134,
+              "alineas": 1,
+              "rommelRegelsWeg": 0,
+              "alineasHerleid": false,
+              "begin": "Motie 26M99 vrijwillig blijft vrijwillig. Ingediend door Kerkhoven, Jos (DZ). Uitslag: verworpen met 22% voor. Voor: Democratisch Zaanstad (2), Forum voor Democratie (3), PVV (3). Tegen: CDA (1), D66 (3), DENK (2), Lokaa",
+              "eind": "een voorstellen te doen voor onttrekking aan de openbaarheid, verplicht ticket of een andere verplichte toegangsheffing;"
+            },
+            {
+              "bron": "stroomstoringkaart",
+              "methode": "lijst",
+              "kop": "Stroomstoring in Middenbeemster",
+              "tekensVoor": 331,
+              "tekensNa": 298,
+              "alineas": 1,
+              "rommelRegelsWeg": 0,
+              "alineasHerleid": false,
+              "begin": "De storing begon op 30 november 2026 om 18:53. Ongeveer 25 huishoudens zijn zonder stroom. Netbeheerder: Liander. Soort: onvoorziene storing. Oorzaak: Een spontane storing in het net. Postcodes: 1462. Het gaat om de H.M.",
+              "eind": " net. Postcodes: 1462. Het gaat om de H.M. Van Randwijklaan. Bron: Stroomstoringkaart, met gegevens van de netbeheerder."
+            },
+            {
+              "bron": "nh-actueel",
+              "methode": "run",
+              "kop": "Onderhoud busbaan Nieuw-Vennep loopt door tot 14 december",
+              "tekensVoor": 1623,
+              "tekensNa": 1410,
+              "alineas": 3,
+              "rommelRegelsWeg": 2,
+              "alineasHerleid": true,
+              "begin": "De provincie herstelt het beton van de Hoogwaardig Openbaar Vervoer-busbaan (HOV2) door Nieuw-Vennep. Door de aanhoudende kou en regen van de afgelopen weken kon er geen nieuw beton worden gestort. Daardoor duren de werk",
+              "eind": "d via 0800 - 020 06 00 (gratis) of servicepunt@noord-holland.nl. Of kijk op de Facebook-pagina Amstelland en Meerlanden."
+            },
+            {
+              "bron": "DeOrkaan",
+              "methode": "run",
+              "kop": "Zaanse Olifantenpaadjes XXX: Wibautstraat, Zaandam",
+              "tekensVoor": 1647,
+              "tekensNa": 1650,
+              "alineas": 4,
+              "rommelRegelsWeg": 0,
+              "alineasHerleid": true,
+              "begin": "Bij de voormalige Albert Schweitzerschool aan de Wibautstraat (nu Kernschool) staat een rood-wit hek om fietsers, scooters en fatbikes te dwingen niet via de stoep richting Jan Eijdenbergstraat te rijden. Tevergeefs. Tus",
+              "eind": "en Ben Rijks (foto), kaart van Google Earth. Extra informatie van Wikipedia, Facebookpagina Olifantenpaadjes en website."
+            },
+            {
+              "bron": "vervoerregio-overzichten",
+              "methode": "run",
+              "kop": "Vervoerplan 2027 Amstelland-Meerlanden (voortgang uitbreiding bushalte Ouderkerk-West)",
+              "tekensVoor": 5099,
+              "tekensNa": 5108,
+              "alineas": 11,
+              "rommelRegelsWeg": 0,
+              "alineasHerleid": true,
+              "begin": "Soort: Toezeggingen. Datum: 06-10-2026. Toezegging: De regioraad informeren over de status van het project uitbreiding bushalte Ouderkerk-West in de gemeente Ouder-Amstel.. Gedaan in: Regioraad 2026 dinsdag 6 oktober 18:",
+              "eind": "te besteden en aan te vangen met de realisatiefase. Met als doel om de verlengde halte rond de zomer 2028 op te leveren."
+            }
+          ],
+          "regels": [
+            "Dekking volledige tekst: 358/358 berichten (100%)."
+          ]
+        },
+        "jubileum": {
+          "tellers": {
+            "nieuwsRood": 0,
+            "agendaRood": 0,
+            "uitgesloten": 0,
+            "alRoodDoorPrioriteit": 0
+          },
+          "waarden": {},
+          "voorbeelden": [],
+          "regels": []
+        },
+        "bronRood": {
+          "tellers": {
+            "rood": 1,
+            "alRood": 70
+          },
+          "waarden": {},
+          "voorbeelden": [],
+          "regels": [
+            "ROOD (stroomstoringkaart): Stroomstoring in Middenbeemster (Stroomstoring in Zaanstreek-Waterland)"
+          ]
+        },
+        "samengesteld": {
+          "tellers": {},
+          "waarden": {
+            "modus": "schaduw",
+            "stats": {
+              "stukken": 90,
+              "groepen": 4,
+              "nieuw": 0,
+              "bijgewerkt": 0,
+              "ongewijzigd": 0,
+              "afgewezenEerder": 0,
+              "aiGevraagd": 0,
+              "aiNee": 0,
+              "afgekeurd": 0,
+              "uitgesteld": 4,
+              "geenAI": 0
+            }
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "besluitenlijst": {
+          "tellers": {},
+          "waarden": {
+            "modus": "schaduw",
+            "stats": {
+              "vergaderingen": 3,
+              "gecontroleerd": 1,
+              "besluitenlijstGevonden": 0,
+              "aiGevraagd": 0,
+              "alineasAI": 0,
+              "alineasCode": 0,
+              "afgekeurd": 0,
+              "klaar": 0,
+              "fouten": 0
+            }
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "verslag": {
+          "tellers": {},
+          "waarden": {
+            "modus": "schaduw",
+            "stats": {
+              "vergaderingen": 3,
+              "gecontroleerd": 2,
+              "verslagGevonden": 0,
+              "aiGevraagd": 0,
+              "onderwerpen": 0,
+              "berichten": 0,
+              "overgeslagen": 0,
+              "afgekeurd": 0,
+              "klaar": 0,
+              "fouten": 0
+            }
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "dossiers": {
+          "tellers": {
+            "stubsNieuw": 12,
+            "stubsVerlopen": 0,
+            "aiControles": 3,
+            "aiJa": 0,
+            "aiNee": 0,
+            "aiFout": 3,
+            "nieuweDossiers": 0,
+            "itemsToegevoegd": 1,
+            "dossiersVerlopen": 0
+          },
+          "waarden": {
+            "kandidatenDezeRun": [
+              "schriftelijk (9)",
+              "onderhoud (6)",
+              "participati (5)",
+              "middenbeemster (5)",
+              "werkzaamhed (5)"
+            ],
+            "stubsTotaal": 490,
+            "verhalen": 452,
+            "kandidaten": 5,
+            "dossiersActief": 1,
+            "modus": "log",
+            "dossiers": [
+              "Zaanse Schans (9)"
+            ]
+          },
+          "voorbeelden": [],
+          "regels": [
+            "AI-controle van \"schriftelijk\" mislukte (volgende run opnieuw): HTTP 401: API key not valid. Please pass a valid API key.",
+            "AI-controle van \"onderhoud\" mislukte (volgende run opnieuw): HTTP 401: API key not valid. Please pass a valid API key.",
+            "AI-controle van \"participati\" mislukte (volgende run opnieuw): HTTP 401: API key not valid. Please pass a valid API key."
+          ]
+        },
+        "run": {
+          "tellers": {},
+          "waarden": {
+            "berichten": 373,
+            "agendaItems": 64,
+            "aiVerzoeken": 0,
+            "geminiDagGebruikt": "0/80",
+            "duurSeconden": 72
+          },
+          "voorbeelden": [],
+          "regels": []
+        }
+      }
     }
   ],
   "dagen": {
@@ -20002,29 +20161,31 @@
       }
     },
     "2026-11-30": {
-      "runs": 1,
+      "runs": 2,
       "tellers": {
         "spelling": {},
         "bronnen": {
-          "gescrapet": 19,
+          "gescrapet": 28,
           "fout": 1,
-          "leegZonderFout": 7
+          "leegZonderFout": 8
         },
         "ai": {
-          "fout-http-401": 12
+          "fout-http-401": 35
         },
         "tekst": {
-          "aangeboden": 2,
-          "geschreven": 2,
+          "aangeboden": 23,
+          "geschreven": 23,
           "teOudOvergeslagen": 0,
           "leegOvergeslagen": 0,
-          "rommelRegelsWeg": 0,
-          "alineasHerleid": 1,
-          "titelHerhalingWeg": 0,
-          "methode-run": 2,
+          "rommelRegelsWeg": 4,
+          "alineasHerleid": 11,
+          "titelHerhalingWeg": 1,
+          "methode-run": 12,
           "oudeBestandenOvergezet": 0,
           "dagbestandenVerwijderd": 0,
-          "bytesVerwijderd": 0
+          "bytesVerwijderd": 0,
+          "methode-lijst": 9,
+          "methode-artikel": 2
         },
         "jubileum": {
           "nieuwsRood": 0,
@@ -20033,21 +20194,21 @@
           "alRoodDoorPrioriteit": 0
         },
         "bronRood": {
-          "rood": 0,
-          "alRood": 70
+          "rood": 1,
+          "alRood": 140
         },
         "samengesteld": {},
         "besluitenlijst": {},
         "verslag": {},
         "dossiers": {
-          "stubsNieuw": 0,
+          "stubsNieuw": 12,
           "stubsVerlopen": 0,
-          "aiControles": 1,
+          "aiControles": 4,
           "aiJa": 0,
           "aiNee": 0,
-          "aiFout": 1,
+          "aiFout": 4,
           "nieuweDossiers": 0,
-          "itemsToegevoegd": 0,
+          "itemsToegevoegd": 1,
           "dossiersVerlopen": 0
         },
         "run": {}

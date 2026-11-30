@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T07:56:07.435Z",
+  "gegenereerdOp": "2026-11-30T21:14:05.885Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,27 +10,27 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 2,
-      "lokaal": 2,
-      "opgehaald": 0,
+      "werklijst": 21,
+      "lokaal": 19,
+      "opgehaald": 2,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 0,
-    "vergeten": 0,
+    "bewijsNieuw": 11,
+    "vergeten": 1,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 761,
-    "bewijsStukken": 122,
-    "kandidaten": 17,
-    "metAnker": 17,
+    "stukken": 781,
+    "bewijsStukken": 133,
+    "kandidaten": 21,
+    "metAnker": 21,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
-      "boven": 0,
-      "wacht": 0,
+      "boven": 1,
+      "wacht": 1,
       "onderdrukt": 0,
       "veto": 0,
       "nieuwRood": 0,
@@ -38,14 +38,14 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 814,
-      "verhalen": 643,
-      "metMeerStukken": 87,
+      "stukken": 846,
+      "verhalen": 663,
+      "metMeerStukken": 91,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 22,
+      "aiGevraagd": 24,
       "aiBanden": 0,
-      "metRoute": 0,
+      "metRoute": 3,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 3
@@ -53,21 +53,122 @@
   },
   "top": [
     {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589",
+      "soort": "nieuws",
+      "kop": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans",
+      "S": 0.54,
+      "Sa": 0.54,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.75,
+      "Kp": 0.47,
+      "n": 5,
+      "dagen": 2,
+      "bronnen": 2,
+      "ankers": [
+        "schan",
+        "visie",
+        "participati",
+        "volg",
+        "26m98"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Zaanstad wil vrijwillige bijdragen voor Zaanse Schans"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "c": 0.85,
+          "plek": "kop",
+          "titel": "Zaanse Schans: vrijwillige bijdrage werkt eigenlijk nergens en is nooit kostendekkend"
+        },
+        {
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-26T23:44:02.859Z",
+          "c": 0.69,
+          "plek": "intro",
+          "titel": "Motie aangenomen: Herziene Participatieverordening"
+        },
+        {
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-26T23:44:02.859Z",
+          "c": 0.69,
+          "plek": "intro",
+          "titel": "Motie verworpen: Verbreed de commitmentmatrix: neem wijken, buurten en natuurorganisaties mee"
+        },
+        {
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-26T23:44:02.859Z",
+          "c": 0.67,
+          "plek": "intro",
+          "titel": "Motie verworpen: vrijwillig blijft vrijwillig"
+        }
+      ]
+    },
+    {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-11-30-c4893a",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Middenbeemster",
+      "S": 0.4,
+      "Sa": 0.4,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.92,
+      "Kp": 0.72,
+      "n": 3,
+      "dagen": 2,
+      "bronnen": 2,
+      "ankers": [
+        "middenbemster",
+        "randwijklan"
+      ],
+      "bewijs": [
+        {
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-26T11:44:00.000Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Stroomstoring in De Rijp, Den Ilp, Jisp, Middenbeemster, Oost-Graftdijk, Oostknollendam, Purmerland, Spijkerboor, Starnmeer, Westbeemster, W"
+        },
+        {
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-26T11:44:00.000Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Stroomstoring in Amsterdam, Beets, Broek in Waterland, De Rijp, Den Ilp, Ilpendam, Jisp, Landsmeer, Middenbeemster, Monnickendam, Noordbeems"
+        },
+        {
+          "bron": "nh-actueel",
+          "datum": "2026-11-24T13:12:03.000Z",
+          "c": 0.95,
+          "plek": "kop",
+          "titel": "Werkzaamheden aan viaduct N244 bij Middenbeemster starten in augustus"
+        }
+      ]
+    },
+    {
       "key": "a:aea0d9f918",
       "soort": "agenda",
       "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
-      "S": 0.15,
-      "Sa": 0.15,
+      "S": 0.28,
+      "Sa": 0.28,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.17,
-      "Kp": 0,
-      "n": 3,
-      "dagen": 3,
+      "K": 0.34,
+      "Kp": 0.12,
+      "n": 8,
+      "dagen": 6,
       "bronnen": 1,
       "ankers": [
         "bedrijfspand",
-        "last"
+        "last",
+        "stadhuis",
+        "afgegev"
       ],
       "bewijs": [
         {
@@ -80,53 +181,169 @@
         {
           "bron": "zaanstad-hoorzittingen",
           "datum": "2026-11-05T04:00:52.742Z",
-          "c": 0.95,
+          "c": 0.96,
           "plek": "kop",
           "titel": "Besluit tot invordering last onder dwangsom illegale woningsplitsing De Weer 23 Zaandam"
         },
         {
           "bron": "zaanstad-hoorzittingen",
           "datum": "2026-11-23T23:00:45.239Z",
-          "c": 0.76,
+          "c": 0.8,
           "plek": "intro",
           "titel": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft"
+        },
+        {
+          "bron": "zaanstad-hoorzittingen",
+          "datum": "2026-11-17T23:00:51.705Z",
+          "c": 0.79,
+          "plek": "intro",
+          "titel": "Afwijzing verzoek tot handhaving verwijderen laadpaal Leverkruidweg t.h.v. Fluitekruidweg 1."
+        },
+        {
+          "bron": "zaanstad-hoorzittingen",
+          "datum": "2026-11-17T23:00:51.705Z",
+          "c": 0.79,
+          "plek": "intro",
+          "titel": "Invordering dwangsom m.b.t. locatie Kopermolenstraat 44 te Zaandam"
         }
       ]
     },
     {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/573416a1-18c7-4f14-b178-98a9d74249a6",
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/aa4d222f-e2fc-4fa9-b8a0-062cba136ad4",
       "soort": "nieuws",
-      "kop": "Het laatste nieuws uit Zaanstad / 27 november 2026",
-      "S": 0.1,
-      "Sa": 0.1,
+      "kop": "Motie verworpen: verplichte participatie bij afwijkende bouwplannen",
+      "S": 0.22,
+      "Sa": 0.22,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.65,
-      "Kp": 0.36,
+      "K": 0.64,
+      "Kp": 0.42,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
       "ankers": [
-        "kruispunt",
-        "frankentunnel",
-        "subject",
-        "wibautstrat",
-        "thorbeckeweg",
-        "radsgriffi",
-        "agathepark",
-        "veldpark",
-        "nieuwsblad",
-        "journal",
-        "richt",
-        "afsluiting"
+        "afwijkend",
+        "bouwplan",
+        "participati",
+        "verplicht",
+        "omgevingswet",
+        "26m103",
+        "behandelend"
       ],
       "bewijs": [
         {
-          "bron": "nh-actueel",
-          "datum": "2026-11-17T15:43:55.000Z",
-          "c": 0.93,
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "c": 0.63,
+          "plek": "intro",
+          "titel": "Zaanstad wil vrijwillige bijdragen voor Zaanse Schans"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/092e1f4c-2aa8-468e-be97-c9b019f08f6d",
+      "soort": "nieuws",
+      "kop": "Motie verworpen: vrijwillig blijft vrijwillig",
+      "S": 0.21,
+      "Sa": 0.21,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.49,
+      "Kp": 0.18,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 1,
+      "ankers": [
+        "vrijwillig",
+        "26m99",
+        "bezoekersbijdrag",
+        "blijft",
+        "uitgan",
+        "sprekt",
+        "kerkhov",
+        "correspondentieadre",
+        "inschr",
+        "schan",
+        "kracht",
+        "toegankelijk"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-19T23:00:00.000Z",
+          "c": 0.88,
           "plek": "kop",
-          "titel": "Kruispunt Wibautstraat/Thorbeckeweg (N516) in Zaandam 4 maanden dicht wegens werkzaamheden"
+          "titel": "Wethouder Karst onderworpen aan vragenvuur over Zaanse Schans"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-12T23:00:00.000Z",
+          "c": 0.87,
+          "plek": "kop",
+          "titel": "De Duinkaart is terug! Vanaf maart 2027 ‘vrijwillige bijdrage’ voor Zaanse Schans"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/12b3e6b9-ccf3-4ec6-a4f7-1acde9f73908",
+      "soort": "nieuws",
+      "kop": "Motie verworpen: Kies voor leefbaarheid en daarom tegen erfgoedstatus schootsvelden",
+      "S": 0.11,
+      "Sa": 0.11,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.36,
+      "Kp": 0.12,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "erfgoedstatus",
+        "schotsveld",
+        "icomos",
+        "luengo",
+        "lefbarheid",
+        "kies",
+        "stelling",
+        "unesco",
+        "casper",
+        "davelar",
+        "26m95"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "c": 0.32,
+          "plek": "tekst",
+          "titel": "Hoogspanning Assendelft: raad unaniem tegen, verdeeld over aanpak"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/e24741ff-6abd-493a-8f8e-5b25e6b62082",
+      "soort": "nieuws",
+      "kop": "Motie aangenomen: Herziene Participatieverordening",
+      "S": 0.08,
+      "Sa": 0.08,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.14,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "herzien",
+        "participatieverordening"
+      ],
+      "bewijs": [
+        {
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-26T23:44:02.859Z",
+          "c": 0.39,
+          "plek": "tekst",
+          "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans"
         }
       ]
     },
@@ -211,33 +428,6 @@
           "c": 0.85,
           "plek": "kop",
           "titel": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam"
-        }
-      ]
-    },
-    {
-      "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-553094.html",
-      "soort": "nieuws",
-      "kop": "Melding graven bodem - Nabij Zeemansstraat 79 Zaandam , 4 meter richting noordoosten",
-      "S": 0.05,
-      "Sa": 0.05,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.31,
-      "Kp": 0.23,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "zemansstrat",
-        "nordost"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-11T23:00:00.000Z",
-          "c": 0.87,
-          "plek": "kop",
-          "titel": "Zaan79 in oude Aldi Zeemansstraat Zaandam #bouwmarathon"
         }
       ]
     },
@@ -337,6 +527,138 @@
       "bewijs": []
     },
     {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/43603594-3a03-44bc-9671-5649bc99e104",
+      "soort": "nieuws",
+      "kop": "Schriftelijke vragen: Artikel 51 vragen DZ-Forum inzake verbrakking",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.28,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "verbrakking",
+        "schriftelijk",
+        "gebiedsproce",
+        "ingrid",
+        "inzak",
+        "vortgang",
+        "polder",
+        "coalitieakkord"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/b2b0073d-a83d-4fa7-ad54-2d2506129133",
+      "soort": "nieuws",
+      "kop": "Motie verworpen: Verbreed de commitmentmatrix: neem wijken, buurten en natuurorganisaties mee",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.13,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "verbred",
+        "commitmentmatrix",
+        "naturorganisatie"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/b4dd0734-b2f2-469f-bd4b-af1e56dd708a",
+      "soort": "nieuws",
+      "kop": "Motie verworpen: Regie met een duidelijke grens geen voldongen feiten in de Assendelverpolder",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.47,
+      "Kp": 0.15,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "assendelverpolder",
+        "regie",
+        "voldong"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Onderhoud_busbaan_Nieuw_Vennep_loopt_door_tot_14_december",
+      "soort": "nieuws",
+      "kop": "Onderhoud busbaan Nieuw-Vennep loopt door tot 14 december",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.47,
+      "Kp": 0.3,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "vennep",
+        "busban",
+        "hogwardig",
+        "operaweg",
+        "componistenweg"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Fietstunnel_N201_Hoofddorp_gesloten_voor_onderhoud",
+      "soort": "nieuws",
+      "kop": "Fietstunnel N201 Hoofddorp gesloten voor onderhoud",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.41,
+      "Kp": 0.23,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "hofddorp",
+        "fietstunnel",
+        "kruisweg"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/38786bb0-0b7a-418c-8266-c87d7271ef54",
+      "soort": "nieuws",
+      "kop": "Vervoerplan 2027 Amstelland-Meerlanden (voortgang uitbreiding bushalte Ouderkerk-West)",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.19,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "ouderkerk",
+        "amstelland",
+        "merland",
+        "vortgang",
+        "vervoerplan",
+        "bushalt",
+        "idder",
+        "youssef"
+      ],
+      "bewijs": []
+    },
+    {
       "key": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-28-2d23d7",
       "soort": "nieuws",
       "kop": "Stroomstoring in Zaandam",
@@ -354,134 +676,6 @@
         "zonnewijzerspad",
         "leghwaterweg",
         "kalverringdijk"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-28-77117f",
-      "soort": "nieuws",
-      "kop": "Stroomstoring in Krommenie",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.56,
-      "Kp": 0.44,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "oranjeplein",
-        "hogendorpstrat",
-        "norderhofdstrat"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/kwadijk-2026-11-28-810713",
-      "soort": "nieuws",
-      "kop": "Stroomstoring in Kwadijk",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.56,
-      "Kp": 0.44,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kwadijk"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/marken-2026-11-28-ca55c5",
-      "soort": "nieuws",
-      "kop": "Stroomstoring in Marken",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.56,
-      "Kp": 0.44,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "havenburt",
-        "norderwerfstrat",
-        "mark"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/8b6a3981-4b54-450e-a1af-d02e113b7354",
-      "soort": "nieuws",
-      "kop": "Felicitatie aan raadsleden",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.33,
-      "Kp": 0.23,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "felicitati",
-        "bruggenbouwer",
-        "gefeliciterd",
-        "verzond",
-        "debruggenbouwer",
-        "prestati",
-        "volksvertegenwordiger",
-        "vertegenwordig",
-        "inwonersbetrokkenheid",
-        "tekstvorstel"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/bb6067e2-889a-4003-b331-137ba60cc98b",
-      "soort": "nieuws",
-      "kop": "Urgent: Afschrift handhavingsverzoek & SBR-meetrapport trillingsoverlast elektrische bussen Whitestraat Krommenie",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.81,
-      "Kp": 0.49,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "urgent",
-        "whitestrat",
-        "metrapport",
-        "trillingsoverlast",
-        "afschrift",
-        "handhavingsverzoek"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-553106.html",
-      "soort": "nieuws",
-      "kop": "Melding graven bodem - Nabij Jacob Israël de Haanstr 33 Zaandam , 17 meter richting zuidwesten",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.15,
-      "Kp": 0.15,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "israel",
-        "hanstr",
-        "jacob"
       ],
       "bewijs": []
     }
@@ -3158,12 +3352,52 @@
       }
     },
     "2026-11-30": {
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589": {
+        "kop": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans",
+        "S": 0.54,
+        "route": "aanhoudend",
+        "K": 0.75,
+        "n": 5,
+        "bronnen": 2
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-11-30-c4893a": {
+        "kop": "Stroomstoring in Middenbeemster",
+        "S": 0.4,
+        "route": "aanhoudend",
+        "K": 0.92,
+        "n": 3,
+        "bronnen": 2
+      },
       "a:aea0d9f918": {
         "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
-        "S": 0.15,
+        "S": 0.28,
         "route": "aanhoudend",
-        "K": 0.17,
-        "n": 3,
+        "K": 0.34,
+        "n": 8,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/aa4d222f-e2fc-4fa9-b8a0-062cba136ad4": {
+        "kop": "Motie verworpen: verplichte participatie bij afwijkende bouwplannen",
+        "S": 0.22,
+        "route": "aanhoudend",
+        "K": 0.64,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/092e1f4c-2aa8-468e-be97-c9b019f08f6d": {
+        "kop": "Motie verworpen: vrijwillig blijft vrijwillig",
+        "S": 0.21,
+        "route": "aanhoudend",
+        "K": 0.49,
+        "n": 2,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/12b3e6b9-ccf3-4ec6-a4f7-1acde9f73908": {
+        "kop": "Motie verworpen: Kies voor leefbaarheid en daarom tegen erfgoedstatus schootsvelden",
+        "S": 0.11,
+        "route": "aanhoudend",
+        "K": 0.36,
+        "n": 1,
         "bronnen": 1
       },
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/573416a1-18c7-4f14-b178-98a9d74249a6": {
@@ -3171,6 +3405,14 @@
         "S": 0.1,
         "route": "aanhoudend",
         "K": 0.65,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/e24741ff-6abd-493a-8f8e-5b25e6b62082": {
+        "kop": "Motie aangenomen: Herziene Participatieverordening",
+        "S": 0.08,
+        "route": "aanhoudend",
+        "K": 0.14,
         "n": 1,
         "bronnen": 1
       },
@@ -3291,6 +3533,22 @@
         "S": 0,
         "route": "geen",
         "K": 0.15,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/43603594-3a03-44bc-9671-5649bc99e104": {
+        "kop": "Schriftelijke vragen: Artikel 51 vragen DZ-Forum inzake verbrakking",
+        "S": 0,
+        "route": "geen",
+        "K": 0.28,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/b2b0073d-a83d-4fa7-ad54-2d2506129133": {
+        "kop": "Motie verworpen: Verbreed de commitmentmatrix: neem wijken, buurten en natuurorganisaties mee",
+        "S": 0,
+        "route": "geen",
+        "K": 0.13,
         "n": 0,
         "bronnen": 0
       }
