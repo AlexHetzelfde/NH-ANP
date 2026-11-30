@@ -1,186 +1,7 @@
 {
-  "gegenereerdOp": "2026-11-29T23:58:16.771Z",
+  "gegenereerdOp": "2026-11-30T07:56:07.435Z",
   "uitleg": "Per run per onderdeel: tellers (optellend), waarden (meting van die run), voorbeelden en regels. De laatste 24 runs hebben voorbeelden en regels; 'dagen' telt de tellers per dag op.",
   "runs": [
-    {
-      "tijd": "2026-11-24T11:00:49.076Z",
-      "duurMs": 71814,
-      "onderdelen": {
-        "spelling": {
-          "tellers": {},
-          "waarden": {}
-        },
-        "bronnen": {
-          "tellers": {
-            "gescrapet": 9,
-            "fout": 0,
-            "leegZonderFout": 3
-          },
-          "waarden": {
-            "leegZonderFoutLijst": [
-              "zaanstad-moties",
-              "zaanstad-schriftelijke-vragen",
-              "zaanstad-camera"
-            ]
-          }
-        },
-        "tekst": {
-          "tellers": {
-            "aangeboden": 3,
-            "geschreven": 3,
-            "teOudOvergeslagen": 0,
-            "leegOvergeslagen": 0,
-            "rommelRegelsWeg": 0,
-            "alineasHerleid": 1,
-            "titelHerhalingWeg": 1,
-            "methode-lijst": 1,
-            "methode-run": 2,
-            "oudeBestandenOvergezet": 0,
-            "dagbestandenVerwijderd": 0,
-            "bytesVerwijderd": 0
-          },
-          "waarden": {
-            "oudsteDagbestand": "2026-11-10",
-            "dekkingPct": 100,
-            "berichtenZonderTekst": 0,
-            "dekkingPerBron": {
-              "stroomstoringkaart": {
-                "berichten": 45,
-                "metTekst": 45,
-                "pct": 100,
-                "gemTekens": 299
-              },
-              "DeOrkaan": {
-                "berichten": 140,
-                "metTekst": 140,
-                "pct": 100,
-                "gemTekens": 2623
-              },
-              "zaanstad-schriftelijke-vragen": {
-                "berichten": 5,
-                "metTekst": 5,
-                "pct": 100,
-                "gemTekens": 8437
-              },
-              "nh-actueel": {
-                "berichten": 24,
-                "metTekst": 24,
-                "pct": 100,
-                "gemTekens": 2868
-              },
-              "ibabs-collegeberichten": {
-                "berichten": 19,
-                "metTekst": 19,
-                "pct": 100,
-                "gemTekens": 6191
-              },
-              "bekendmakingen": {
-                "berichten": 14,
-                "metTekst": 14,
-                "pct": 100,
-                "gemTekens": 850
-              },
-              "vervoerregio-overzichten": {
-                "berichten": 4,
-                "metTekst": 4,
-                "pct": 100,
-                "gemTekens": 6985
-              },
-              "ibabs-ingekomen-stukken": {
-                "berichten": 17,
-                "metTekst": 17,
-                "pct": 100,
-                "gemTekens": 5370
-              },
-              "zaanstad-moties": {
-                "berichten": 43,
-                "metTekst": 43,
-                "pct": 100,
-                "gemTekens": 1054
-              },
-              "vervoerregio-persberichten": {
-                "berichten": 1,
-                "metTekst": 1,
-                "pct": 100,
-                "gemTekens": 194
-              },
-              "wetenregelgeving": {
-                "berichten": 1,
-                "metTekst": 1,
-                "pct": 100,
-                "gemTekens": 2965
-              },
-              "zaanstad-ted": {
-                "berichten": 1,
-                "metTekst": 1,
-                "pct": 100,
-                "gemTekens": 61
-              },
-              "zaansche-molen": {
-                "berichten": 1,
-                "metTekst": 1,
-                "pct": 100,
-                "gemTekens": 1620
-              },
-              "rechtspraak-noord-holland": {
-                "berichten": 1,
-                "metTekst": 1,
-                "pct": 100,
-                "gemTekens": 6002
-              }
-            }
-          }
-        },
-        "jubileum": {
-          "tellers": {
-            "nieuwsRood": 0,
-            "agendaRood": 0,
-            "uitgesloten": 0,
-            "alRoodDoorPrioriteit": 0
-          },
-          "waarden": {}
-        },
-        "bronRood": {
-          "tellers": {
-            "rood": 1,
-            "alRood": 46
-          },
-          "waarden": {}
-        },
-        "dossiers": {
-          "tellers": {
-            "stubsNieuw": 1,
-            "stubsVerlopen": 0,
-            "aiControles": 0,
-            "aiJa": 0,
-            "aiNee": 0,
-            "aiFout": 0,
-            "nieuweDossiers": 0,
-            "itemsToegevoegd": 0,
-            "dossiersVerlopen": 0
-          },
-          "waarden": {
-            "kandidatenDezeRun": [],
-            "stubsTotaal": 412,
-            "verhalen": 381,
-            "kandidaten": 0,
-            "dossiersActief": 0,
-            "modus": "log",
-            "dossiers": []
-          }
-        },
-        "run": {
-          "tellers": {},
-          "waarden": {
-            "berichten": 329,
-            "agendaItems": 129,
-            "aiVerzoeken": 3,
-            "geminiDagGebruikt": "10/80",
-            "duurSeconden": 72
-          }
-        }
-      }
-    },
     {
       "tijd": "2026-11-24T12:00:45.965Z",
       "duurMs": 21873,
@@ -11554,11 +11375,7 @@
       "onderdelen": {
         "spelling": {
           "tellers": {},
-          "waarden": {},
-          "voorbeelden": [],
-          "regels": [
-            "Nederlands woordenboek geladen."
-          ]
+          "waarden": {}
         },
         "ai": {
           "tellers": {},
@@ -11589,11 +11406,7 @@
               "gemini-flash-latest": 0,
               "gemini-3.6-flash": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": [
-            "Google kent 49 modellen; Flash/Pro: gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-pro, gemini-3-flash-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.6-flash, gemini-3.…"
-          ]
+          }
         },
         "bronnen": {
           "tellers": {
@@ -11608,18 +11421,7 @@
               "zaanstad-schriftelijke-vragen",
               "stroomstoringkaart"
             ]
-          },
-          "voorbeelden": [
-            {
-              "bron": "zaanstad-camera",
-              "bericht": "RSS-feed ophalen mislukt: HTTP 403",
-              "duurSec": null,
-              "opeenvolgendFout": 2
-            }
-          ],
-          "regels": [
-            "[zaanstad-camera] scrapen mislukt (2x achter elkaar): RSS-feed ophalen mislukt: HTTP 403"
-          ]
+          }
         },
         "tekst": {
           "tellers": {
@@ -11701,24 +11503,7 @@
                 "gemTekens": 1070
               }
             }
-          },
-          "voorbeelden": [
-            {
-              "bron": "DeOrkaan",
-              "methode": "run",
-              "kop": "Zie de maan…",
-              "tekensVoor": 765,
-              "tekensNa": 765,
-              "alineas": 1,
-              "rommelRegelsWeg": 0,
-              "alineasHerleid": false,
-              "begin": "De Amsterdamse huisarts Jan Pieter Heije (1809 – 1876) was verantwoordelijk voor de tekst van ‘Zie, de maan schijnt door de bomen’. Het stond in zijn bundel ‘Al die kinderliederen’ uit 1861. De muziek is van Joannes Jose",
-              "eind": "(foto liefst liggend en een beetje groot). Door Ron Brinkkemper (foto) en Piet Bakker met een beetje hulp van Wikipedia."
-            }
-          ],
-          "regels": [
-            "Dekking volledige tekst: 293/293 berichten (100%)."
-          ]
+          }
         },
         "jubileum": {
           "tellers": {
@@ -11727,18 +11512,14 @@
             "uitgesloten": 0,
             "alRoodDoorPrioriteit": 0
           },
-          "waarden": {},
-          "voorbeelden": [],
-          "regels": []
+          "waarden": {}
         },
         "bronRood": {
           "tellers": {
             "rood": 0,
             "alRood": 56
           },
-          "waarden": {},
-          "voorbeelden": [],
-          "regels": []
+          "waarden": {}
         },
         "samengesteld": {
           "tellers": {},
@@ -11757,9 +11538,7 @@
               "uitgesteld": 2,
               "geenAI": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "besluitenlijst": {
           "tellers": {},
@@ -11776,9 +11555,7 @@
               "klaar": 0,
               "fouten": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "verslag": {
           "tellers": {},
@@ -11796,9 +11573,7 @@
               "klaar": 0,
               "fouten": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "dossiers": {
           "tellers": {
@@ -11820,9 +11595,7 @@
             "dossiersActief": 0,
             "modus": "log",
             "dossiers": []
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "run": {
           "tellers": {},
@@ -11832,9 +11605,7 @@
             "aiVerzoeken": 2,
             "geminiDagGebruikt": "28/80",
             "duurSeconden": 56
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         }
       }
     },
@@ -19186,53 +18957,358 @@
           "regels": []
         }
       }
+    },
+    {
+      "tijd": "2026-11-30T07:56:07.435Z",
+      "duurMs": 79520,
+      "onderdelen": {
+        "spelling": {
+          "tellers": {},
+          "waarden": {},
+          "voorbeelden": [],
+          "regels": [
+            "Nederlands woordenboek geladen."
+          ]
+        },
+        "bronnen": {
+          "tellers": {
+            "gescrapet": 19,
+            "fout": 1,
+            "leegZonderFout": 7
+          },
+          "waarden": {
+            "leegZonderFoutLijst": [
+              "ibabs-collegeberichten",
+              "ibabs-ingekomen-stukken",
+              "vervoerregio-aanbesteding",
+              "vervoerregio-overzichten",
+              "zaanstad-moties",
+              "zaanstad-schriftelijke-vragen",
+              "zaanstad-camera"
+            ]
+          },
+          "voorbeelden": [
+            {
+              "bron": "omgevingsdienstnoordzeekanaal",
+              "bericht": "Kon de pagina niet ophalen: fetch failed — oorzaak: AggregateError [ETIMEDOUT]",
+              "duurSec": null,
+              "opeenvolgendFout": 1
+            }
+          ],
+          "regels": [
+            "[omgevingsdienstnoordzeekanaal] scrapen mislukt (1x achter elkaar): Kon de pagina niet ophalen: fetch failed — oorzaak: AggregateError [ETIMEDOUT]"
+          ]
+        },
+        "ai": {
+          "tellers": {
+            "fout-http-401": 12
+          },
+          "waarden": {
+            "perModelVandaag": {
+              "gemini-flash-lite-latest": 0,
+              "gemini-3.1-flash-lite": 0,
+              "gemini-2.5-flash-lite": 0,
+              "gemini-flash-latest": 0,
+              "gemini-3.6-flash": 0,
+              "gemini-3-flash-preview": 0,
+              "gemini-3-flash": 0
+            }
+          },
+          "voorbeelden": [
+            {
+              "bron": "DeOrkaan",
+              "kop": "Snoep voor het oog: Oertijd om de hoek 🦣 📸",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "Brand in appartement boven OBS De Eendragt in Wormer",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "Vrouwen Zaandijk trekken aan het kortste eind tegen Beerse Boys ⚽️",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "Automobilist onderkoeld na ongeval in bevroren sloot 📸",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "In memoriam: Floor de Gier (1960-2026)",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "Piet Bakker: de grote boa-quiz, kies maar…",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "Zaanse Zeysan (13) heeft de snelste vingers van Nederland",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "De Facebook AI-robot van het padje…",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            }
+          ],
+          "regels": [
+            "12x http-401: HTTP 401: API key not valid. Please pass a valid API key. (bronnen: DeOrkaan)"
+          ]
+        },
+        "tekst": {
+          "tellers": {
+            "aangeboden": 2,
+            "geschreven": 2,
+            "teOudOvergeslagen": 0,
+            "leegOvergeslagen": 0,
+            "rommelRegelsWeg": 0,
+            "alineasHerleid": 1,
+            "titelHerhalingWeg": 0,
+            "methode-run": 2,
+            "oudeBestandenOvergezet": 0,
+            "dagbestandenVerwijderd": 0,
+            "bytesVerwijderd": 0
+          },
+          "waarden": {
+            "oudsteDagbestand": "2026-11-16",
+            "dekkingPct": 100,
+            "berichtenZonderTekst": 0,
+            "dekkingPerBron": {
+              "DeOrkaan": {
+                "berichten": 162,
+                "metTekst": 162,
+                "pct": 100,
+                "gemTekens": 2469
+              },
+              "stroomstoringkaart": {
+                "berichten": 66,
+                "metTekst": 66,
+                "pct": 100,
+                "gemTekens": 324
+              },
+              "zaanstad-moties": {
+                "berichten": 9,
+                "metTekst": 9,
+                "pct": 100,
+                "gemTekens": 1053
+              },
+              "nh-actueel": {
+                "berichten": 36,
+                "metTekst": 36,
+                "pct": 100,
+                "gemTekens": 2890
+              },
+              "ibabs-ingekomen-stukken": {
+                "berichten": 19,
+                "metTekst": 19,
+                "pct": 100,
+                "gemTekens": 5332
+              },
+              "bekendmakingen": {
+                "berichten": 22,
+                "metTekst": 22,
+                "pct": 100,
+                "gemTekens": 6148
+              },
+              "omgevingsdienstnoordzeekanaal": {
+                "berichten": 3,
+                "metTekst": 3,
+                "pct": 100,
+                "gemTekens": 2005
+              },
+              "zaanstad-schriftelijke-vragen": {
+                "berichten": 6,
+                "metTekst": 6,
+                "pct": 100,
+                "gemTekens": 7382
+              },
+              "ibabs-collegeberichten": {
+                "berichten": 16,
+                "metTekst": 16,
+                "pct": 100,
+                "gemTekens": 6010
+              },
+              "vervoerregio-overzichten": {
+                "berichten": 4,
+                "metTekst": 4,
+                "pct": 100,
+                "gemTekens": 4428
+              }
+            }
+          },
+          "voorbeelden": [
+            {
+              "bron": "DeOrkaan",
+              "methode": "run",
+              "kop": "Snoep voor het oog: Oertijd om de hoek 🦣 📸",
+              "tekensVoor": 780,
+              "tekensNa": 780,
+              "alineas": 1,
+              "rommelRegelsWeg": 0,
+              "alineasHerleid": false,
+              "begin": "Een opkomende zon, een vleugje mist boven het water, berijpte bladeren en een watervogel die in alle rust zijn baantje trekt. In de bomen in de mist schuilt een Pterodactylus, denken we. Je zou bijna vergeten dat je gewo",
+              "eind": "het verhaal erachter is. Misschien staat jouw foto binnenkort in Snoep voor het oog. Door redactie Orkaan / Willem Melk."
+            }
+          ],
+          "regels": [
+            "Dekking volledige tekst: 343/343 berichten (100%)."
+          ]
+        },
+        "jubileum": {
+          "tellers": {
+            "nieuwsRood": 0,
+            "agendaRood": 0,
+            "uitgesloten": 0,
+            "alRoodDoorPrioriteit": 0
+          },
+          "waarden": {},
+          "voorbeelden": [],
+          "regels": []
+        },
+        "bronRood": {
+          "tellers": {
+            "rood": 0,
+            "alRood": 70
+          },
+          "waarden": {},
+          "voorbeelden": [],
+          "regels": []
+        },
+        "samengesteld": {
+          "tellers": {},
+          "waarden": {
+            "modus": "schaduw",
+            "stats": {
+              "stukken": 85,
+              "groepen": 5,
+              "nieuw": 0,
+              "bijgewerkt": 0,
+              "ongewijzigd": 0,
+              "afgewezenEerder": 0,
+              "aiGevraagd": 0,
+              "aiNee": 0,
+              "afgekeurd": 0,
+              "uitgesteld": 5,
+              "geenAI": 0
+            }
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "besluitenlijst": {
+          "tellers": {},
+          "waarden": {
+            "modus": "schaduw",
+            "stats": {
+              "vergaderingen": 3,
+              "gecontroleerd": 1,
+              "besluitenlijstGevonden": 0,
+              "aiGevraagd": 0,
+              "alineasAI": 0,
+              "alineasCode": 0,
+              "afgekeurd": 0,
+              "klaar": 0,
+              "fouten": 0
+            }
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "verslag": {
+          "tellers": {},
+          "waarden": {
+            "modus": "schaduw",
+            "stats": {
+              "vergaderingen": 3,
+              "gecontroleerd": 2,
+              "verslagGevonden": 0,
+              "aiGevraagd": 0,
+              "onderwerpen": 0,
+              "berichten": 0,
+              "overgeslagen": 0,
+              "afgekeurd": 0,
+              "klaar": 0,
+              "fouten": 0
+            }
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "dossiers": {
+          "tellers": {
+            "stubsNieuw": 0,
+            "stubsVerlopen": 0,
+            "aiControles": 1,
+            "aiJa": 0,
+            "aiNee": 0,
+            "aiFout": 1,
+            "nieuweDossiers": 0,
+            "itemsToegevoegd": 0,
+            "dossiersVerlopen": 0
+          },
+          "waarden": {
+            "kandidatenDezeRun": [
+              "werkzaamhed (5)"
+            ],
+            "stubsTotaal": 478,
+            "verhalen": 440,
+            "kandidaten": 1,
+            "dossiersActief": 1,
+            "modus": "log",
+            "dossiers": [
+              "Zaanse Schans (8)"
+            ]
+          },
+          "voorbeelden": [],
+          "regels": [
+            "AI-controle van \"werkzaamhed\" mislukte (volgende run opnieuw): HTTP 401: API key not valid. Please pass a valid API key."
+          ]
+        },
+        "run": {
+          "tellers": {},
+          "waarden": {
+            "berichten": 358,
+            "agendaItems": 64,
+            "aiVerzoeken": 0,
+            "geminiDagGebruikt": "0/80",
+            "duurSeconden": 80
+          },
+          "voorbeelden": [],
+          "regels": []
+        }
+      }
     }
   ],
   "dagen": {
-    "2026-11-16": {
-      "runs": 27,
-      "tellers": {
-        "bronnen": {
-          "gescrapet": 149,
-          "fout": 21,
-          "leegZonderFout": 73,
-          "timeOut": 2
-        },
-        "tekst": {
-          "aangeboden": 8,
-          "geschreven": 6,
-          "teOudOvergeslagen": 0,
-          "leegOvergeslagen": 0,
-          "rommelRegelsWeg": 6,
-          "alineasHerleid": 5,
-          "titelHerhalingWeg": 0,
-          "methode-artikel": 3,
-          "oudeBestandenOvergezet": 0,
-          "dagbestandenVerwijderd": 1,
-          "bytesVerwijderd": 51519,
-          "methode-run": 4,
-          "methode-lijst": 1
-        },
-        "jubileum": {
-          "nieuwsRood": 0,
-          "agendaRood": 0,
-          "uitgesloten": 0,
-          "alRoodDoorPrioriteit": 27
-        },
-        "dossiers": {
-          "stubsNieuw": 5,
-          "stubsVerlopen": 0,
-          "aiControles": 0,
-          "aiJa": 0,
-          "aiNee": 0,
-          "aiFout": 0,
-          "nieuweDossiers": 0,
-          "itemsToegevoegd": 0,
-          "dossiersVerlopen": 0
-        },
-        "run": {}
-      }
-    },
     "2026-11-17": {
       "runs": 27,
       "tellers": {
@@ -19918,6 +19994,58 @@
           "aiJa": 0,
           "aiNee": 0,
           "aiFout": 4,
+          "nieuweDossiers": 0,
+          "itemsToegevoegd": 0,
+          "dossiersVerlopen": 0
+        },
+        "run": {}
+      }
+    },
+    "2026-11-30": {
+      "runs": 1,
+      "tellers": {
+        "spelling": {},
+        "bronnen": {
+          "gescrapet": 19,
+          "fout": 1,
+          "leegZonderFout": 7
+        },
+        "ai": {
+          "fout-http-401": 12
+        },
+        "tekst": {
+          "aangeboden": 2,
+          "geschreven": 2,
+          "teOudOvergeslagen": 0,
+          "leegOvergeslagen": 0,
+          "rommelRegelsWeg": 0,
+          "alineasHerleid": 1,
+          "titelHerhalingWeg": 0,
+          "methode-run": 2,
+          "oudeBestandenOvergezet": 0,
+          "dagbestandenVerwijderd": 0,
+          "bytesVerwijderd": 0
+        },
+        "jubileum": {
+          "nieuwsRood": 0,
+          "agendaRood": 0,
+          "uitgesloten": 0,
+          "alRoodDoorPrioriteit": 0
+        },
+        "bronRood": {
+          "rood": 0,
+          "alRood": 70
+        },
+        "samengesteld": {},
+        "besluitenlijst": {},
+        "verslag": {},
+        "dossiers": {
+          "stubsNieuw": 0,
+          "stubsVerlopen": 0,
+          "aiControles": 1,
+          "aiJa": 0,
+          "aiNee": 0,
+          "aiFout": 1,
           "nieuweDossiers": 0,
           "itemsToegevoegd": 0,
           "dossiersVerlopen": 0
