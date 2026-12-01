@@ -1,185 +1,7 @@
 {
-  "gegenereerdOp": "2026-11-30T21:14:05.885Z",
+  "gegenereerdOp": "2026-12-01T10:41:37.892Z",
   "uitleg": "Per run per onderdeel: tellers (optellend), waarden (meting van die run), voorbeelden en regels. De laatste 24 runs hebben voorbeelden en regels; 'dagen' telt de tellers per dag op.",
   "runs": [
-    {
-      "tijd": "2026-11-24T13:01:01.107Z",
-      "duurMs": 124493,
-      "onderdelen": {
-        "spelling": {
-          "tellers": {},
-          "waarden": {}
-        },
-        "bronnen": {
-          "tellers": {
-            "gescrapet": 9,
-            "fout": 1,
-            "leegZonderFout": 2
-          },
-          "waarden": {
-            "leegZonderFoutLijst": [
-              "zaanstad-schriftelijke-vragen",
-              "zaanstad-camera"
-            ]
-          }
-        },
-        "ai": {
-          "tellers": {
-            "fout-http-503": 3
-          },
-          "waarden": {}
-        },
-        "tekst": {
-          "tellers": {
-            "aangeboden": 5,
-            "geschreven": 5,
-            "teOudOvergeslagen": 0,
-            "leegOvergeslagen": 0,
-            "rommelRegelsWeg": 6,
-            "alineasHerleid": 3,
-            "titelHerhalingWeg": 1,
-            "methode-run": 4,
-            "methode-lijst": 1,
-            "oudeBestandenOvergezet": 0,
-            "dagbestandenVerwijderd": 0,
-            "bytesVerwijderd": 0
-          },
-          "waarden": {
-            "oudsteDagbestand": "2026-11-10",
-            "dekkingPct": 100,
-            "berichtenZonderTekst": 0,
-            "dekkingPerBron": {
-              "nh-actueel": {
-                "berichten": 27,
-                "metTekst": 27,
-                "pct": 100,
-                "gemTekens": 2886
-              },
-              "stroomstoringkaart": {
-                "berichten": 47,
-                "metTekst": 47,
-                "pct": 100,
-                "gemTekens": 308
-              },
-              "DeOrkaan": {
-                "berichten": 141,
-                "metTekst": 141,
-                "pct": 100,
-                "gemTekens": 2606
-              },
-              "zaanstad-schriftelijke-vragen": {
-                "berichten": 5,
-                "metTekst": 5,
-                "pct": 100,
-                "gemTekens": 8437
-              },
-              "ibabs-collegeberichten": {
-                "berichten": 19,
-                "metTekst": 19,
-                "pct": 100,
-                "gemTekens": 6191
-              },
-              "bekendmakingen": {
-                "berichten": 14,
-                "metTekst": 14,
-                "pct": 100,
-                "gemTekens": 850
-              },
-              "vervoerregio-overzichten": {
-                "berichten": 4,
-                "metTekst": 4,
-                "pct": 100,
-                "gemTekens": 6985
-              },
-              "ibabs-ingekomen-stukken": {
-                "berichten": 17,
-                "metTekst": 17,
-                "pct": 100,
-                "gemTekens": 5370
-              },
-              "zaanstad-moties": {
-                "berichten": 43,
-                "metTekst": 43,
-                "pct": 100,
-                "gemTekens": 1054
-              },
-              "vervoerregio-persberichten": {
-                "berichten": 1,
-                "metTekst": 1,
-                "pct": 100,
-                "gemTekens": 194
-              },
-              "wetenregelgeving": {
-                "berichten": 1,
-                "metTekst": 1,
-                "pct": 100,
-                "gemTekens": 2965
-              },
-              "zaanstad-ted": {
-                "berichten": 1,
-                "metTekst": 1,
-                "pct": 100,
-                "gemTekens": 61
-              },
-              "zaansche-molen": {
-                "berichten": 1,
-                "metTekst": 1,
-                "pct": 100,
-                "gemTekens": 1620
-              }
-            }
-          }
-        },
-        "jubileum": {
-          "tellers": {
-            "nieuwsRood": 0,
-            "agendaRood": 0,
-            "uitgesloten": 0,
-            "alRoodDoorPrioriteit": 0
-          },
-          "waarden": {}
-        },
-        "bronRood": {
-          "tellers": {
-            "rood": 1,
-            "alRood": 49
-          },
-          "waarden": {}
-        },
-        "dossiers": {
-          "tellers": {
-            "stubsNieuw": 4,
-            "stubsVerlopen": 0,
-            "aiControles": 0,
-            "aiJa": 0,
-            "aiNee": 0,
-            "aiFout": 0,
-            "nieuweDossiers": 0,
-            "itemsToegevoegd": 0,
-            "dossiersVerlopen": 0
-          },
-          "waarden": {
-            "kandidatenDezeRun": [],
-            "stubsTotaal": 417,
-            "verhalen": 385,
-            "kandidaten": 0,
-            "dossiersActief": 0,
-            "modus": "log",
-            "dossiers": []
-          }
-        },
-        "run": {
-          "tellers": {},
-          "waarden": {
-            "berichten": 335,
-            "agendaItems": 129,
-            "aiVerzoeken": 2,
-            "geminiDagGebruikt": "13/80",
-            "duurSeconden": 124
-          }
-        }
-      }
-    },
     {
       "tijd": "2026-11-24T14:00:48.289Z",
       "duurMs": 69230,
@@ -11681,11 +11503,7 @@
       "onderdelen": {
         "spelling": {
           "tellers": {},
-          "waarden": {},
-          "voorbeelden": [],
-          "regels": [
-            "Nederlands woordenboek geladen."
-          ]
+          "waarden": {}
         },
         "ai": {
           "tellers": {},
@@ -11716,11 +11534,7 @@
               "gemini-flash-latest": 0,
               "gemini-3.6-flash": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": [
-            "Google kent 49 modellen; Flash/Pro: gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-pro, gemini-3-flash-preview, gemini-3.1-flash-lite, gemini-3.1-flash-lite-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.6-flash, gemini-3.…"
-          ]
+          }
         },
         "bronnen": {
           "tellers": {
@@ -11736,18 +11550,7 @@
               "zaanstad-schriftelijke-vragen",
               "zaanstad-camera"
             ]
-          },
-          "voorbeelden": [
-            {
-              "bron": "nh-cultuur",
-              "bericht": "time-out na 45.0s bij nh-cultuur",
-              "duurSec": 45,
-              "opeenvolgendFout": 1
-            }
-          ],
-          "regels": [
-            "[nh-cultuur] scrapen mislukt na 45s (1x achter elkaar): time-out na 45.0s bij nh-cultuur"
-          ]
+          }
         },
         "tekst": {
           "tellers": {
@@ -11830,36 +11633,7 @@
                 "gemTekens": 1070
               }
             }
-          },
-          "voorbeelden": [
-            {
-              "bron": "stroomstoringkaart",
-              "methode": "lijst",
-              "kop": "Stroomstoring in Volendam",
-              "tekensVoor": 410,
-              "tekensNa": 383,
-              "alineas": 1,
-              "rommelRegelsWeg": 0,
-              "alineasHerleid": false,
-              "begin": "De storing begon op 26 november 2026 om 08:10. Ongeveer 300 huishoudens zijn zonder stroom. Netbeheerder: Liander. Soort: gepland onderhoud, aangekondigd door de netbeheerder. Oorzaak: Geplande werkzaamheden. Postcodes: ",
-              "eind": "er, de Damcoogh, De Hemmes en 2 andere straten in die buurt. Bron: Stroomstoringkaart, met gegevens van de netbeheerder."
-            },
-            {
-              "bron": "DeOrkaan",
-              "methode": "run",
-              "kop": "Verlengde Stellingweg komend weekend dicht 🎥",
-              "tekensVoor": 1270,
-              "tekensNa": 1272,
-              "alineas": 3,
-              "rommelRegelsWeg": 0,
-              "alineasHerleid": true,
-              "begin": "De nieuwe fietstunnel bij bedrijventerrein Skoon in Oostzaan gaat morgen – vrijdag 27 november – om 20.00 uur open. Goed nieuws voor fietsers die niet over de gelijkvloerse fietsoversteek met verkeerslichten bij de kruis",
-              "eind": "r Piet Bakker, met informatie van Aanpak Verkeersdruk Thorbeckeweg. Foto’s: Rens Kamminga, Arnold Brow en Kees Malingré."
-            }
-          ],
-          "regels": [
-            "Dekking volledige tekst: 297/297 berichten (100%)."
-          ]
+          }
         },
         "jubileum": {
           "tellers": {
@@ -11868,20 +11642,14 @@
             "uitgesloten": 0,
             "alRoodDoorPrioriteit": 0
           },
-          "waarden": {},
-          "voorbeelden": [],
-          "regels": []
+          "waarden": {}
         },
         "bronRood": {
           "tellers": {
             "rood": 1,
             "alRood": 57
           },
-          "waarden": {},
-          "voorbeelden": [],
-          "regels": [
-            "ROOD (stroomstoringkaart): Stroomstoring in Volendam (Stroomstoring in Zaanstreek-Waterland)"
-          ]
+          "waarden": {}
         },
         "samengesteld": {
           "tellers": {},
@@ -11900,9 +11668,7 @@
               "uitgesteld": 3,
               "geenAI": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "besluitenlijst": {
           "tellers": {},
@@ -11919,9 +11685,7 @@
               "klaar": 0,
               "fouten": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "verslag": {
           "tellers": {},
@@ -11939,9 +11703,7 @@
               "klaar": 0,
               "fouten": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "dossiers": {
           "tellers": {
@@ -11963,9 +11725,7 @@
             "dossiersActief": 0,
             "modus": "log",
             "dossiers": []
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "run": {
           "tellers": {},
@@ -11975,9 +11735,7 @@
             "aiVerzoeken": 2,
             "geminiDagGebruikt": "5/80",
             "duurSeconden": 60
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         }
       }
     },
@@ -19465,56 +19223,436 @@
           "regels": []
         }
       }
+    },
+    {
+      "tijd": "2026-12-01T10:41:37.892Z",
+      "duurMs": 86743,
+      "onderdelen": {
+        "spelling": {
+          "tellers": {},
+          "waarden": {},
+          "voorbeelden": [],
+          "regels": [
+            "Nederlands woordenboek geladen."
+          ]
+        },
+        "bronnen": {
+          "tellers": {
+            "gescrapet": 19,
+            "fout": 0,
+            "leegZonderFout": 6
+          },
+          "waarden": {
+            "leegZonderFoutLijst": [
+              "ibabs-collegeberichten",
+              "vervoerregio-aanbesteding",
+              "zaanstad-moties",
+              "zaanstad-schriftelijke-vragen",
+              "zaanstad-camera",
+              "stroomstoringkaart"
+            ]
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "ai": {
+          "tellers": {
+            "fout-http-401": 24
+          },
+          "waarden": {
+            "perModelVandaag": {
+              "gemini-flash-lite-latest": 0,
+              "gemini-3.1-flash-lite": 0,
+              "gemini-2.5-flash-lite": 0,
+              "gemini-flash-latest": 0,
+              "gemini-3.6-flash": 0,
+              "gemini-3-flash-preview": 0,
+              "gemini-3-flash": 0
+            }
+          },
+          "voorbeelden": [
+            {
+              "bron": "ibabs-ingekomen-stukken",
+              "kop": "Dringende zorgen over verkeersveiligheid Vaartdijk Assendelft en afhandeling bewonersmeld…",
+              "modus": "volledig",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "ibabs-ingekomen-stukken",
+              "kop": "Kennisgeving gemeenteraad Zaanstad - 28-11-2026",
+              "modus": "volledig",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "ibabs-ingekomen-stukken",
+              "kop": "Vrijwillige schuldhulp een warm hart met impact, ook in uw gemeente",
+              "modus": "volledig",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "nh-actueel",
+              "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spr…",
+              "modus": "volledig",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "nh-actueel",
+              "kop": "Onderhoud busbaan Nieuw-Vennep loopt door tot 14 december",
+              "modus": "volledig",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "nh-actueel",
+              "kop": "Fietstunnel N201 Hoofddorp gesloten voor onderhoud",
+              "modus": "volledig",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "rechtspraak-noord-holland",
+              "kop": "ECLI:NL:RBNHO:2026:16391 Rechtbank Noord-Holland, 23-11-2026, HAA 25/2962",
+              "modus": "volledig",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "bekendmakingen",
+              "kop": "Melding toepassen grond en baggerspecie - Nabij Bob Angelostraat 29 Zaandam , 19 meter ri…",
+              "modus": "volledig",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            }
+          ],
+          "regels": [
+            "24x http-401: HTTP 401: API key not valid. Please pass a valid API key. (bronnen: ibabs-ingekomen-stukken, nh-actueel, rechtspraak-noord-holland, bekendmakingen, DeOrkaan, vervoerregio-overzichten)"
+          ]
+        },
+        "tekst": {
+          "tellers": {
+            "aangeboden": 22,
+            "geschreven": 22,
+            "teOudOvergeslagen": 0,
+            "leegOvergeslagen": 0,
+            "rommelRegelsWeg": 2,
+            "alineasHerleid": 7,
+            "titelHerhalingWeg": 0,
+            "methode-run": 10,
+            "methode-lijst": 1,
+            "methode-artikel": 10,
+            "methode-pagina": 1,
+            "oudeBestandenOvergezet": 0,
+            "dagbestandenVerwijderd": 1,
+            "bytesVerwijderd": 20245
+          },
+          "waarden": {
+            "oudsteDagbestand": "2026-11-17",
+            "dekkingPct": 100,
+            "berichtenZonderTekst": 0,
+            "dekkingPerBron": {
+              "rechtspraak-noord-holland": {
+                "berichten": 1,
+                "metTekst": 1,
+                "pct": 100,
+                "gemTekens": 6009
+              },
+              "nh-actueel": {
+                "berichten": 34,
+                "metTekst": 34,
+                "pct": 100,
+                "gemTekens": 2967
+              },
+              "bekendmakingen": {
+                "berichten": 24,
+                "metTekst": 24,
+                "pct": 100,
+                "gemTekens": 5600
+              },
+              "DeOrkaan": {
+                "berichten": 164,
+                "metTekst": 164,
+                "pct": 100,
+                "gemTekens": 2576
+              },
+              "vervoerregio-overzichten": {
+                "berichten": 5,
+                "metTekst": 5,
+                "pct": 100,
+                "gemTekens": 7492
+              },
+              "zaanstad-schriftelijke-vragen": {
+                "berichten": 5,
+                "metTekst": 5,
+                "pct": 100,
+                "gemTekens": 8067
+              },
+              "zaanstad-moties": {
+                "berichten": 16,
+                "metTekst": 16,
+                "pct": 100,
+                "gemTekens": 1055
+              },
+              "stroomstoringkaart": {
+                "berichten": 67,
+                "metTekst": 67,
+                "pct": 100,
+                "gemTekens": 323
+              },
+              "ibabs-ingekomen-stukken": {
+                "berichten": 19,
+                "metTekst": 19,
+                "pct": 100,
+                "gemTekens": 5021
+              },
+              "omgevingsdienstnoordzeekanaal": {
+                "berichten": 3,
+                "metTekst": 3,
+                "pct": 100,
+                "gemTekens": 2005
+              },
+              "ibabs-collegeberichten": {
+                "berichten": 15,
+                "metTekst": 15,
+                "pct": 100,
+                "gemTekens": 6331
+              }
+            }
+          },
+          "voorbeelden": [
+            {
+              "bron": "nh-actueel",
+              "methode": "run",
+              "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spre",
+              "tekensVoor": 3384,
+              "tekensNa": 3177,
+              "alineas": 7,
+              "rommelRegelsWeg": 2,
+              "alineasHerleid": true,
+              "begin": "De 44 Noord-Hollandse gemeenten bieden samen 14.142 opvangplekken voor asielzoekers aan voor de periode 2027 en 2028. Dat is 95 procent van de provinciale opgave van 14.905 plekken. Commissaris van de Koning Arthur van D",
+              "eind": "Holland is hier te bekijken: Provinciaal verslag asielopvang Noord-Holland - tweede cyclus spreidingswet (2026-2028).pdf"
+            },
+            {
+              "bron": "bekendmakingen",
+              "methode": "run",
+              "kop": "Melding toepassen grond en baggerspecie - Nabij Bob Angelostraat 29 Zaandam , 19 meter ric",
+              "tekensVoor": 450,
+              "tekensNa": 450,
+              "alineas": 1,
+              "rommelRegelsWeg": 0,
+              "alineasHerleid": false,
+              "begin": "De Omgevingsdienst Noordzeekanaalgebied maakt bekend dat zij een melding heeft ontvangen. Onderwerp: Melding toepassen grond en baggerspecie Aanvrager: Kleywegen B.V. Zaaknummer: OD2026-0074397 DSO nummer: 2026112301463 ",
+              "eind": "t. Heeft u een vraag over deze zaak dan kunt u gebruik maken van dit webformulier. Er wordt dan contact met u opgenomen."
+            },
+            {
+              "bron": "DeOrkaan",
+              "methode": "run",
+              "kop": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger",
+              "tekensVoor": 2850,
+              "tekensNa": 2855,
+              "alineas": 6,
+              "rommelRegelsWeg": 0,
+              "alineasHerleid": true,
+              "begin": "Het verzet tegen het verdwijnen van de poller in de Czaar Peterstraat gaat door. Ook Bas Sommeijer, die sinds 2000 aan de Hoge Horn woont, heeft bezwaar gemaakt. Ze maakt zich vooral zorgen over de veiligheid van voetgan",
+              "eind": "p basis van het bezwaarschrift van Bas Sommeijer en eerdere artikelen van De Orkaan. Foto’s: De Orkaan en Bas Sommeijer."
+            },
+            {
+              "bron": "vervoerregio-overzichten",
+              "methode": "lijst",
+              "kop": "Implementatie nieuw metronetwerk en maatregelenpakket",
+              "tekensVoor": 14958,
+              "tekensNa": 14982,
+              "alineas": 27,
+              "rommelRegelsWeg": 0,
+              "alineasHerleid": true,
+              "begin": "Soort: Toezeggingen. Datum: 06-10-2026. Toezegging: Het rapport van Goudappel 'Impactanalyse Reizigersgroei Van der Madeweg' wordt na verschijning gedeeld met de regioraad, behalve waar het bedrijfsgevoelige informatie b",
+              "eind": " werkgroep. In deze tweede werksessie is overeenstemming bereikt over de resultaten en conclusies. Dit vormde input voor"
+            },
+            {
+              "bron": "ibabs-ingekomen-stukken",
+              "methode": "run",
+              "kop": "Dringende zorgen over verkeersveiligheid Vaartdijk Assendelft en afhandeling bewonersmeldi",
+              "tekensVoor": 437,
+              "tekensNa": 432,
+              "alineas": 6,
+              "rommelRegelsWeg": 0,
+              "alineasHerleid": false,
+              "begin": "Anoniem\n\nTer kennisname, afdoening door college B&W, de raad ontvangt een kopie van de afdoening\n\nOnderwerp: Dringende zorgen over verkeersveiligheid Vaartdijk Assendelft en afhandeling bewonersmeldingen\n\nToelichting: De",
+              "eind": "atst\n\nAfzender: Anoniem\n\nAdvies: Ter kennisname, afdoening door college B&W, de raad ontvangt een kopie van de afdoening"
+            },
+            {
+              "bron": "rechtspraak-noord-holland",
+              "methode": "artikel",
+              "kop": "ECLI:NL:RBNHO:2026:16391 Rechtbank Noord-Holland, 23-11-2026, HAA 25/2962",
+              "tekensVoor": 5999,
+              "tekensNa": 6009,
+              "alineas": 11,
+              "rommelRegelsWeg": 0,
+              "alineasHerleid": true,
+              "begin": "RECHTBANK NOORD-HOLLAND Zittingsplaats Haarlem Bestuursrecht zaaknummer: HAA 25 /2962 uitspraak van de enkelvoudige kamer van 23 november 2026 in de zaak tussen [eisers] , uit Marken , eisers (gemachtigden: mr. R.J. Gras",
+              "eind": "gebruiken van gronden en bouwwerken in strijd met het bestemmingsplan, mits dit gebruik niet in strijd is met een goede…"
+            },
+            {
+              "bron": "zaanstad-kalender",
+              "methode": "artikel",
+              "kop": "Zaanstad Beraad",
+              "tekensVoor": 1144,
+              "tekensNa": 1144,
+              "alineas": 31,
+              "rommelRegelsWeg": 0,
+              "alineasHerleid": false,
+              "begin": "1 december 2026 - 19:00 - 23:00\n\nTijdens de vergaderingen van het Zaanstad Beraad en de gemeenteraad worden filmopnamen gemaakt die op internet worden uitgezonden.\n\nZaanstad Beraad Zaal 6\n\n19:00 - 22:35\n\nZaanstad Beraad ",
+              "eind": "0 - 6. Gelegenheid tot wisselen zaal\n\n21:35 - 7. Algemeen Delegatiebesluit Zaanstad 2026\n\n22:35 - 8. Einde vergaderavond"
+            }
+          ],
+          "regels": [
+            "Dekking volledige tekst: 353/353 berichten (100%)."
+          ]
+        },
+        "jubileum": {
+          "tellers": {
+            "nieuwsRood": 0,
+            "agendaRood": 0,
+            "uitgesloten": 0,
+            "alRoodDoorPrioriteit": 0
+          },
+          "waarden": {},
+          "voorbeelden": [],
+          "regels": []
+        },
+        "bronRood": {
+          "tellers": {
+            "rood": 0,
+            "alRood": 71
+          },
+          "waarden": {},
+          "voorbeelden": [],
+          "regels": []
+        },
+        "samengesteld": {
+          "tellers": {},
+          "waarden": {
+            "modus": "schaduw",
+            "stats": {
+              "stukken": 77,
+              "groepen": 1,
+              "nieuw": 0,
+              "bijgewerkt": 0,
+              "ongewijzigd": 0,
+              "afgewezenEerder": 0,
+              "aiGevraagd": 0,
+              "aiNee": 0,
+              "afgekeurd": 0,
+              "uitgesteld": 1,
+              "geenAI": 0
+            }
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "besluitenlijst": {
+          "tellers": {},
+          "waarden": {
+            "modus": "schaduw",
+            "stats": {
+              "vergaderingen": 4,
+              "gecontroleerd": 1,
+              "besluitenlijstGevonden": 0,
+              "aiGevraagd": 0,
+              "alineasAI": 0,
+              "alineasCode": 0,
+              "afgekeurd": 0,
+              "klaar": 0,
+              "fouten": 0
+            }
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "verslag": {
+          "tellers": {},
+          "waarden": {
+            "modus": "schaduw",
+            "stats": {
+              "vergaderingen": 4,
+              "gecontroleerd": 2,
+              "verslagGevonden": 0,
+              "aiGevraagd": 0,
+              "onderwerpen": 0,
+              "berichten": 0,
+              "overgeslagen": 0,
+              "afgekeurd": 0,
+              "klaar": 0,
+              "fouten": 0
+            }
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "dossiers": {
+          "tellers": {
+            "stubsNieuw": 6,
+            "stubsVerlopen": 0,
+            "aiControles": 3,
+            "aiJa": 0,
+            "aiNee": 0,
+            "aiFout": 3,
+            "nieuweDossiers": 0,
+            "itemsToegevoegd": 0,
+            "dossiersVerlopen": 0
+          },
+          "waarden": {
+            "kandidatenDezeRun": [
+              "schriftelijk (9)",
+              "onderhoud (6)",
+              "metronetwerk (5)",
+              "participati (5)",
+              "middenbeemster (5)",
+              "werkzaamhed (5)"
+            ],
+            "stubsTotaal": 496,
+            "verhalen": 458,
+            "kandidaten": 6,
+            "dossiersActief": 1,
+            "modus": "log",
+            "dossiers": [
+              "Zaanse Schans (9)"
+            ]
+          },
+          "voorbeelden": [],
+          "regels": [
+            "AI-controle van \"schriftelijk\" mislukte (volgende run opnieuw): HTTP 401: API key not valid. Please pass a valid API key.",
+            "AI-controle van \"onderhoud\" mislukte (volgende run opnieuw): HTTP 401: API key not valid. Please pass a valid API key.",
+            "AI-controle van \"metronetwerk\" mislukte (volgende run opnieuw): HTTP 401: API key not valid. Please pass a valid API key."
+          ]
+        },
+        "run": {
+          "tellers": {},
+          "waarden": {
+            "berichten": 366,
+            "agendaItems": 73,
+            "aiVerzoeken": 0,
+            "geminiDagGebruikt": "0/80",
+            "duurSeconden": 87
+          },
+          "voorbeelden": [],
+          "regels": []
+        }
+      }
     }
   ],
   "dagen": {
-    "2026-11-17": {
-      "runs": 27,
-      "tellers": {
-        "bronnen": {
-          "gescrapet": 175,
-          "fout": 7,
-          "leegZonderFout": 90
-        },
-        "tekst": {
-          "oudeBestandenOvergezet": 0,
-          "dagbestandenVerwijderd": 1,
-          "bytesVerwijderd": 45524,
-          "aangeboden": 23,
-          "geschreven": 23,
-          "teOudOvergeslagen": 0,
-          "leegOvergeslagen": 0,
-          "rommelRegelsWeg": 6,
-          "alineasHerleid": 17,
-          "titelHerhalingWeg": 0,
-          "methode-run": 20,
-          "methode-lijst": 2,
-          "methode-artikel": 1
-        },
-        "jubileum": {
-          "nieuwsRood": 0,
-          "agendaRood": 0,
-          "uitgesloten": 0,
-          "alRoodDoorPrioriteit": 27
-        },
-        "dossiers": {
-          "stubsNieuw": 9,
-          "stubsVerlopen": 0,
-          "aiControles": 0,
-          "aiJa": 0,
-          "aiNee": 0,
-          "aiFout": 0,
-          "nieuweDossiers": 0,
-          "itemsToegevoegd": 0,
-          "dossiersVerlopen": 0
-        },
-        "run": {},
-        "bronRood": {
-          "rood": 0,
-          "alRood": 0
-        }
-      }
-    },
     "2026-11-18": {
       "runs": 27,
       "tellers": {
@@ -20209,6 +20347,61 @@
           "aiFout": 4,
           "nieuweDossiers": 0,
           "itemsToegevoegd": 1,
+          "dossiersVerlopen": 0
+        },
+        "run": {}
+      }
+    },
+    "2026-12-01": {
+      "runs": 1,
+      "tellers": {
+        "spelling": {},
+        "bronnen": {
+          "gescrapet": 19,
+          "fout": 0,
+          "leegZonderFout": 6
+        },
+        "ai": {
+          "fout-http-401": 24
+        },
+        "tekst": {
+          "aangeboden": 22,
+          "geschreven": 22,
+          "teOudOvergeslagen": 0,
+          "leegOvergeslagen": 0,
+          "rommelRegelsWeg": 2,
+          "alineasHerleid": 7,
+          "titelHerhalingWeg": 0,
+          "methode-run": 10,
+          "methode-lijst": 1,
+          "methode-artikel": 10,
+          "methode-pagina": 1,
+          "oudeBestandenOvergezet": 0,
+          "dagbestandenVerwijderd": 1,
+          "bytesVerwijderd": 20245
+        },
+        "jubileum": {
+          "nieuwsRood": 0,
+          "agendaRood": 0,
+          "uitgesloten": 0,
+          "alRoodDoorPrioriteit": 0
+        },
+        "bronRood": {
+          "rood": 0,
+          "alRood": 71
+        },
+        "samengesteld": {},
+        "besluitenlijst": {},
+        "verslag": {},
+        "dossiers": {
+          "stubsNieuw": 6,
+          "stubsVerlopen": 0,
+          "aiControles": 3,
+          "aiJa": 0,
+          "aiNee": 0,
+          "aiFout": 3,
+          "nieuweDossiers": 0,
+          "itemsToegevoegd": 0,
           "dossiersVerlopen": 0
         },
         "run": {}

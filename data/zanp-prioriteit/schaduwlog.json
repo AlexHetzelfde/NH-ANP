@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-11-30T21:14:05.885Z",
+  "gegenereerdOp": "2026-12-01T10:41:37.892Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,21 +10,21 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 21,
-      "lokaal": 19,
-      "opgehaald": 2,
-      "mislukt": 0,
+      "werklijst": 22,
+      "lokaal": 11,
+      "opgehaald": 6,
+      "mislukt": 5,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 11,
-    "vergeten": 1,
-    "tekstenOpgeruimd": 0,
+    "bewijsNieuw": 0,
+    "vergeten": 11,
+    "tekstenOpgeruimd": 1,
     "tekstDekkingPct": 100,
-    "stukken": 781,
+    "stukken": 792,
     "bewijsStukken": 133,
-    "kandidaten": 21,
-    "metAnker": 21,
-    "zonderAnker": 0,
+    "kandidaten": 38,
+    "metAnker": 37,
+    "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
@@ -38,14 +38,14 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 846,
-      "verhalen": 663,
-      "metMeerStukken": 91,
+      "stukken": 858,
+      "verhalen": 674,
+      "metMeerStukken": 92,
       "bijgesneden": 0,
       "teGroot": 0,
       "aiGevraagd": 24,
       "aiBanden": 0,
-      "metRoute": 3,
+      "metRoute": 2,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 3
@@ -53,17 +53,72 @@
   },
   "top": [
     {
+      "key": "a:053eab63f6",
+      "soort": "agenda",
+      "kop": "Regioraad",
+      "S": 0.53,
+      "Sa": 0.53,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.6,
+      "Kp": 0.29,
+      "n": 8,
+      "dagen": 8,
+      "bronnen": 2,
+      "ankers": [
+        "regiorad",
+        "inhoud"
+      ],
+      "bewijs": [
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-08T23:00:00.000Z",
+          "c": 0.69,
+          "plek": "intro",
+          "titel": "Flexibiliteit in begrotingsuitwerking voor OV en deelmobiliteit"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-23T23:00:00.000Z",
+          "c": 0.67,
+          "plek": "intro",
+          "titel": "Implementatie nieuw metronetwerk en maatregelen"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-03T11:00:54.646Z",
+          "c": 0.67,
+          "plek": "intro",
+          "titel": "Dienstregeling en rituitval EBS"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-19T23:00:44.960Z",
+          "c": 0.67,
+          "plek": "intro",
+          "titel": "Verlaag tarieven OV"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-22T23:00:00.000Z",
+          "c": 0.64,
+          "plek": "intro",
+          "titel": "Aanvullende vragen nieuwe ov-abonnementenstructuur"
+        }
+      ]
+    },
+    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589",
       "soort": "nieuws",
       "kop": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans",
-      "S": 0.54,
-      "Sa": 0.54,
+      "S": 0.42,
+      "Sa": 0.42,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.75,
-      "Kp": 0.47,
-      "n": 5,
-      "dagen": 2,
+      "K": 0.72,
+      "Kp": 0.45,
+      "n": 4,
+      "dagen": 1,
       "bronnen": 2,
       "ankers": [
         "schan",
@@ -79,13 +134,6 @@
           "c": 1,
           "plek": "kop",
           "titel": "Zaanstad wil vrijwillige bijdragen voor Zaanse Schans"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "c": 0.85,
-          "plek": "kop",
-          "titel": "Zaanse Schans: vrijwillige bijdrage werkt eigenlijk nergens en is nooit kostendekkend"
         },
         {
           "bron": "zaanstad-moties",
@@ -114,12 +162,12 @@
       "key": "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-11-30-c4893a",
       "soort": "nieuws",
       "kop": "Stroomstoring in Middenbeemster",
-      "S": 0.4,
-      "Sa": 0.4,
+      "S": 0.38,
+      "Sa": 0.38,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.92,
-      "Kp": 0.72,
+      "K": 0.91,
+      "Kp": 0.71,
       "n": 3,
       "dagen": 2,
       "bronnen": 2,
@@ -155,12 +203,12 @@
       "key": "a:aea0d9f918",
       "soort": "agenda",
       "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
-      "S": 0.28,
-      "Sa": 0.28,
+      "S": 0.27,
+      "Sa": 0.27,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.34,
-      "Kp": 0.12,
+      "K": 0.33,
+      "Kp": 0.11,
       "n": 8,
       "dagen": 6,
       "bronnen": 1,
@@ -212,12 +260,12 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/aa4d222f-e2fc-4fa9-b8a0-062cba136ad4",
       "soort": "nieuws",
       "kop": "Motie verworpen: verplichte participatie bij afwijkende bouwplannen",
-      "S": 0.22,
-      "Sa": 0.22,
+      "S": 0.21,
+      "Sa": 0.21,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.64,
-      "Kp": 0.42,
+      "K": 0.63,
+      "Kp": 0.41,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -244,11 +292,11 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/092e1f4c-2aa8-468e-be97-c9b019f08f6d",
       "soort": "nieuws",
       "kop": "Motie verworpen: vrijwillig blijft vrijwillig",
-      "S": 0.21,
-      "Sa": 0.21,
+      "S": 0.2,
+      "Sa": 0.2,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.49,
+      "K": 0.48,
       "Kp": 0.18,
       "n": 2,
       "dagen": 2,
@@ -285,6 +333,50 @@
       ]
     },
     {
+      "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/e06ae510-c26b-4cdd-a336-a3cd63625878",
+      "soort": "nieuws",
+      "kop": "Implementatie nieuw metronetwerk en maatregelenpakket",
+      "S": 0.14,
+      "Sa": 0.14,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 1,
+      "Kp": 0.73,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 1,
+      "ankers": [
+        "implementati",
+        "matregelenpakket",
+        "metronetwerk",
+        "reizigersgroei",
+        "eindrapportag",
+        "goudappel",
+        "impactanalys",
+        "madeweg",
+        "verschijning",
+        "bedrijfsgevoelig",
+        "drese",
+        "metrostation"
+      ],
+      "bewijs": [
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-12T23:00:00.000Z",
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Proefweekend nieuw metronetwerk en onveiligheid Van der Madeweg"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-09T23:00:00.000Z",
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Nieuw metronetwerk Amsterdam"
+        }
+      ]
+    },
+    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/12b3e6b9-ccf3-4ec6-a4f7-1acde9f73908",
       "soort": "nieuws",
       "kop": "Motie verworpen: Kies voor leefbaarheid en daarom tegen erfgoedstatus schootsvelden",
@@ -293,7 +385,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.36,
-      "Kp": 0.12,
+      "Kp": 0.11,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -341,9 +433,72 @@
         {
           "bron": "zaanstad-moties",
           "datum": "2026-11-26T23:44:02.859Z",
-          "c": 0.39,
+          "c": 0.4,
           "plek": "tekst",
           "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans"
+        }
+      ]
+    },
+    {
+      "key": "a:462a1ee306",
+      "soort": "agenda",
+      "kop": "Zaanstad Beraad",
+      "S": 0.07,
+      "Sa": 0.07,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.26,
+      "Kp": 0.1,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "toekomstbeld",
+        "analys",
+        "radzal",
+        "grondstoffenplan",
+        "centrum",
+        "vergaderzal",
+        "vragenur",
+        "pauze",
+        "concept",
+        "wissel",
+        "fractie"
+      ],
+      "bewijs": [
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-17T23:00:00.000Z",
+          "c": 0.43,
+          "plek": "tekst",
+          "titel": "Besluitenlijst B&W 10-11-2026"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-557870.html",
+      "soort": "nieuws",
+      "kop": "Melding toepassen grond en baggerspecie - Nabij Molenwerf 98 Koog aan de Zaan , 7 meter richting oosten",
+      "S": 0.07,
+      "Sa": 0.07,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.17,
+      "Kp": 0.17,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "molenwerf",
+        "veken"
+      ],
+      "bewijs": [
+        {
+          "bron": "bekendmakingen",
+          "datum": "2026-11-23T23:00:00.000Z",
+          "c": 0.75,
+          "plek": "intro",
+          "titel": "Melding toepassen grond en baggerspecie - Nabij Clusiusstraat 165 Zaandam , 46 meter richting zuidwesten"
         }
       ]
     },
@@ -378,8 +533,8 @@
       "key": "a:e38b5e1899",
       "soort": "agenda",
       "kop": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam",
-      "S": 0.06,
-      "Sa": 0.06,
+      "S": 0.05,
+      "Sa": 0.05,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.16,
@@ -402,11 +557,48 @@
       ]
     },
     {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
+      "soort": "nieuws",
+      "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
+      "S": 0.05,
+      "Sa": 0.05,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.17,
+      "Kp": 0.16,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "opvangplek",
+        "spreidingswet",
+        "hollands",
+        "asiel",
+        "migrati",
+        "gevragd",
+        "brink",
+        "commissaris",
+        "arthur",
+        "procent",
+        "koning",
+        "asielzoeker"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-17T23:00:00.000Z",
+          "c": 0.31,
+          "plek": "tekst",
+          "titel": "De dag die je wist dat zou komen: Noord-Holland krijgt eigen lied"
+        }
+      ]
+    },
+    {
       "key": "a:13de5744fa",
       "soort": "agenda",
       "kop": "Afwijzing verzoek tot handhaving verwijderen laadpaal Leverkruidweg t.h.v. Fluitekruidweg 1.",
-      "S": 0.05,
-      "Sa": 0.05,
+      "S": 0.04,
+      "Sa": 0.04,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.16,
@@ -428,35 +620,6 @@
           "c": 0.85,
           "plek": "kop",
           "titel": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam"
-        }
-      ]
-    },
-    {
-      "key": "a:4b9ea65ea4",
-      "soort": "agenda",
-      "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-      "S": 0.02,
-      "Sa": 0.02,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "academi",
-        "schrijf",
-        "najar",
-        "maling"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-kalender",
-          "datum": "2026-11-05T04:00:52.742Z",
-          "c": 0.66,
-          "plek": "intro",
-          "titel": "Workshop: Participatie bij opvanglocaties en Hoe ga je om met emoties bij participatie"
         }
       ]
     },
@@ -488,6 +651,91 @@
       ]
     },
     {
+      "key": "a:4b9ea65ea4",
+      "soort": "agenda",
+      "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "najar_schrijf",
+        "academi_najar"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:e18d92579a",
+      "soort": "agenda",
+      "kop": "Zaanstad Beraad",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.13,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "andelhouder",
+        "geheim",
+        "sessi",
+        "radzal",
+        "verbrakking",
+        "delegatiebesluit",
+        "vergaderzal",
+        "algemen",
+        "veiligheidsplan",
+        "vergaderavond"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:a33fc39dc9",
+      "soort": "agenda",
+      "kop": "EXTRA DATUM VOOR Maling Academie Najaar 2026",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "extra_datum",
+        "maling_academi",
+        "academi_najar"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:d168d461ce",
+      "soort": "agenda",
+      "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "najar_schrijf",
+        "academi_najar"
+      ],
+      "bewijs": []
+    },
+    {
       "key": "a:07b798f88b",
       "soort": "agenda",
       "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
@@ -503,6 +751,27 @@
       "ankers": [
         "pardebloemweg",
         "moske"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:04822ca725",
+      "soort": "agenda",
+      "kop": "Jaap Schipperlezing | De winnaars van de Jonge Maaskantprijs 2026!",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "schipperlezing",
+        "maskantprij",
+        "jonge",
+        "winnar"
       ],
       "bewijs": []
     },
@@ -527,6 +796,68 @@
       "bewijs": []
     },
     {
+      "key": "a:ce65f6086a",
+      "soort": "agenda",
+      "kop": "Save the date: is cultuur een kostenpost of motor voor de ontwikkeling van de stad?",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "kostenpost",
+        "motor",
+        "cultur",
+        "westzijd",
+        "ontwikkeling",
+        "bullekerk",
+        "save"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2026:16391&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken",
+      "soort": "nieuws",
+      "kop": "ECLI:NL:RBNHO:2026:16391 Rechtbank Noord-Holland, 23-11-2026, HAA 25/2962",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.15,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "rbnho",
+        "ecli",
+        "zittingsplat"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-557950.html",
+      "soort": "nieuws",
+      "kop": "Melding toepassen grond en baggerspecie - Nabij Bob Angelostraat 29 Zaandam , 19 meter richting noorden",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.15,
+      "Kp": 0.15,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "angelostrat"
+      ],
+      "bewijs": []
+    },
+    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/43603594-3a03-44bc-9671-5649bc99e104",
       "soort": "nieuws",
       "kop": "Schriftelijke vragen: Artikel 51 vragen DZ-Forum inzake verbrakking",
@@ -547,7 +878,8 @@
         "inzak",
         "vortgang",
         "polder",
-        "coalitieakkord"
+        "coalitieakkord",
+        "uitvoeringsplan"
       ],
       "bewijs": []
     },
@@ -630,6 +962,93 @@
         "hofddorp",
         "fietstunnel",
         "kruisweg"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/ac60a361-4ab3-4331-ae0a-afc64106bfd2",
+      "soort": "nieuws",
+      "kop": "Dringende zorgen over verkeersveiligheid Vaartdijk Assendelft en afhandeling bewonersmeldingen",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.22,
+      "Kp": 0.22,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "vartdijk",
+        "bewonersmelding",
+        "afhandeling",
+        "dringend"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/815bcb8f-76fe-49ea-9ae6-01807f2e3342",
+      "soort": "nieuws",
+      "kop": "Kennisgeving gemeenteraad Zaanstad - 28-11-2026",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.38,
+      "Kp": 0.23,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "iskcon",
+        "verzond",
+        "identificatieverzoek",
+        "intergementelijk",
+        "radsgriffi",
+        "kopie",
+        "afstemming",
+        "iskconcar",
+        "radha",
+        "acyuta",
+        "hello",
+        "afdoening"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/742064bd-1845-4533-9913-a4024717c691",
+      "soort": "nieuws",
+      "kop": "Vrijwillige schuldhulp een warm hart met impact, ook in uw gemeente",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.68,
+      "Kp": 0.57,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "schuldhulp",
+        "vrijwillig"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-555386.html",
+      "soort": "nieuws",
+      "kop": "Melding graven bodem - Nabij Spoorland 41 Koog aan de Zaan , 61 meter richting westen",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.15,
+      "Kp": 0.15,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "sporland"
       ],
       "bewijs": []
     },
@@ -725,208 +1144,6 @@
     "aiPerVerzoek": 6
   },
   "dagen": {
-    "2026-11-17": {
-      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/593d6a59-4139-4b53-b3f6-9f52ba69d796": {
-        "kop": "Implementatie nieuw metronetwerk en maatregelen",
-        "S": 0.37,
-        "route": "aanhoudend",
-        "K": 0.64,
-        "n": 2,
-        "bronnen": 1
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Kruispunt_Wibautstraat_Thorbeckeweg_N516_in_Zaandam_4_maanden_dicht_wegens_werkzaamheden": {
-        "kop": "Kruispunt Wibautstraat/Thorbeckeweg (N516) in Zaandam 4 maanden dicht wegens werkzaamheden",
-        "S": 0.22,
-        "route": "aanhoudend",
-        "K": 0.58,
-        "n": 3,
-        "bronnen": 1
-      },
-      "a:a0100eb92c": {
-        "kop": "Molens openen deuren ter ere van 80 jaar UNESCO",
-        "S": 0.14,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:aea0d9f918": {
-        "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
-        "S": 0.11,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:adb796eec6": {
-        "kop": "Sluiting woning Nienke van Hichtumstraat 4 te Zaandam",
-        "S": 0.09,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:ce4ae67b87": {
-        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-        "S": 0.07,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:4b9ea65ea4": {
-        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-        "S": 0.07,
-        "route": "aanhoudend",
-        "K": 0,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:df64e6f44d": {
-        "kop": "Zaanstad Beraad",
-        "S": 0.06,
-        "route": "aanhoudend",
-        "K": 0.13,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:4e43e184bd": {
-        "kop": "Raadsvergadering",
-        "S": 0.03,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:e26813c04c": {
-        "kop": "Geweigerde huisvestingsvergunning Klipperstraat 37 te Zaandam - Microsoft Teams",
-        "S": 0.03,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:54bf0d34fe": {
-        "kop": "Verkeersbesluit plaatsen laadpaal voor elektrische auto's locatie Kaaikhof te Assendelft",
-        "S": 0.02,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:7f80a7d896": {
-        "kop": "Webinar ‘De wooncoöperatie’",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:d687f6b7ef": {
-        "kop": "Bestuurlijke boete kamerverhuur Klipperstraat 37 te Zaandam - Microsoft Teams",
-        "S": 0,
-        "route": "geen",
-        "K": 0.15,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:e92c9914b6": {
-        "kop": "Zaanstad Beraad",
-        "S": 0,
-        "route": "geen",
-        "K": 0.13,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:63d1539b24": {
-        "kop": "Dag van de Mantelzorg",
-        "S": 0,
-        "route": "geen",
-        "K": 0.2,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:e41b9aa2a8": {
-        "kop": "Kelapa Muda: Kinderen van de Molukken",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:a1d48a4237": {
-        "kop": "Besluit tot invordering last onder dwangsom illegale woningsplitsing De Weer 23 Zaandam",
-        "S": 0,
-        "route": "geen",
-        "K": 0.15,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:85028be697": {
-        "kop": "Regionale Raadsledenbijeenkomst",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:0a13415ebf": {
-        "kop": "Pokertoernooi in de Pelikaan",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:f6354ef2ca": {
-        "kop": "Nationaal Congres Bodemdaling",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:3acacdce09": {
-        "kop": "lunchwebinar: dilemma’s voorleggen aan inwoners",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:37e36d019e": {
-        "kop": "Zaanstad Beraad",
-        "S": 0,
-        "route": "geen",
-        "K": 0.25,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:cabf81de91": {
-        "kop": "Zaans & Reüniek De Waakzaamheid: Hans & Candy Dulfer",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:822c3f1bd8": {
-        "kop": "Werkbezoek: Werkom",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:daf1d6b222": {
-        "kop": "Coverband Back Noise",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      }
-    },
     "2026-11-18": {
       "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-bbd5c0": {
         "kop": "Stroomstoring in Zaandam",
@@ -3549,6 +3766,208 @@
         "S": 0,
         "route": "geen",
         "K": 0.13,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-01": {
+      "a:053eab63f6": {
+        "kop": "Regioraad",
+        "S": 0.53,
+        "route": "aanhoudend",
+        "K": 0.6,
+        "n": 8,
+        "bronnen": 2
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589": {
+        "kop": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans",
+        "S": 0.42,
+        "route": "aanhoudend",
+        "K": 0.72,
+        "n": 4,
+        "bronnen": 2
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-11-30-c4893a": {
+        "kop": "Stroomstoring in Middenbeemster",
+        "S": 0.38,
+        "route": "aanhoudend",
+        "K": 0.91,
+        "n": 3,
+        "bronnen": 2
+      },
+      "a:aea0d9f918": {
+        "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
+        "S": 0.27,
+        "route": "aanhoudend",
+        "K": 0.33,
+        "n": 8,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/aa4d222f-e2fc-4fa9-b8a0-062cba136ad4": {
+        "kop": "Motie verworpen: verplichte participatie bij afwijkende bouwplannen",
+        "S": 0.21,
+        "route": "aanhoudend",
+        "K": 0.63,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/092e1f4c-2aa8-468e-be97-c9b019f08f6d": {
+        "kop": "Motie verworpen: vrijwillig blijft vrijwillig",
+        "S": 0.2,
+        "route": "aanhoudend",
+        "K": 0.48,
+        "n": 2,
+        "bronnen": 1
+      },
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/e06ae510-c26b-4cdd-a336-a3cd63625878": {
+        "kop": "Implementatie nieuw metronetwerk en maatregelenpakket",
+        "S": 0.14,
+        "route": "aanhoudend",
+        "K": 1,
+        "n": 2,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/12b3e6b9-ccf3-4ec6-a4f7-1acde9f73908": {
+        "kop": "Motie verworpen: Kies voor leefbaarheid en daarom tegen erfgoedstatus schootsvelden",
+        "S": 0.11,
+        "route": "aanhoudend",
+        "K": 0.36,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/e24741ff-6abd-493a-8f8e-5b25e6b62082": {
+        "kop": "Motie aangenomen: Herziene Participatieverordening",
+        "S": 0.08,
+        "route": "aanhoudend",
+        "K": 0.14,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:462a1ee306": {
+        "kop": "Zaanstad Beraad",
+        "S": 0.07,
+        "route": "aanhoudend",
+        "K": 0.26,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-557870.html": {
+        "kop": "Melding toepassen grond en baggerspecie - Nabij Molenwerf 98 Koog aan de Zaan , 7 meter richting oosten",
+        "S": 0.07,
+        "route": "aanhoudend",
+        "K": 0.17,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:860bf35798": {
+        "kop": "Tegen verkeersbesluit 10407261 plaatsen laadpaal locatie Saendelverlaan Assendelft",
+        "S": 0.06,
+        "route": "aanhoudend",
+        "K": 0.31,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:e38b5e1899": {
+        "kop": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam",
+        "S": 0.05,
+        "route": "aanhoudend",
+        "K": 0.16,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan": {
+        "kop": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvangplekken voor de spreidingswet aan",
+        "S": 0.05,
+        "route": "aanhoudend",
+        "K": 0.17,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:13de5744fa": {
+        "kop": "Afwijzing verzoek tot handhaving verwijderen laadpaal Leverkruidweg t.h.v. Fluitekruidweg 1.",
+        "S": 0.04,
+        "route": "aanhoudend",
+        "K": 0.16,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:17ea10e19c": {
+        "kop": "Invordering dwangsom m.b.t. locatie Kopermolenstraat 44 te Zaandam",
+        "S": 0.02,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:4b9ea65ea4": {
+        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:e18d92579a": {
+        "kop": "Zaanstad Beraad",
+        "S": 0,
+        "route": "geen",
+        "K": 0.13,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:a33fc39dc9": {
+        "kop": "EXTRA DATUM VOOR Maling Academie Najaar 2026",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:d168d461ce": {
+        "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:07b798f88b": {
+        "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
+        "S": 0,
+        "route": "geen",
+        "K": 0.48,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:04822ca725": {
+        "kop": "Jaap Schipperlezing | De winnaars van de Jonge Maaskantprijs 2026!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:e694b9a1f5": {
+        "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:ce65f6086a": {
+        "kop": "Save the date: is cultuur een kostenpost of motor voor de ontwikkeling van de stad?",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2026:16391&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken": {
+        "kop": "ECLI:NL:RBNHO:2026:16391 Rechtbank Noord-Holland, 23-11-2026, HAA 25/2962",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
         "n": 0,
         "bronnen": 0
       }
