@@ -1,11 +1,11 @@
 {
-  "gegenereerdOp": "2026-12-02T08:47:51.845Z",
+  "gegenereerdOp": "2026-12-03T11:18:52.654Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 861,
-    "verhalen": 669,
-    "metMeerStukken": 96,
+    "stukken": 878,
+    "verhalen": 680,
+    "metMeerStukken": 100,
     "bijgesneden": 0,
     "teGroot": 0,
     "aiGevraagd": 24,
@@ -17,218 +17,225 @@
   },
   "verhalen": [
     {
-      "id": "n:https://www.deorkaan.nl/vakbonden-kondigen-stakingen-aan-in-streekvervoer/",
-      "kop": "Vakbonden kondigen stakingen aan in streekvervoer",
+      "id": "n:https://www.deorkaan.nl/vanaf-13-december-nieuwe-dienstregeling-voor-bussen-in-zaanstad/",
+      "kop": "Vanaf 13 december rijden sommige Zaanse bussen anders",
       "meting": {
         "stukken": 6,
-        "media": 3,
-        "mediaStukken": 6,
+        "media": 2,
+        "mediaStukken": 5,
         "echo": 0,
         "onafhankelijk": 3,
         "dagen": 5,
         "eerste": "2026-11-17T23:00:00.000Z",
-        "laatste": "2026-12-01T12:27:00.000Z"
+        "laatste": "2026-12-03T08:43:00.000Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 14 dagen met stukken op 5 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 15 dagen met stukken op 5 dagen en een nieuw stuk",
           "doel": null
         }
       ],
       "leden": [
         {
-          "k": "n:https://www.deorkaan.nl/vakbonden-kondigen-stakingen-aan-in-streekvervoer/",
+          "k": "n:https://www.deorkaan.nl/vanaf-13-december-nieuwe-dienstregeling-voor-bussen-in-zaanstad/",
           "bron": "DeOrkaan",
           "datum": "2026-11-17T23:00:00.000Z",
           "type": null,
-          "titel": "Vakbonden kondigen stakingen aan in streekvervoer"
+          "titel": "Vanaf 13 december rijden sommige Zaanse bussen anders"
         },
         {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512999/reizigers-opgelet-streekvervoer-ligt-maandag-en-dinsdag-opnieuw-plat-door-staking",
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512921/het-plein-is-van-ons-studenten-van-hva-organiseren-voetbalmiddag-in-poelenburg-zaandam",
           "bron": "rodi-zaanstad",
-          "datum": "2026-11-18T15:17:00.000Z",
+          "datum": "2026-11-18T10:50:00.000Z",
           "type": null,
-          "titel": "Reizigers opgelet: streekvervoer ligt maandag en dinsdag opnieuw plat…"
+          "titel": "‘Het Plein Is Van Ons’: Studenten van HvA organiseren voetbalmiddag i…"
         },
         {
-          "k": "n:https://www.deorkaan.nl/ov-staking-in-de-zaanstreek-lang-wachten-op-de-bus/",
+          "k": "n:https://www.deorkaan.nl/streep-door-gta-vi-en-weer-de-pleintjes-op-wij-zetten-de-eerste-stap/",
           "bron": "DeOrkaan",
-          "datum": "2026-11-22T23:00:00.000Z",
+          "datum": "2026-11-18T23:00:00.000Z",
           "type": null,
-          "titel": "OV-staking in de Zaanstreek: lang wachten op de bus"
+          "titel": "Streep door GTA VI en weer de pleintjes op: “Wij zetten de eerste sta…"
         },
         {
-          "k": "n:https://www.deorkaan.nl/twee-dagen-staking-bij-streekvervoer/",
+          "k": "n:https://www.deorkaan.nl/help-juf-rubia-is-haar-benen-kwijt-brommer-gestolen-in-westerkoog/",
           "bron": "DeOrkaan",
-          "datum": "2026-11-22T23:00:00.000Z",
-          "type": null,
-          "titel": "Twee dagen staking bij streekvervoer"
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Help! Juf Rubia is haar ‘benen’ kwijt: brommer gestolen in Westerkoog"
         },
         {
-          "k": "n:https://www.deorkaan.nl/busstakingen-donderdag-en-vrijdag-van-de-baan/",
+          "k": "n:https://www.deorkaan.nl/pact-bijna-helft-controles-interventieteam-gericht-op-glazenwassers/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "Pact: bijna helft controles Interventieteam gericht op glazenwassers"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-03-a56292",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-03T08:43:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Zaandam"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/3efd6010-3187-4635-81ad-6abea4b1acda",
+      "kop": "Kennisgeving Burgemeester J. Hamming: Incident Elzenstraat",
+      "meting": {
+        "stukken": 9,
+        "media": 1,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 6,
+        "eerste": "2026-11-03T23:00:00.000Z",
+        "laatste": "2026-12-02T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 29 dagen met stukken op 6 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/3efd6010-3187-4635-81ad-6abea4b1acda",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-03T23:00:00.000Z",
+          "type": null,
+          "titel": "Kennisgeving Burgemeester J. Hamming: Incident Elzenstraat"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/27931bc8-9e76-438d-82ba-f51af593bb38",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-04T23:00:00.000Z",
+          "type": null,
+          "titel": "Kennisgeving burgemeester Hamming: incident Jaspersstraat"
+        },
+        {
+          "k": "n:https://lokaleregelgeving.overheid.nl/CVDR768780/1",
+          "bron": "wetenregelgeving",
+          "datum": "2026-11-05T23:00:00.000Z",
+          "type": null,
+          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Jaspersstraat…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/cameratoezicht-zuiddijk-en-jaspersstraat-verlengd/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-05T23:00:00.000Z",
+          "type": null,
+          "titel": "Cameratoezicht Zuiddijk en Jaspersstraat verlengd"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/8b899045-41e2-48f7-b963-2762303ae520",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-05T23:00:00.000Z",
+          "type": null,
+          "titel": "Kennisgeving burgemeester Hamming: Verlenging sluiting woning Zuiddij…"
+        },
+        {
+          "k": "n:https://lokaleregelgeving.overheid.nl/CVDR769019/1",
+          "bron": "wetenregelgeving",
+          "datum": "2026-11-07T22:00:51.272Z",
+          "type": null,
+          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Za…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/cameratoezicht-elzenstraat-voor-vierde-keer-verlengd/",
           "bron": "DeOrkaan",
           "datum": "2026-11-30T23:00:00.000Z",
           "type": null,
-          "titel": "Busstakingen donderdag en vrijdag van de baan"
+          "titel": "Cameratoezicht Elzenstraat voor vierde keer verlengd"
         },
         {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/cao-akkoord-streekvervoer-stakingen-van-de-baan",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-01T12:27:00.000Z",
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/39d03aed-627f-4ce0-ba50-0464473011a0",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-30T23:00:00.000Z",
           "type": null,
-          "titel": "CAO-akkoord streekvervoer: stakingen van de baan"
+          "titel": "Kennisgeving burgemeester Hamming: Raad en bewonersbrief verlenging m…"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-567768.html",
+          "bron": "zaanstad-camera",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Elzenstraat in…"
         }
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/de-duinkaart-is-terug-vanaf-maart-2027-vrijwillige-bijdrage-voor-zaanse-schans/",
-      "kop": "De Duinkaart is terug! Vanaf maart 2027 ‘vrijwillige bijdrage’ voor Zaanse Schans",
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-18-293fb9",
+      "kop": "Stroomstoring in Broek in Waterland",
       "meting": {
-        "stukken": 12,
-        "media": 2,
-        "mediaStukken": 7,
+        "stukken": 7,
+        "media": 0,
+        "mediaStukken": 0,
         "echo": 0,
-        "onafhankelijk": 4,
-        "dagen": 7,
-        "eerste": "2026-11-12T23:00:00.000Z",
-        "laatste": "2026-12-01T23:00:00.000Z"
+        "onafhankelijk": 2,
+        "dagen": 5,
+        "eerste": "2026-11-18T04:11:00.000Z",
+        "laatste": "2026-12-03T08:31:00.000Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 19 dagen met stukken op 7 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 15 dagen met stukken op 5 dagen en een nieuw stuk",
           "doel": null
         }
       ],
       "leden": [
         {
-          "k": "n:https://www.deorkaan.nl/de-duinkaart-is-terug-vanaf-maart-2027-vrijwillige-bijdrage-voor-zaanse-schans/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-12T23:00:00.000Z",
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-18-293fb9",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-18T04:11:00.000Z",
           "type": null,
-          "titel": "De Duinkaart is terug! Vanaf maart 2027 ‘vrijwillige bijdrage’ voor Z…"
+          "titel": "Stroomstoring in Broek in Waterland"
         },
         {
-          "k": "n:https://www.deorkaan.nl/de-orkaan-in-2-minuten-13-november-%f0%9f%8e%a7/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-12T23:00:00.000Z",
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-18-ace54d",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-18T10:30:00.000Z",
           "type": null,
-          "titel": "De Orkaan in 2 minuten: 13 november 🎧"
+          "titel": "Stroomstoring in Broek in Waterland"
         },
         {
-          "k": "n:https://www.deorkaan.nl/wethouder-karst-onderworpen-aan-vragenvuur-over-zaanse-schans/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-19T23:00:00.000Z",
-          "type": null,
-          "titel": "Wethouder Karst onderworpen aan vragenvuur over Zaanse Schans"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaanse-schans-vrijwillige-bijdrage-werkt-eigenlijk-nergens-en-is-nooit-kostendekkend/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanse Schans: vrijwillige bijdrage werkt eigenlijk nergens en is noo…"
-        },
-        {
-          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547364.html",
-          "bron": "bekendmakingen",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "type": "uitkomst",
-          "titel": "Verordening vermakelijkhedenretributie Zaanse Schans 2026"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/raad-kiest-voor-nieuwe-koers-zaanse-schans/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad wil vrijwillige bijdragen voor Zaanse Schans"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/b8de4ab0-799c-47ab-a539-bca0d23252a6",
-          "bron": "zaanstad-moties",
-          "datum": "2026-11-26T23:44:02.859Z",
-          "type": "uitkomst",
-          "titel": "Motie verworpen: vrijwillig blijft vrijwillig"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/c10b884e-a835-46d5-a7f4-824ffb421179",
-          "bron": "zaanstad-moties",
-          "datum": "2026-11-26T23:44:02.859Z",
-          "type": "uitkomst",
-          "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Sc…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/vermakelijkhedentaks-schans-ongewijzigd-ondanks-tekort",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-28T11:33:00.000Z",
-          "type": null,
-          "titel": "Vermakelijkhedentaks Schans ongewijzigd ondanks tekort"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/092e1f4c-2aa8-468e-be97-c9b019f08f6d",
-          "bron": "zaanstad-moties",
-          "datum": "2026-11-30T21:14:07.850Z",
-          "type": null,
-          "titel": "Motie verworpen: vrijwillig blijft vrijwillig"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589",
-          "bron": "zaanstad-moties",
-          "datum": "2026-11-30T21:14:07.850Z",
-          "type": null,
-          "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Sc…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/beloofd-is-beloofd-zaanstad-negeert-participatieverordening-en-bij-plan-zaanse-schans/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-01T23:00:00.000Z",
-          "type": null,
-          "titel": "Beloofd is beloofd: Zaanstad negeert participatieverordening en bij p…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/2abfc102-7635-4996-8184-b0daa54b68db",
-      "kop": "Spoedverzoek: publicatie brief klankbordgroep Parkeren Gouwpark – VVD-motie 26 november",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-24T23:00:00.000Z",
-        "laatste": "2026-12-01T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 7 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/2abfc102-7635-4996-8184-b0daa54b68db",
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/5950d2cb-5396-4073-a381-5ce977a34c40",
           "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "type": "overig",
-          "titel": "Spoedverzoek: publicatie brief klankbordgroep Parkeren Gouwpark – VVD…"
+          "datum": "2026-11-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Besluit AB l Stichting KCR2"
         },
         {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/vraag-vvd-om-uitstel-oplossing-parkeren-valt-verkeerd-in-gouwpark",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-25T14:00:00.000Z",
-          "type": null,
-          "titel": "Vraag VVD om uitstel oplossing parkeren valt verkeerd in Gouwpark"
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-20-bb8497",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-20T10:10:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Broek in Waterland"
         },
         {
-          "k": "n:https://www.deorkaan.nl/parkeren-het-favoriete-onderwerp-van-de-zaanse-gemeenteraad/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-01T23:00:00.000Z",
-          "type": null,
-          "titel": "Parkeren, het favoriete onderwerp van de Zaanse gemeenteraad"
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-23-9db834",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-23T15:50:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Broek in Waterland"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-24-79d24f",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T08:33:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Broek in Waterland"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-12-03-affe1f",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-03T08:31:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Broek in Waterland"
         }
       ]
     },
@@ -236,14 +243,14 @@
       "id": "n:https://www.deorkaan.nl/volgend-weekend-den-uylbrug-afgesloten/",
       "kop": "Volgend weekend (13-16 november) Den Uylbrug afgesloten",
       "meting": {
-        "stukken": 11,
+        "stukken": 12,
         "media": 3,
-        "mediaStukken": 9,
+        "mediaStukken": 10,
         "echo": 0,
         "onafhankelijk": 5,
-        "dagen": 9,
+        "dagen": 10,
         "eerste": "2026-11-05T23:00:00.000Z",
-        "laatste": "2026-11-29T23:00:00.000Z"
+        "laatste": "2026-12-01T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -323,6 +330,72 @@
           "datum": "2026-11-29T23:00:00.000Z",
           "type": null,
           "titel": "Diamonds are not forever: Bye Bye DDI 🎥"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/den-uylbrug-dicht-frankentunnel-open-kruising-wibautstraat-4-maanden-afgesloten/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "type": null,
+          "titel": "Den Uylbrug dicht, Frankentunnel open, kruising Wibautstraat 4 maande…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/vakbonden-kondigen-stakingen-aan-in-streekvervoer/",
+      "kop": "Vakbonden kondigen stakingen aan in streekvervoer",
+      "meting": {
+        "stukken": 6,
+        "media": 3,
+        "mediaStukken": 6,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 5,
+        "eerste": "2026-11-17T23:00:00.000Z",
+        "laatste": "2026-12-01T12:27:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/vakbonden-kondigen-stakingen-aan-in-streekvervoer/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Vakbonden kondigen stakingen aan in streekvervoer"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512999/reizigers-opgelet-streekvervoer-ligt-maandag-en-dinsdag-opnieuw-plat-door-staking",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-18T15:17:00.000Z",
+          "type": null,
+          "titel": "Reizigers opgelet: streekvervoer ligt maandag en dinsdag opnieuw plat…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/ov-staking-in-de-zaanstreek-lang-wachten-op-de-bus/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-22T23:00:00.000Z",
+          "type": null,
+          "titel": "OV-staking in de Zaanstreek: lang wachten op de bus"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/twee-dagen-staking-bij-streekvervoer/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-22T23:00:00.000Z",
+          "type": null,
+          "titel": "Twee dagen staking bij streekvervoer"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/busstakingen-donderdag-en-vrijdag-van-de-baan/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Busstakingen donderdag en vrijdag van de baan"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/cao-akkoord-streekvervoer-stakingen-van-de-baan",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-01T12:27:00.000Z",
+          "type": null,
+          "titel": "CAO-akkoord streekvervoer: stakingen van de baan"
         }
       ]
     },
@@ -417,6 +490,107 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/de-duinkaart-is-terug-vanaf-maart-2027-vrijwillige-bijdrage-voor-zaanse-schans/",
+      "kop": "De Duinkaart is terug! Vanaf maart 2027 ‘vrijwillige bijdrage’ voor Zaanse Schans",
+      "meting": {
+        "stukken": 12,
+        "media": 2,
+        "mediaStukken": 7,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 7,
+        "eerste": "2026-11-12T23:00:00.000Z",
+        "laatste": "2026-12-01T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/de-duinkaart-is-terug-vanaf-maart-2027-vrijwillige-bijdrage-voor-zaanse-schans/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-12T23:00:00.000Z",
+          "type": null,
+          "titel": "De Duinkaart is terug! Vanaf maart 2027 ‘vrijwillige bijdrage’ voor Z…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/de-orkaan-in-2-minuten-13-november-%f0%9f%8e%a7/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-12T23:00:00.000Z",
+          "type": null,
+          "titel": "De Orkaan in 2 minuten: 13 november 🎧"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/wethouder-karst-onderworpen-aan-vragenvuur-over-zaanse-schans/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-19T23:00:00.000Z",
+          "type": null,
+          "titel": "Wethouder Karst onderworpen aan vragenvuur over Zaanse Schans"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaanse-schans-vrijwillige-bijdrage-werkt-eigenlijk-nergens-en-is-nooit-kostendekkend/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanse Schans: vrijwillige bijdrage werkt eigenlijk nergens en is noo…"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547364.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": "uitkomst",
+          "titel": "Verordening vermakelijkhedenretributie Zaanse Schans 2026"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/raad-kiest-voor-nieuwe-koers-zaanse-schans/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad wil vrijwillige bijdragen voor Zaanse Schans"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/b8de4ab0-799c-47ab-a539-bca0d23252a6",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-26T23:44:02.859Z",
+          "type": "uitkomst",
+          "titel": "Motie verworpen: vrijwillig blijft vrijwillig"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/c10b884e-a835-46d5-a7f4-824ffb421179",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-26T23:44:02.859Z",
+          "type": "uitkomst",
+          "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Sc…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/vermakelijkhedentaks-schans-ongewijzigd-ondanks-tekort",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-28T11:33:00.000Z",
+          "type": null,
+          "titel": "Vermakelijkhedentaks Schans ongewijzigd ondanks tekort"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/092e1f4c-2aa8-468e-be97-c9b019f08f6d",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-30T21:14:07.850Z",
+          "type": null,
+          "titel": "Motie verworpen: vrijwillig blijft vrijwillig"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/be99a1b2-447b-460a-bf7f-3d32d7af8589",
+          "bron": "zaanstad-moties",
+          "datum": "2026-11-30T21:14:07.850Z",
+          "type": null,
+          "titel": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Sc…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/beloofd-is-beloofd-zaanstad-negeert-participatieverordening-en-bij-plan-zaanse-schans/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "type": null,
+          "titel": "Beloofd is beloofd: Zaanstad negeert participatieverordening en bij p…"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/peperstraat-voor-de-raad-van-state-bewoners-blijven-strijden/",
       "kop": "Peperstraat voor de Raad van State: bewoners blijven strijden",
       "meting": {
@@ -449,7 +623,7 @@
           "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-75cfc9",
           "bron": "stroomstoringkaart",
           "datum": "2026-11-18T10:09:00.000Z",
-          "type": "incident",
+          "type": null,
           "titel": "Stroomstoring in Zaandam"
         },
         {
@@ -709,7 +883,7 @@
           "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3c2e31e-a45b-49b8-8da5-c7fed64fbc10",
           "bron": "ibabs-collegeberichten",
           "datum": "2026-11-18T23:00:00.000Z",
-          "type": "uitkomst",
+          "type": null,
           "titel": "Indienen zienswijzen en lobbybrief aanvragen nieuwe scholen PO en VO"
         },
         {
@@ -763,6 +937,44 @@
           "datum": "2026-11-26T08:39:00.000Z",
           "type": null,
           "titel": "Edith en Roy uit Zaandam schrijven boek over hun plotseling overleden…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/2abfc102-7635-4996-8184-b0daa54b68db",
+      "kop": "Spoedverzoek: publicatie brief klankbordgroep Parkeren Gouwpark – VVD-motie 26 november",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-24T23:00:00.000Z",
+        "laatste": "2026-12-01T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/2abfc102-7635-4996-8184-b0daa54b68db",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": "overig",
+          "titel": "Spoedverzoek: publicatie brief klankbordgroep Parkeren Gouwpark – VVD…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/vraag-vvd-om-uitstel-oplossing-parkeren-valt-verkeerd-in-gouwpark",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-25T14:00:00.000Z",
+          "type": null,
+          "titel": "Vraag VVD om uitstel oplossing parkeren valt verkeerd in Gouwpark"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/parkeren-het-favoriete-onderwerp-van-de-zaanse-gemeenteraad/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "type": null,
+          "titel": "Parkeren, het favoriete onderwerp van de Zaanse gemeenteraad"
         }
       ]
     },
@@ -843,6 +1055,44 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
+      "kop": "Gewapende beroving bij verkoopafspraak in Krommenie",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-26T23:00:00.000Z",
+        "laatste": "2026-12-02T13:30:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Gewapende beroving bij verkoopafspraak in Krommenie"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/112/gewapende-straatroof-serooskerkestraat-in-krommenie",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-27T09:22:00.000Z",
+          "type": "incident",
+          "titel": "Gewapende straatroof Serooskerkestraat in Krommenie"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/112/zaankanters-van-zestien-vast-voor-overvallen-en-een-straatroof",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-02T13:30:00.000Z",
+          "type": "incident",
+          "titel": "Zaankanters van zestien vast voor overvallen en een straatroof"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/vermiste-zeiler-uit-zaandam-dood-gevonden-op-duits-waddeneiland/",
       "kop": "Vermiste zeiler uit Zaandam dood gevonden op Duits Waddeneiland",
       "meting": {
@@ -901,37 +1151,6 @@
           "datum": "2026-11-18T09:10:00.000Z",
           "type": null,
           "titel": "Van banketletters tot cadeautasjes: Sinterklaasmuseum in Westzaan too…"
-        }
-      ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/512921/het-plein-is-van-ons-studenten-van-hva-organiseren-voetbalmiddag-in-poelenburg-zaandam",
-      "kop": "‘Het Plein Is Van Ons’: Studenten van HvA organiseren voetbalmiddag in Poelenburg Zaandam",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 1,
-        "eerste": "2026-11-18T10:50:00.000Z",
-        "laatste": "2026-11-18T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512921/het-plein-is-van-ons-studenten-van-hva-organiseren-voetbalmiddag-in-poelenburg-zaandam",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-18T10:50:00.000Z",
-          "type": null,
-          "titel": "‘Het Plein Is Van Ons’: Studenten van HvA organiseren voetbalmiddag i…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/streep-door-gta-vi-en-weer-de-pleintjes-op-wij-zetten-de-eerste-stap/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-18T23:00:00.000Z",
-          "type": null,
-          "titel": "Streep door GTA VI en weer de pleintjes op: “Wij zetten de eerste sta…"
         }
       ]
     },
@@ -1122,37 +1341,6 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
-      "kop": "Gewapende beroving bij verkoopafspraak in Krommenie",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-26T23:00:00.000Z",
-        "laatste": "2026-11-27T09:22:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "type": null,
-          "titel": "Gewapende beroving bij verkoopafspraak in Krommenie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/112/gewapende-straatroof-serooskerkestraat-in-krommenie",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-27T09:22:00.000Z",
-          "type": "incident",
-          "titel": "Gewapende straatroof Serooskerkestraat in Krommenie"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
       "kop": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
       "meting": {
@@ -1310,10 +1498,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-11-19": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
     "2026-11-20": {
       "nieuwRood": [],
       "zonderDoel": [
@@ -1414,6 +1598,10 @@
       "zonderDoel": []
     },
     "2026-12-02": {
+      "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2026-12-03": {
       "nieuwRood": [],
       "zonderDoel": []
     }
