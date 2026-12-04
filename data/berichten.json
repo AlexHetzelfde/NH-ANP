@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-04T07:46:06.012Z",
+  "gegenereerdOp": "2026-12-04T16:53:02.324Z",
   "promptVersie": "2026-11-22-batch-tekst6000-kop-soort-tag-checklist-agendapunten",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -419,6 +419,80 @@
   ],
   "berichten": [
     {
+      "id": "9357659b4b-v1",
+      "groepId": "9357659b4b",
+      "versie": 1,
+      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Ruimte_voor_wonen_op_vrijkomende_agrarische_erven",
+      "kop": "Ruimte voor wonen op vrijkomende agrarische erven",
+      "tekst": null,
+      "rubriek": "WON",
+      "tagBron": "trefwoord",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-12-04T10:52:11.000Z",
+      "heeftTijd": true,
+      "woorden": 364,
+      "afgekapt": false,
+      "bronId": "nh-actueel",
+      "bronNaam": "Provincie Noord-Holland — Actueel",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "bronTitel": "Ruimte voor wonen op vrijkomende agrarische erven",
+      "bronLengte": 2512,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": 2,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "patroon"
+    },
+    {
+      "id": "2955c2cbc6-v1",
+      "groepId": "2955c2cbc6",
+      "versie": 1,
+      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Kabinet_wil_samen_met_provincie_overvolle_stroomnet_aanpakken",
+      "kop": "Kabinet wil samen met provincie overvolle stroomnet aanpakken",
+      "tekst": null,
+      "rubriek": "PRV",
+      "tagBron": "trefwoord",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-12-04T09:23:37.000Z",
+      "heeftTijd": true,
+      "woorden": 204,
+      "afgekapt": false,
+      "bronId": "nh-actueel",
+      "bronNaam": "Provincie Noord-Holland — Actueel",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "bronTitel": "Kabinet wil samen met provincie overvolle stroomnet aanpakken",
+      "bronLengte": 1302,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "patroon"
+    },
+    {
       "id": "a611cd41ca-v1",
       "groepId": "a611cd41ca",
       "versie": 1,
@@ -456,7 +530,8 @@
           "DZ"
         ],
         "portefeuillehouders": []
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "fe048b5f38-v1",
@@ -498,7 +573,8 @@
         "portefeuillehouders": [
           "Hamming, J."
         ]
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "464fe56afc-v1",
@@ -529,7 +605,349 @@
         "route": "regel",
         "reden": "Stroomstoring in Zaanstreek-Waterland",
         "label": "stroomstoring"
-      }
+      },
+      "tagVersie": 2
+    },
+    {
+      "id": "59999ffffa-v1",
+      "groepId": "59999ffffa",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/regen-van-bezwaren-tegen-project-silhouet-in-wormer-maar-veel-ligt-al-vast/",
+      "kop": "Regen van bezwaren tegen project Silhouet in Wormer (maar veel ligt al vast)",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 869,
+      "afgekapt": true,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "bronTitel": "Regen van bezwaren tegen project Silhouet in Wormer (maar veel ligt al vast)",
+      "bronLengte": 6000,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": 220,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "f0d91dc86f-v1",
+      "groepId": "f0d91dc86f",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/napoleon-even-terug-in-zaandam-%f0%9f%8e%a5/",
+      "kop": "Napoleon even terug in Zaandam… 🎥",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 263,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "bronTitel": "Napoleon even terug in Zaandam… 🎥",
+      "bronLengte": 1646,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "dfd3e2cb92-v1",
+      "groepId": "dfd3e2cb92",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/de-orkaan-in-2-minuten-4-december-%f0%9f%8e%a7/",
+      "kop": "De Orkaan in 2 minuten: 4 december 🎧",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 56,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "bronTitel": "De Orkaan in 2 minuten: 4 december 🎧",
+      "bronLengte": 346,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "5efd6bbeb2-v1",
+      "groepId": "5efd6bbeb2",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/50woordenfoto-een-gewaarschuwd-mens-telt-voor-twee/",
+      "kop": "50woordenfoto: Een gewaarschuwd mens telt voor twee!",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 105,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "bronTitel": "50woordenfoto: Een gewaarschuwd mens telt voor twee!",
+      "bronLengte": 557,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "2cbc36a42b-v1",
+      "groepId": "2cbc36a42b",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/rekenfouten-zetten-fusiedebat-oostzaan-op-scherp/",
+      "kop": "Rekenfouten zetten fusiedebat Oostzaan op scherp",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "trefwoord",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 751,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "bronTitel": "Rekenfouten zetten fusiedebat Oostzaan op scherp",
+      "bronLengte": 5125,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 740000,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "40ce485663-v1",
+      "groepId": "40ce485663",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/sinterklaas-kan-echt-toveren-%f0%9f%90%b4/",
+      "kop": "Sinterklaas kan écht toveren 🐴",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 100,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "bronTitel": "Sinterklaas kan écht toveren 🐴",
+      "bronLengte": 621,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "ef4f65fa7e-v1",
+      "groepId": "ef4f65fa7e",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/zaanstad-verdedigt-vergunningvrije-status-music-on-by-night/",
+      "kop": "Zaanstad verdedigt vergunningvrije status Music On By Night",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 361,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "bronTitel": "Zaanstad verdedigt vergunningvrije status Music On By Night",
+      "bronLengte": 2446,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "7925bf2fdf-v1",
+      "groepId": "7925bf2fdf",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/waarheen-zaansessions-seniorenbingo-kerstfeest-%f0%9f%8e%99/",
+      "kop": "Waarheen: Zaansessions, seniorenbingo, kerstfeest 🎙",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 174,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "bronTitel": "Waarheen: Zaansessions, seniorenbingo, kerstfeest 🎙",
+      "bronLengte": 1058,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "9817bec825-v1",
+      "groepId": "9817bec825",
+      "versie": 1,
+      "url": "https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/d1430b3a-769e-4d35-987b-1393371007fa",
+      "kop": "Metrostoring 2 oktober 2026",
+      "tekst": null,
+      "rubriek": "VER",
+      "tagBron": "bron",
+      "herkomst": "officieel",
+      "prio": 4,
+      "tijd": "2026-12-03T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 408,
+      "afgekapt": false,
+      "bronId": "vervoerregio-overzichten",
+      "bronNaam": "Vervoerregio: Overzichten (iBabs)",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "bronTitel": "Metrostoring 2 oktober 2026",
+      "bronLengte": 2724,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "patroon"
     },
     {
       "id": "76fa64004d-v1",
@@ -566,7 +984,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "d89efd69a9-v1",
@@ -588,7 +1007,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T07:46:06.012Z",
-      "gecontroleerdOp": "2026-12-04T07:46:06.012Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
       "bronTitel": "De slijptol erin: Zaanstad maakt werk van fietswrakken",
       "bronLengte": 2569,
       "checklist": {
@@ -604,7 +1023,45 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
+    },
+    {
+      "id": "8a407de28a-v1",
+      "groepId": "8a407de28a",
+      "versie": 1,
+      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Vergunningsaanvraag_voorbereidende_werkzaamheden_Brug_Krommenie",
+      "kop": "Vergunningsaanvraag voorbereidende werkzaamheden Brug Krommenie",
+      "tekst": null,
+      "rubriek": "VER",
+      "tagBron": "trefwoord",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-12-03T17:39:21.000Z",
+      "heeftTijd": true,
+      "woorden": 386,
+      "afgekapt": false,
+      "bronId": "nh-actueel",
+      "bronNaam": "Provincie Noord-Holland — Actueel",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "bronTitel": "Vergunningsaanvraag voorbereidende werkzaamheden Brug Krommenie",
+      "bronLengte": 2652,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon"
     },
     {
       "id": "aa09696db6-v1",
@@ -626,7 +1083,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T07:46:06.012Z",
-      "gecontroleerdOp": "2026-12-04T07:46:06.012Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
       "bronTitel": "Provincie vraagt om zorgvuldige inpassing nieuwe hoogspanningsverbinding Noord-Holland Noord",
       "bronLengte": 3809,
       "checklist": {
@@ -641,7 +1098,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "97ceebf2fb-v1",
@@ -663,7 +1121,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-03T11:18:52.654Z",
-      "gecontroleerdOp": "2026-12-04T07:46:06.012Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
       "bronTitel": "Toekomstbeeld Economie: richting voor een sterk en weerbaar Noord-Holland",
       "bronLengte": 2692,
       "checklist": {
@@ -797,7 +1255,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-03T11:18:52.654Z",
-      "gecontroleerdOp": "2026-12-04T07:46:06.012Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
       "bronTitel": "Nachtbus N50 blijft rijden",
       "bronLengte": 1650,
       "checklist": {
@@ -914,7 +1372,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "5e62bedd79-v1",
@@ -952,6 +1411,7 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
+      "tagVersie": 2,
       "alertKandidaat": {
         "niveau": "oranje",
         "categorie": "bestuur",
@@ -995,7 +1455,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "59b8c16ab7-v1",
@@ -1032,7 +1493,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "9809f051fe-v1",
@@ -1069,7 +1531,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "4497a57926-v1",
@@ -1106,7 +1569,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "b82a9763d2-v1",
@@ -1143,7 +1607,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "440b33f2bc-v1",
@@ -1165,7 +1630,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T07:46:06.012Z",
-      "gecontroleerdOp": "2026-12-04T07:46:06.012Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
       "bronTitel": "OM eist 18 en 14 jaar cel voor moord op Ana Maria in Zaandam",
       "bronLengte": 6000,
       "checklist": {
@@ -1181,7 +1646,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "684cb24974-v1",
@@ -1203,7 +1669,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T07:46:06.012Z",
-      "gecontroleerdOp": "2026-12-04T07:46:06.012Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
       "bronTitel": "Peertje aan plafond, nog geen gordijnen, Ikea-kasten knutselen…",
       "bronLengte": 1923,
       "checklist": {
@@ -1219,7 +1685,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "c8f24186b6-v1",
@@ -1241,7 +1708,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T07:46:06.012Z",
-      "gecontroleerdOp": "2026-12-04T07:46:06.012Z",
+      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
       "bronTitel": "Opnieuw ongeluk op Kolkweg in Oostzaan",
       "bronLengte": 594,
       "checklist": {
@@ -1257,7 +1724,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "9ba68c6670-v1",
@@ -1295,7 +1763,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "03b70da9f6-v1",
@@ -1333,7 +1802,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "bc2ba70998-v1",
@@ -1371,7 +1841,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "d287cd0ca8-v1",
@@ -1409,7 +1880,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "bb61191d5e-v1",
@@ -1447,7 +1919,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "6799e1b61e-v1",
@@ -13651,354 +14124,6 @@
         "4396e1ee29",
         "eda0004b69"
       ],
-      "tagVersie": 2
-    },
-    {
-      "id": "aa1bdb6bec-v1",
-      "groepId": "aa1bdb6bec",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-20-858e2b",
-      "kop": "Stroomstoring in Krommenie en Uitgeest",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T14:40:00.000Z",
-      "heeftTijd": true,
-      "woorden": 53,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-20T15:00:50.406Z",
-      "gecontroleerdOp": "2026-11-20T15:00:50.406Z",
-      "bronTitel": "Stroomstoring in Krommenie en Uitgeest",
-      "bronLengte": 357,
-      "rood": {
-        "sinds": "2026-11-20T15:00:50.406Z",
-        "score": 1,
-        "route": "regel",
-        "reden": "Stroomstoring in Zaanstreek-Waterland",
-        "label": "stroomstoring"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "8c17c54e9d-v1",
-      "groepId": "8c17c54e9d",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Keti_Koti_dialoogtafel_Wie_zich_kan_inleven_in_de_pijn_van_een_ander_kan_het_verschil_maken",
-      "kop": "Provincie Noord-Holland organiseert Keti Koti dialoogtafel in Noorderkerk in Hoorn",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-11-20T14:20:53.000Z",
-      "heeftTijd": true,
-      "woorden": 865,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-20T15:00:50.406Z",
-      "gecontroleerdOp": "2026-11-21T13:00:47.408Z",
-      "bronTitel": "Keti Koti dialoogtafel: \"Wie zich kan inleven in de pijn van een ander, kan het verschil maken\"",
-      "bronLengte": 5424,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "9b92bbd794-v1",
-      "groepId": "9b92bbd794",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/assendelft-2026-11-20-96570c",
-      "kop": "Stroomstoring in Assendelft",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T12:42:00.000Z",
-      "heeftTijd": true,
-      "woorden": 47,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-20T13:00:48.702Z",
-      "gecontroleerdOp": "2026-11-20T15:00:50.406Z",
-      "bronTitel": "Stroomstoring in Assendelft",
-      "bronLengte": 331,
-      "rood": {
-        "sinds": "2026-11-20T13:00:48.702Z",
-        "score": 1,
-        "route": "regel",
-        "reden": "Stroomstoring in Zaanstreek-Waterland",
-        "label": "stroomstoring"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "0e37e08311-v1",
-      "groepId": "0e37e08311",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Kalk_en_steenmeel_voor_bodemverbetering_op_de_Gooise_heide",
-      "kop": "Goois Natuurreservaat gebruikt kalk en steenmeel voor bodemverbetering op heide",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-11-20T10:58:52.000Z",
-      "heeftTijd": true,
-      "woorden": 999,
-      "afgekapt": true,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-20T13:00:48.702Z",
-      "gecontroleerdOp": "2026-11-21T13:00:47.408Z",
-      "bronTitel": "Kalk en steenmeel voor bodemverbetering op de Gooise heide",
-      "bronLengte": 5996,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "overig"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "e2c2ce2c2b-v1",
-      "groepId": "e2c2ce2c2b",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Eerste_kilometer_van_langste_heg_van_Nederland_geplant",
-      "kop": "Eerste kilometer van langste heg van Nederland geplant op landgoed Rorik",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "ai",
-      "herkomst": "officieel",
-      "prio": 4,
-      "tijd": "2026-11-20T10:52:56.000Z",
-      "heeftTijd": true,
-      "woorden": 263,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": true,
-      "controle": "cijfers-ok",
-      "eerstGezienOp": "2026-11-20T11:00:47.560Z",
-      "gecontroleerdOp": "2026-11-21T10:00:50.730Z",
-      "bronTitel": "Eerste kilometer van langste heg van Nederland geplant",
-      "bronLengte": 1742,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "persType": {
-        "soort": "uitkomst",
-        "zin": "Op landgoed Rorik werd de eerste kilometer heg geplant van wat uiteindelijk de langste heg van Nederland moet worden."
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "3499e5f5d6-v1",
-      "groepId": "3499e5f5d6",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/koog-aan-de-zaan-2026-11-20-774bac",
-      "kop": "Stroomstoring in Koog aan de Zaan",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T10:36:00.000Z",
-      "heeftTijd": true,
-      "woorden": 50,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-20T11:00:47.560Z",
-      "gecontroleerdOp": "2026-11-20T11:00:47.560Z",
-      "bronTitel": "Stroomstoring in Koog aan de Zaan",
-      "bronLengte": 365,
-      "rood": {
-        "sinds": "2026-11-20T11:00:47.560Z",
-        "score": 1,
-        "route": "regel",
-        "reden": "Stroomstoring in Zaanstreek-Waterland",
-        "label": "stroomstoring"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "8be147b9e9-v1",
-      "groepId": "8be147b9e9",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-20-bb8497",
-      "kop": "Stroomstoring in Broek in Waterland",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T10:10:00.000Z",
-      "heeftTijd": true,
-      "woorden": 51,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-20T11:00:47.560Z",
-      "gecontroleerdOp": "2026-11-20T11:00:47.560Z",
-      "bronTitel": "Stroomstoring in Broek in Waterland",
-      "bronLengte": 352,
-      "rood": {
-        "sinds": "2026-11-20T11:00:47.560Z",
-        "score": 1,
-        "route": "regel",
-        "reden": "Stroomstoring in Zaanstreek-Waterland",
-        "label": "stroomstoring"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "5a6c60af02-v1",
-      "groepId": "5a6c60af02",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/koog-aan-de-zaan-2026-11-20-70d253",
-      "kop": "Stroomstoring in Koog aan de Zaan",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T10:00:59.185Z",
-      "heeftTijd": true,
-      "woorden": 19,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-20T10:00:54.788Z",
-      "gecontroleerdOp": "2026-11-20T10:00:54.788Z",
-      "bronTitel": "Stroomstoring in Koog aan de Zaan",
-      "bronLengte": 138,
-      "rood": {
-        "sinds": "2026-11-20T10:00:54.788Z",
-        "score": 1,
-        "route": "regel",
-        "reden": "Stroomstoring in Zaanstreek-Waterland",
-        "label": "stroomstoring"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "9094f716b3-v1",
-      "groepId": "9094f716b3",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/koog-aan-de-zaan-2026-11-20-1bf0df",
-      "kop": "Stroomstoring in Koog aan de Zaan",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T09:36:00.000Z",
-      "heeftTijd": true,
-      "woorden": 50,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-20T10:00:54.788Z",
-      "gecontroleerdOp": "2026-11-20T10:00:54.788Z",
-      "bronTitel": "Stroomstoring in Koog aan de Zaan",
-      "bronLengte": 341,
-      "rood": {
-        "sinds": "2026-11-20T10:00:54.788Z",
-        "score": 1,
-        "route": "regel",
-        "reden": "Stroomstoring in Zaanstreek-Waterland",
-        "label": "stroomstoring"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "6613be2168-v1",
-      "groepId": "6613be2168",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-20-50e4a1",
-      "kop": "Stroomstoring in Zaandam",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T07:57:00.000Z",
-      "heeftTijd": true,
-      "woorden": 45,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-20T09:00:48.422Z",
-      "gecontroleerdOp": "2026-11-20T18:00:59.371Z",
-      "bronTitel": "Stroomstoring in Zaandam",
-      "bronLengte": 317,
-      "rood": {
-        "sinds": "2026-11-20T09:00:48.422Z",
-        "score": 1,
-        "route": "regel",
-        "reden": "Stroomstoring in Zaanstreek-Waterland",
-        "label": "stroomstoring"
-      },
       "tagVersie": 2
     }
   ]
