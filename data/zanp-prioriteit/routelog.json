@@ -1,11 +1,11 @@
 {
-  "gegenereerdOp": "2026-12-03T11:18:52.654Z",
+  "gegenereerdOp": "2026-12-04T07:46:06.012Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 878,
-    "verhalen": 680,
-    "metMeerStukken": 100,
+    "stukken": 872,
+    "verhalen": 666,
+    "metMeerStukken": 98,
     "bijgesneden": 0,
     "teGroot": 0,
     "aiGevraagd": 24,
@@ -82,88 +82,53 @@
       ]
     },
     {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/3efd6010-3187-4635-81ad-6abea4b1acda",
-      "kop": "Kennisgeving Burgemeester J. Hamming: Incident Elzenstraat",
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
+      "kop": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost",
       "meting": {
-        "stukken": 9,
-        "media": 1,
+        "stukken": 4,
+        "media": 2,
         "mediaStukken": 2,
         "echo": 0,
         "onafhankelijk": 4,
-        "dagen": 6,
-        "eerste": "2026-11-03T23:00:00.000Z",
-        "laatste": "2026-12-02T23:00:00.000Z"
+        "dagen": 4,
+        "eerste": "2026-11-23T23:00:00.000Z",
+        "laatste": "2026-12-04T07:46:25.597Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 29 dagen met stukken op 6 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 10 dagen met stukken op 4 dagen en een nieuw stuk",
           "doel": null
         }
       ],
       "leden": [
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/3efd6010-3187-4635-81ad-6abea4b1acda",
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
           "bron": "ibabs-collegeberichten",
-          "datum": "2026-11-03T23:00:00.000Z",
+          "datum": "2026-11-23T23:00:00.000Z",
           "type": null,
-          "titel": "Kennisgeving Burgemeester J. Hamming: Incident Elzenstraat"
+          "titel": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaand…"
         },
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/27931bc8-9e76-438d-82ba-f51af593bb38",
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-11-04T23:00:00.000Z",
-          "type": null,
-          "titel": "Kennisgeving burgemeester Hamming: incident Jaspersstraat"
-        },
-        {
-          "k": "n:https://lokaleregelgeving.overheid.nl/CVDR768780/1",
-          "bron": "wetenregelgeving",
-          "datum": "2026-11-05T23:00:00.000Z",
-          "type": null,
-          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Jaspersstraat…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/cameratoezicht-zuiddijk-en-jaspersstraat-verlengd/",
+          "k": "n:https://www.deorkaan.nl/beide-directeuren-pact-zaandam-oost-stoppen-dz-stelt-35-raadsvragen/",
           "bron": "DeOrkaan",
-          "datum": "2026-11-05T23:00:00.000Z",
+          "datum": "2026-11-25T23:00:00.000Z",
           "type": null,
-          "titel": "Cameratoezicht Zuiddijk en Jaspersstraat verlengd"
+          "titel": "Beide directeuren Pact Zaandam-Oost stoppen: DZ stelt 35 raadsvragen"
         },
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/8b899045-41e2-48f7-b963-2762303ae520",
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-11-05T23:00:00.000Z",
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/rosa-en-dz-ongerust-over-gerommel-binnen-pact-zaandam-oost",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-03T15:30:00.000Z",
           "type": null,
-          "titel": "Kennisgeving burgemeester Hamming: Verlenging sluiting woning Zuiddij…"
+          "titel": "Rosa en DZ ongerust over gerommel binnen Pact Zaandam Oost"
         },
         {
-          "k": "n:https://lokaleregelgeving.overheid.nl/CVDR769019/1",
-          "bron": "wetenregelgeving",
-          "datum": "2026-11-07T22:00:51.272Z",
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-04T07:46:25.597Z",
           "type": null,
-          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Za…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/cameratoezicht-elzenstraat-voor-vierde-keer-verlengd/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-30T23:00:00.000Z",
-          "type": null,
-          "titel": "Cameratoezicht Elzenstraat voor vierde keer verlengd"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/39d03aed-627f-4ce0-ba50-0464473011a0",
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-11-30T23:00:00.000Z",
-          "type": null,
-          "titel": "Kennisgeving burgemeester Hamming: Raad en bewonersbrief verlenging m…"
-        },
-        {
-          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-567768.html",
-          "bron": "zaanstad-camera",
-          "datum": "2026-12-02T23:00:00.000Z",
-          "type": null,
-          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Elzenstraat in…"
+          "titel": "Schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteur…"
         }
       ]
     },
@@ -403,14 +368,14 @@
       "id": "b:https://www.rodi.nl/zaanstad/nieuws/512983/appartementen-vervangen-kunstgalerie-unknown-zaandam-viert-afscheid-met-feest",
       "kop": "Appartementen vervangen kunstgalerie UNKnowN: Zaandam viert afscheid met feest",
       "meting": {
-        "stukken": 4,
+        "stukken": 5,
         "media": 3,
-        "mediaStukken": 4,
+        "mediaStukken": 5,
         "echo": 0,
         "onafhankelijk": 3,
-        "dagen": 2,
+        "dagen": 3,
         "eerste": "2026-11-19T08:39:00.000Z",
-        "laatste": "2026-11-26T08:18:00.000Z"
+        "laatste": "2026-12-02T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -441,6 +406,13 @@
           "datum": "2026-11-26T08:18:00.000Z",
           "type": null,
           "titel": "Kunstgalerie UNKnowN in Zaandam sluit: ‘Het is jammer dat we weg moet…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/ramen-ingegooid-bij-galerie-unknown-in-zaandam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "Ramen ingegooid bij galerie UNKnowN in Zaandam"
         }
       ]
     },
@@ -782,6 +754,51 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/tweede-aanhouding-straatroof-assendelft-17-jarige-jongen-opgepakt/",
+      "kop": "Tweede aanhouding straatroof Assendelft: 17-jarige jongen opgepakt",
+      "meting": {
+        "stukken": 4,
+        "media": 2,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 4,
+        "eerste": "2026-11-04T23:00:00.000Z",
+        "laatste": "2026-12-02T13:30:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/tweede-aanhouding-straatroof-assendelft-17-jarige-jongen-opgepakt/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-04T23:00:00.000Z",
+          "type": null,
+          "titel": "Tweede aanhouding straatroof Assendelft: 17-jarige jongen opgepakt"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Gewapende beroving bij verkoopafspraak in Krommenie"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/112/gewapende-straatroof-serooskerkestraat-in-krommenie",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-27T09:22:00.000Z",
+          "type": "incident",
+          "titel": "Gewapende straatroof Serooskerkestraat in Krommenie"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/112/zaankanters-van-zestien-vast-voor-overvallen-en-een-straatroof",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-02T13:30:00.000Z",
+          "type": "incident",
+          "titel": "Zaankanters van zestien vast voor overvallen en een straatroof"
+        }
+      ]
+    },
+    {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09",
       "kop": "Schriftelijke inspraak agenda-initiatief Evenementen op de Hemkade en het Hembrugterrein",
       "meting": {
@@ -823,6 +840,96 @@
           "datum": "2026-11-18T23:00:00.000Z",
           "type": null,
           "titel": "Feesten én wonen op Hembrugterrein (met ‘aanvaardbare overlast’)"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a639c4a4-62ad-4be1-b4de-b527055da407",
+      "kop": "Verzoek om beroep in te stellen tegen het Luchthavenverkeerbesluit Schiphol (LVB)",
+      "meting": {
+        "stukken": 4,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 4,
+        "eerste": "2026-11-24T23:00:00.000Z",
+        "laatste": "2026-12-02T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a639c4a4-62ad-4be1-b4de-b527055da407",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": "overig",
+          "titel": "Verzoek om beroep in te stellen tegen het Luchthavenverkeerbesluit Sc…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaanstad-tegen-schiphol-plannen-stop-nachtvluchten/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad tegen Schiphol-plannen: stop nachtvluchten"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/zaanstad-wil-nog-steeds-van-nachtvluchten-schiphol-af",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-29T15:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad wil nog steeds van nachtvluchten Schiphol af"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/7cdca2b5-afde-413d-b46f-2a82d9b0ef46",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "Beroep op het toestaan van nachtvluchten in het Luchthavenverkeersbes…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
+      "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
+      "meting": {
+        "stukken": 4,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 3,
+        "eerste": "2026-11-30T23:00:00.000Z",
+        "laatste": "2026-12-03T14:30:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidi…"
+        },
+        {
+          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
+          "bron": "nh-actueel",
+          "datum": "2026-12-01T09:46:33.000Z",
+          "type": null,
+          "titel": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvan…"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514208/noord-holland-komt-plekken-tekort-voor-opvang-asielzoekers",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-01T14:35:00.000Z",
+          "type": null,
+          "titel": "Noord-Holland komt plekken tekort voor opvang asielzoekers"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/nog-vijf-procent-opvangplekken-asielzoekers-te-gaan-in-nh",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-03T14:30:00.000Z",
+          "type": null,
+          "titel": "Nog vijf procent opvangplekken asielzoekers te gaan in NH"
         }
       ]
     },
@@ -903,6 +1010,44 @@
       ]
     },
     {
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
+      "kop": "Stroomstoring in Wormer",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-24T12:00:45.965Z",
+        "laatste": "2026-11-29T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T12:00:45.965Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Wormer"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/regionale-stroomstoring-trof-ruim-27000-aansluitingen",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-26T15:16:00.000Z",
+          "type": null,
+          "titel": "Regionale stroomstoring trof ruim 27.000 aansluitingen"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/brand-in-appartement-boven-obs-de-eendragt-in-wormer/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Brand in appartement boven OBS De Eendragt in Wormer"
+        }
+      ]
+    },
+    {
       "id": "b:https://zaanstad.nieuws.nl/actueel/ouders-verongelukte-finn-21-laten-hem-voortleven-in-boek",
       "kop": "Ouders verongelukte Finn (21) laten hem voortleven in boek",
       "meting": {
@@ -979,40 +1124,40 @@
       ]
     },
     {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a639c4a4-62ad-4be1-b4de-b527055da407",
-      "kop": "Verzoek om beroep in te stellen tegen het Luchthavenverkeerbesluit Schiphol (LVB)",
+      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
+      "kop": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam",
       "meting": {
         "stukken": 3,
         "media": 2,
-        "mediaStukken": 2,
+        "mediaStukken": 3,
         "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-24T23:00:00.000Z",
-        "laatste": "2026-11-29T15:00:00.000Z"
+        "onafhankelijk": 2,
+        "dagen": 2,
+        "eerste": "2026-11-26T12:00:00.000Z",
+        "laatste": "2026-12-03T11:21:00.000Z"
       },
       "routes": [],
       "leden": [
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a639c4a4-62ad-4be1-b4de-b527055da407",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "type": "overig",
-          "titel": "Verzoek om beroep in te stellen tegen het Luchthavenverkeerbesluit Sc…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaanstad-tegen-schiphol-plannen-stop-nachtvluchten/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad tegen Schiphol-plannen: stop nachtvluchten"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/zaanstad-wil-nog-steeds-van-nachtvluchten-schiphol-af",
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
           "bron": "zaanstad-nieuws",
-          "datum": "2026-11-29T15:00:00.000Z",
+          "datum": "2026-11-26T12:00:00.000Z",
           "type": null,
-          "titel": "Zaanstad wil nog steeds van nachtvluchten Schiphol af"
+          "titel": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/dertig-sociale-huurwoningen-er-bij-aan-de-houthavenkade",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-03T10:19:00.000Z",
+          "type": null,
+          "titel": "Dertig sociale huurwoningen er bij aan de Houthavenkade"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514517/zaandam-krijgt-30-nieuwe-sociale-huurwoningen-voor-jongeren-en-starters-aan-houthavenkade",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-03T11:21:00.000Z",
+          "type": null,
+          "titel": "Zaandam krijgt 30 nieuwe sociale huurwoningen voor jongeren en starte…"
         }
       ]
     },
@@ -1055,8 +1200,8 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
-      "kop": "Gewapende beroving bij verkoopafspraak in Krommenie",
+      "id": "n:https://www.deorkaan.nl/rechter-zet-huurders-met-35-miljoen-aan-vastgoed-uit-sociale-huurwoning/",
+      "kop": "Rechter zet huurders met 3,5 miljoen aan vastgoed uit sociale huurwoning",
       "meting": {
         "stukken": 3,
         "media": 2,
@@ -1064,31 +1209,31 @@
         "echo": 0,
         "onafhankelijk": 2,
         "dagen": 3,
-        "eerste": "2026-11-26T23:00:00.000Z",
-        "laatste": "2026-12-02T13:30:00.000Z"
+        "eerste": "2026-11-29T23:00:00.000Z",
+        "laatste": "2026-12-03T11:29:00.000Z"
       },
       "routes": [],
       "leden": [
         {
-          "k": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
+          "k": "n:https://www.deorkaan.nl/rechter-zet-huurders-met-35-miljoen-aan-vastgoed-uit-sociale-huurwoning/",
           "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
+          "datum": "2026-11-29T23:00:00.000Z",
           "type": null,
-          "titel": "Gewapende beroving bij verkoopafspraak in Krommenie"
+          "titel": "Rechter zet huurders met 3,5 miljoen aan vastgoed uit sociale huurwon…"
         },
         {
-          "k": "b:https://zaanstad.nieuws.nl/112/gewapende-straatroof-serooskerkestraat-in-krommenie",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-27T09:22:00.000Z",
-          "type": "incident",
-          "titel": "Gewapende straatroof Serooskerkestraat in Krommenie"
+          "k": "n:https://www.deorkaan.nl/scheefwoners-brandaris-voor-eind-2026-huis-uit/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Scheefwoners Brandaris voor eind 2026 huis uit"
         },
         {
-          "k": "b:https://zaanstad.nieuws.nl/112/zaankanters-van-zestien-vast-voor-overvallen-en-een-straatroof",
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/stel-met-voor-35-miljoen-aan-vastgoed-moet-sociale-huurflat-uit",
           "bron": "zaanstad-nieuws",
-          "datum": "2026-12-02T13:30:00.000Z",
-          "type": "incident",
-          "titel": "Zaankanters van zestien vast voor overvallen en een straatroof"
+          "datum": "2026-12-03T11:29:00.000Z",
+          "type": null,
+          "titel": "Stel met voor 3,5 miljoen aan vastgoed moet sociale huurflat uit"
         }
       ]
     },
@@ -1308,130 +1453,6 @@
           "titel": "Vorig jaar in Zaanstad 64 meer ongelukken dan in 2024"
         }
       ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/gemeente/nascheiding-alleen-bij-hoogbouw-en-later-vrijwillige-recyclekeuze",
-      "kop": "Nascheiding alleen bij hoogbouw en later vrijwillige recyclekeuze",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-26T11:06:00.000Z",
-        "laatste": "2026-11-27T07:32:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/nascheiding-alleen-bij-hoogbouw-en-later-vrijwillige-recyclekeuze",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-26T11:06:00.000Z",
-          "type": null,
-          "titel": "Nascheiding alleen bij hoogbouw en later vrijwillige recyclekeuze"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513779/nieuw-grondstoffenplan-zaanstad-stapt-bij-flats-over-op-nascheiding-van-plastic-blik-en-drinkpakken",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-27T07:32:00.000Z",
-          "type": null,
-          "titel": "Nieuw Grondstoffenplan: Zaanstad stapt bij flats over op nascheiding…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
-      "kop": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-27T23:00:00.000Z",
-        "laatste": "2026-11-28T12:28:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-27T23:00:00.000Z",
-          "type": "incident",
-          "titel": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amste…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/roltrappen-station-zaandam-preventief-uit-vanwege-veiligheid",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-28T12:28:00.000Z",
-          "type": null,
-          "titel": "Roltrappen station Zaandam preventief uit vanwege veiligheid"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/accu-opgeladen-tractor-in-brand/",
-      "kop": "Accu opgeladen, tractor in brand",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-27T23:00:00.000Z",
-        "laatste": "2026-11-28T14:46:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/accu-opgeladen-tractor-in-brand/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-27T23:00:00.000Z",
-          "type": "incident",
-          "titel": "Accu opgeladen, tractor in brand"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/actueel/brandweer-blust-tractor-in-loods-aan-ringweg-zaandam",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-28T14:46:00.000Z",
-          "type": null,
-          "titel": "Brandweer blust tractor in loods aan Ringweg Zaandam"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/vuurwerkpost-onderschept-in-wormerveer/",
-      "kop": "Vuurwerkpost onderschept in Wormerveer",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-27T23:00:00.000Z",
-        "laatste": "2026-11-28T12:08:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/vuurwerkpost-onderschept-in-wormerveer/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-27T23:00:00.000Z",
-          "type": null,
-          "titel": "Vuurwerkpost onderschept in Wormerveer"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/112/vuurwerk-ontdekt-in-slaapkamer-wormerveer-via-postpakket",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-28T12:08:00.000Z",
-          "type": "incident",
-          "titel": "Vuurwerk ontdekt in slaapkamer Wormerveer via postpakket"
-        }
-      ]
     }
   ],
   "aiVeto": {},
@@ -1498,18 +1519,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-11-20": {
-      "nieuwRood": [],
-      "zonderDoel": [
-        {
-          "verhaal": "b:https://www.rodi.nl/zaanstad/nieuws/512983/appartementen-vervangen-kunstgalerie-unknown-zaandam-viert-afscheid-met-feest",
-          "kop": "Appartementen vervangen kunstgalerie UNKnowN: Zaandam viert afscheid met feest",
-          "route": "breed",
-          "reden": "Breed opgepikt: 3 media in 14 uur (Rodi (Zaanstad), Zaanstad.nieuws.nl, DeOrkaan)",
-          "sinds": "2026-11-20T09:00:48.422Z"
-        }
-      ]
-    },
     "2026-11-21": {
       "nieuwRood": [],
       "zonderDoel": [
@@ -1602,6 +1611,10 @@
       "zonderDoel": []
     },
     "2026-12-03": {
+      "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2026-12-04": {
       "nieuwRood": [],
       "zonderDoel": []
     }
