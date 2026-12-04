@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-04T16:53:02.324Z",
+  "gegenereerdOp": "2026-12-04T23:48:43.494Z",
   "promptVersie": "2026-11-22-batch-tekst6000-kop-soort-tag-checklist-agendapunten",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -50,6 +50,87 @@
     }
   ],
   "cameraReeksen": [
+    {
+      "id": "cam-c7026b23f8",
+      "locatie": "Zuiddijk",
+      "plaats": "Zaandam",
+      "start": "2026-08-28",
+      "eind": "2027-01-04",
+      "aantal": 5,
+      "besluiten": [
+        {
+          "nr": 1,
+          "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-410932.html",
+          "soort": "aanwijzing",
+          "titel": "Aanwijzingsbesluit tijdelijk cameratoezicht Zuiddijk te Zaandam",
+          "start": "2026-08-28",
+          "eind": "2026-10-09",
+          "pubdate": "2026-08-28",
+          "redenCategorieen": [
+            "Overlast",
+            "Brand/explosie"
+          ],
+          "redenSamenvatting": "- uit de bestuurlijke rapportage van de politie blijkt dat er op 25 augustus 2026 omstreeks 08.00 uur een explosief bij een woning aan de Zuiddijk te Zaandam is aangetroffen;"
+        },
+        {
+          "nr": 2,
+          "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-419916.html",
+          "soort": "extra",
+          "titel": "Aanwijzingsbesluit extra tijdelijk cameratoezicht Zuiddijk te Zaandam",
+          "start": "2026-09-03",
+          "eind": "2026-10-09",
+          "pubdate": "2026-09-03",
+          "redenCategorieen": [
+            "Overlast",
+            "Geweld/bedreiging",
+            "Brand/explosie"
+          ],
+          "redenSamenvatting": "de grondslag voor het plaatsen van de extra camera is gelegen in het feit dat er op 1 september 2026 een explosie heeft plaatsgevonden bij een woning aan de Zuiddijk;"
+        },
+        {
+          "nr": 3,
+          "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-477250.html",
+          "soort": "verlenging",
+          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
+          "start": "2026-10-09",
+          "eind": "2026-11-06",
+          "pubdate": "2026-10-09",
+          "redenCategorieen": [
+            "Overlast",
+            "Brand/explosie"
+          ],
+          "redenSamenvatting": "het tijdelijk cameratoezicht is ingezet naar aanleiding van het plaatsen van een explosief op 25 augustus 2026, en een explosie die op 1 september 2026 heeft plaatsgevonden op de Zuiddijk;"
+        },
+        {
+          "nr": 4,
+          "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-524186.html",
+          "soort": "verlenging",
+          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
+          "start": "2026-11-06",
+          "eind": "2026-12-04",
+          "pubdate": "2026-11-06",
+          "redenCategorieen": [
+            "Overlast",
+            "Brand/explosie"
+          ],
+          "redenSamenvatting": "het tijdelijk cameratoezicht is ingezet naar aanleiding van het plaatsen van een explosief op 25 augustus 2026, en een explosie die op 1 september 2026 heeft plaatsgevonden op de Zuiddijk;"
+        },
+        {
+          "nr": 5,
+          "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-569477.html",
+          "soort": "verlenging",
+          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
+          "start": "2026-12-04",
+          "eind": "2027-01-04",
+          "pubdate": "2026-12-04",
+          "redenCategorieen": [
+            "Overlast",
+            "Brand/explosie"
+          ],
+          "redenSamenvatting": "het tijdelijk cameratoezicht is ingezet naar aanleiding van het plaatsen van een explosief op 25 augustus 2026, en een explosie die op 1 september 2026 heeft plaatsgevonden op de Zuiddijk;"
+        }
+      ]
+    },
     {
       "id": "cam-470901d399",
       "locatie": "Elzenstraat",
@@ -175,73 +256,6 @@
             "Brand/explosie"
           ],
           "redenSamenvatting": "het tijdelijk cameratoezicht is ingezet naar aanleiding van de explosie die op 24 september 2026 omstreeks 22:15 uur heeft plaatsgevonden in de Jaspersstraat;"
-        }
-      ]
-    },
-    {
-      "id": "cam-c7026b23f8",
-      "locatie": "Zuiddijk",
-      "plaats": "Zaandam",
-      "start": "2026-08-28",
-      "eind": "2026-12-04",
-      "aantal": 4,
-      "besluiten": [
-        {
-          "nr": 1,
-          "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-410932.html",
-          "soort": "aanwijzing",
-          "titel": "Aanwijzingsbesluit tijdelijk cameratoezicht Zuiddijk te Zaandam",
-          "start": "2026-08-28",
-          "eind": "2026-10-09",
-          "pubdate": "2026-08-28",
-          "redenCategorieen": [
-            "Overlast",
-            "Brand/explosie"
-          ],
-          "redenSamenvatting": "- uit de bestuurlijke rapportage van de politie blijkt dat er op 25 augustus 2026 omstreeks 08.00 uur een explosief bij een woning aan de Zuiddijk te Zaandam is aangetroffen;"
-        },
-        {
-          "nr": 2,
-          "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-419916.html",
-          "soort": "extra",
-          "titel": "Aanwijzingsbesluit extra tijdelijk cameratoezicht Zuiddijk te Zaandam",
-          "start": "2026-09-03",
-          "eind": "2026-10-09",
-          "pubdate": "2026-09-03",
-          "redenCategorieen": [
-            "Overlast",
-            "Geweld/bedreiging",
-            "Brand/explosie"
-          ],
-          "redenSamenvatting": "de grondslag voor het plaatsen van de extra camera is gelegen in het feit dat er op 1 september 2026 een explosie heeft plaatsgevonden bij een woning aan de Zuiddijk;"
-        },
-        {
-          "nr": 3,
-          "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-477250.html",
-          "soort": "verlenging",
-          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
-          "start": "2026-10-09",
-          "eind": "2026-11-06",
-          "pubdate": "2026-10-09",
-          "redenCategorieen": [
-            "Overlast",
-            "Brand/explosie"
-          ],
-          "redenSamenvatting": "het tijdelijk cameratoezicht is ingezet naar aanleiding van het plaatsen van een explosief op 25 augustus 2026, en een explosie die op 1 september 2026 heeft plaatsgevonden op de Zuiddijk;"
-        },
-        {
-          "nr": 4,
-          "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-524186.html",
-          "soort": "verlenging",
-          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
-          "start": "2026-11-06",
-          "eind": "2026-12-04",
-          "pubdate": "2026-11-06",
-          "redenCategorieen": [
-            "Overlast",
-            "Brand/explosie"
-          ],
-          "redenSamenvatting": "het tijdelijk cameratoezicht is ingezet naar aanleiding van het plaatsen van een explosief op 25 augustus 2026, en een explosie die op 1 september 2026 heeft plaatsgevonden op de Zuiddijk;"
         }
       ]
     },
@@ -438,7 +452,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T23:48:43.494Z",
       "bronTitel": "Ruimte voor wonen op vrijkomende agrarische erven",
       "bronLengte": 2512,
       "checklist": {
@@ -453,7 +467,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "2955c2cbc6-v1",
@@ -475,7 +490,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T23:48:43.494Z",
       "bronTitel": "Kabinet wil samen met provincie overvolle stroomnet aanpakken",
       "bronLengte": 1302,
       "checklist": {
@@ -490,7 +505,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "a611cd41ca-v1",
@@ -609,6 +625,118 @@
       "tagVersie": 2
     },
     {
+      "id": "2921e27511-v1",
+      "groepId": "2921e27511",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/snoep-voor-het-oog-mist-licht-en-een-balletje-%e2%9a%bd-%f0%9f%93%b8/",
+      "kop": "Snoep voor het oog: Mist, licht en een balletje ⚽ 📸",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 89,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-04T23:48:43.494Z",
+      "gecontroleerdOp": "2026-12-04T23:48:43.494Z",
+      "bronTitel": "Snoep voor het oog: Mist, licht en een balletje ⚽ 📸",
+      "bronLengte": 521,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "9c5ac6812d-v1",
+      "groepId": "9c5ac6812d",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/casper-14-uit-zaandam-doet-mee-aan-the-voice-kids/",
+      "kop": "Casper (14) uit Zaandam doet mee aan The Voice Kids",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-03T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 605,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-04T23:48:43.494Z",
+      "gecontroleerdOp": "2026-12-04T23:48:43.494Z",
+      "bronTitel": "Casper (14) uit Zaandam doet mee aan The Voice Kids",
+      "bronLengte": 3520,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "4228f1534c-v1",
+      "groepId": "4228f1534c",
+      "versie": 1,
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-569477.html",
+      "kop": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "bron",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-12-03T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 45,
+      "afgekapt": false,
+      "bronId": "zaanstad-camera",
+      "bronNaam": "Gemeente Zaanstad: cameratoezicht (officielebekendmakingen.nl)",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-04T23:48:43.494Z",
+      "gecontroleerdOp": "2026-12-04T23:48:43.494Z",
+      "bronTitel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
+      "bronLengte": 340,
+      "camera": {
+        "soort": "verlenging",
+        "locatie": "Zuiddijk",
+        "plaats": "Zaandam",
+        "start": "2026-12-04",
+        "eind": "2027-01-04",
+        "redenCategorieen": [
+          "Overlast",
+          "Brand/explosie"
+        ],
+        "redenSamenvatting": "het tijdelijk cameratoezicht is ingezet naar aanleiding van het plaatsen van een explosief op 25 augustus 2026, en een explosie die op 1 september 2026 heeft plaatsgevonden op de Zuiddijk;"
+      }
+    },
+    {
       "id": "59999ffffa-v1",
       "groepId": "59999ffffa",
       "versie": 1,
@@ -628,7 +756,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T23:48:43.494Z",
       "bronTitel": "Regen van bezwaren tegen project Silhouet in Wormer (maar veel ligt al vast)",
       "bronLengte": 6000,
       "checklist": {
@@ -644,7 +772,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "f0d91dc86f-v1",
@@ -666,7 +795,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T23:48:43.494Z",
       "bronTitel": "Napoleon even terug in Zaandam… 🎥",
       "bronLengte": 1646,
       "checklist": {
@@ -682,7 +811,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "dfd3e2cb92-v1",
@@ -704,7 +834,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T23:48:43.494Z",
       "bronTitel": "De Orkaan in 2 minuten: 4 december 🎧",
       "bronLengte": 346,
       "checklist": {
@@ -720,7 +850,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "5efd6bbeb2-v1",
@@ -742,7 +873,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T23:48:43.494Z",
       "bronTitel": "50woordenfoto: Een gewaarschuwd mens telt voor twee!",
       "bronLengte": 557,
       "checklist": {
@@ -758,7 +889,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "2cbc36a42b-v1",
@@ -780,7 +912,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T23:48:43.494Z",
       "bronTitel": "Rekenfouten zetten fusiedebat Oostzaan op scherp",
       "bronLengte": 5125,
       "checklist": {
@@ -796,7 +928,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "40ce485663-v1",
@@ -818,7 +951,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T23:48:43.494Z",
       "bronTitel": "Sinterklaas kan écht toveren 🐴",
       "bronLengte": 621,
       "checklist": {
@@ -834,7 +967,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "ef4f65fa7e-v1",
@@ -856,7 +990,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T23:48:43.494Z",
       "bronTitel": "Zaanstad verdedigt vergunningvrije status Music On By Night",
       "bronLengte": 2446,
       "checklist": {
@@ -872,7 +1006,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "7925bf2fdf-v1",
@@ -894,7 +1029,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T23:48:43.494Z",
       "bronTitel": "Waarheen: Zaansessions, seniorenbingo, kerstfeest 🎙",
       "bronLengte": 1058,
       "checklist": {
@@ -910,7 +1045,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "9817bec825-v1",
@@ -932,7 +1068,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T23:48:43.494Z",
       "bronTitel": "Metrostoring 2 oktober 2026",
       "bronLengte": 2724,
       "checklist": {
@@ -947,7 +1083,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "76fa64004d-v1",
@@ -1007,7 +1144,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T07:46:06.012Z",
-      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
+      "gecontroleerdOp": "2026-12-04T23:48:43.494Z",
       "bronTitel": "De slijptol erin: Zaanstad maakt werk van fietswrakken",
       "bronLengte": 2569,
       "checklist": {
@@ -1061,7 +1198,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "aa09696db6-v1",
@@ -1411,14 +1549,7 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "tagVersie": 2,
-      "alertKandidaat": {
-        "niveau": "oranje",
-        "categorie": "bestuur",
-        "reden": "besluit met groot gevolg (officiële bron)",
-        "aangemaaktOp": "2026-12-04T07:46:06.012Z",
-        "tot": "2026-12-05T07:46:06.012Z"
-      }
+      "tagVersie": 2
     },
     {
       "id": "b6295c4c97-v1",
@@ -10477,9 +10608,6 @@
       ],
       "analyse": true,
       "alleenAgenda": true,
-      "agendaIds": [
-        "3d4c267af8"
-      ],
       "tagVersie": 2
     },
     {
@@ -13640,490 +13768,6 @@
         "reden": "Stroomstoring in Zaanstreek-Waterland",
         "label": "stroomstoring"
       },
-      "tagVersie": 2
-    },
-    {
-      "id": "e857f925db-v1",
-      "groepId": "e857f925db",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/geschiedenis-the-black-smith-opgetekend-in-fraai-boek/",
-      "kop": "Geschiedenis The Black Smith opgetekend in fraai boek",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 156,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-22T07:00:51.849Z",
-      "gecontroleerdOp": "2026-11-22T15:00:49.185Z",
-      "bronTitel": "Geschiedenis The Black Smith opgetekend in fraai boek",
-      "bronLengte": 841,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "1ef10215fc-v1",
-      "groepId": "1ef10215fc",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/sinterklaas-groots-onthaald-in-wormerveer-%f0%9f%93%b8/",
-      "kop": "Sinterklaas groots onthaald in Wormerveer",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 128,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-21T19:00:46.466Z",
-      "gecontroleerdOp": "2026-11-22T17:00:53.233Z",
-      "bronTitel": "Sinterklaas groots onthaald in Wormerveer",
-      "bronLengte": 745,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "04e53c1bf9-v1",
-      "groepId": "04e53c1bf9",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/kapiteinskoor-en-beiaardier-brengen-sfeer-op-de-burcht-%f0%9f%8e%a5/",
-      "kop": "Kapiteinskoor en beiaardier brengen sfeer op de Burcht 🎥",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 131,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-21T18:00:45.082Z",
-      "gecontroleerdOp": "2026-11-22T17:00:53.233Z",
-      "bronTitel": "Kapiteinskoor en beiaardier brengen sfeer op de Burcht 🎥",
-      "bronLengte": 836,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "99fa95e8a9-v1",
-      "groepId": "99fa95e8a9",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/50woordenfoto-perongelukkunst/",
-      "kop": "50woordenfoto: perongelukkunst…",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 109,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-21T16:00:45.799Z",
-      "gecontroleerdOp": "2026-11-22T15:00:49.185Z",
-      "bronTitel": "50woordenfoto: perongelukkunst…",
-      "bronLengte": 632,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "3f6a5f0e7a-v1",
-      "groepId": "3f6a5f0e7a",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/dronedromen-melkbussen-en-cameras-in-de-week-van-de-orkaan-%f0%9f%8e%99/",
-      "kop": "Dronedromen, melkbussen en camera’s in De Week van De Orkaan 🎙",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 204,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-21T14:00:47.024Z",
-      "gecontroleerdOp": "2026-11-22T12:00:47.601Z",
-      "bronTitel": "Dronedromen, melkbussen en camera’s in De Week van De Orkaan 🎙",
-      "bronLengte": 1218,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "fc3905d563-v1",
-      "groepId": "fc3905d563",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/bruna-in-financiele-problemen-winkels-blijven-voorlopig-open/",
-      "kop": "Bruna in financiële problemen, winkels blijven voorlopig open",
-      "tekst": null,
-      "rubriek": "BED",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 430,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-21T13:00:47.408Z",
-      "gecontroleerdOp": "2026-11-22T12:00:47.601Z",
-      "bronTitel": "Bruna in financiële problemen, winkels blijven voorlopig open",
-      "bronLengte": 2835,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": true,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": 9000000,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "328742694e-v1",
-      "groepId": "328742694e",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/oostzaan-wil-verder-praten-met-purmerend/",
-      "kop": "Oostzaan wil verder praten met Purmerend",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 122,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-21T11:00:49.362Z",
-      "gecontroleerdOp": "2026-11-21T11:00:49.362Z",
-      "bronTitel": "Oostzaan wil verder praten met Purmerend",
-      "bronLengte": 825,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": true,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "agendapunten": [
-        {
-          "titel": "Quickscan en voorstel verdiepende gesprekken in de raad besproken",
-          "dag": "2026-12-03",
-          "start": null,
-          "eind": null,
-          "plaats": null,
-          "zekerheid": "afgeleid"
-        }
-      ],
-      "analyse": true,
-      "alleenAgenda": true,
-      "agendaIds": [
-        "1914049969"
-      ],
-      "tagVersie": 2
-    },
-    {
-      "id": "fcde259d6f-v1",
-      "groepId": "fcde259d6f",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/vergeten-brievenbus-in-oostknollendam-was-foutje-van-postnl/",
-      "kop": "Vergeten brievenbus in Oostknollendam was foutje van PostNL",
-      "tekst": null,
-      "rubriek": "BED",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 249,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-21T10:00:50.730Z",
-      "gecontroleerdOp": "2026-11-22T10:00:46.973Z",
-      "bronTitel": "Vergeten brievenbus in Oostknollendam was foutje van PostNL",
-      "bronLengte": 1575,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "f51abdaed2-v1",
-      "groepId": "f51abdaed2",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/waarheen-dictee-sinterklaas-boekenmarkt-%f0%9f%8e%99/",
-      "kop": "Waarheen: dictee, Sinterklaas, boekenmarkt 🎙",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 292,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-21T09:00:45.959Z",
-      "gecontroleerdOp": "2026-11-22T07:00:51.849Z",
-      "bronTitel": "Waarheen: dictee, Sinterklaas, boekenmarkt 🎙",
-      "bronLengte": 1847,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "4444725e02-v1",
-      "groepId": "4444725e02",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/peugeot-boxer-verwoest-bij-autobrand-wormerveer-%f0%9f%93%b8/",
-      "kop": "Peugeot Boxer verwoest bij autobrand Wormerveer 📸",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 168,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-21T08:00:47.454Z",
-      "gecontroleerdOp": "2026-11-22T07:00:51.849Z",
-      "bronTitel": "Peugeot Boxer verwoest bij autobrand Wormerveer 📸",
-      "bronLengte": 1005,
-      "checklist": {
-        "gevaar": true,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "398383e553-v1",
-      "groepId": "398383e553",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/wormerland-en-oostzaan-nemen-stap-richting-purmerend/",
-      "kop": "Wormerland en Oostzaan zetten stap richting Purmerend",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-20T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 321,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-21T07:00:46.513Z",
-      "gecontroleerdOp": "2026-11-22T05:00:47.751Z",
-      "bronTitel": "Wormerland en Oostzaan zetten stap richting Purmerend",
-      "bronLengte": 2130,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": true,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "agendapunten": [
-        {
-          "titel": "Voorrondes gemeenteraad Wormerland",
-          "dag": "2026-12-07",
-          "start": null,
-          "eind": null,
-          "plaats": null,
-          "zekerheid": "letterlijk"
-        },
-        {
-          "titel": "Besluit gemeenteraad Wormerland over vervolg",
-          "dag": "2026-12-15",
-          "start": null,
-          "eind": null,
-          "plaats": null,
-          "zekerheid": "afgeleid"
-        },
-        {
-          "titel": "Bespreek quickscan commissie Oostzaan",
-          "dag": "2026-12-03",
-          "start": null,
-          "eind": null,
-          "plaats": null,
-          "zekerheid": "letterlijk"
-        }
-      ],
-      "analyse": true,
-      "alleenAgenda": true,
-      "agendaIds": [
-        "33927ef641",
-        "4396e1ee29",
-        "eda0004b69"
-      ],
       "tagVersie": 2
     }
   ]

@@ -1,79 +1,21 @@
 {
-  "gegenereerdOp": "2026-12-04T16:53:02.324Z",
+  "gegenereerdOp": "2026-12-04T23:48:43.494Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 888,
-    "verhalen": 679,
-    "metMeerStukken": 100,
+    "stukken": 865,
+    "verhalen": 664,
+    "metMeerStukken": 95,
     "bijgesneden": 0,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 2,
+    "metRoute": 1,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 3
   },
   "verhalen": [
-    {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09",
-      "kop": "Schriftelijke inspraak agenda-initiatief Evenementen op de Hemkade en het Hembrugterrein",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 4,
-        "dagen": 3,
-        "eerste": "2026-11-16T23:00:00.000Z",
-        "laatste": "2026-12-03T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 17 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-16T23:00:00.000Z",
-          "type": null,
-          "titel": "Schriftelijke inspraak agenda-initiatief Evenementen op de Hemkade en…"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-bbd5c0",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-18T08:05:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Zaandam"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/evenementen-op-hembrugterrein-niet-ter-discussie-",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-18T14:00:00.000Z",
-          "type": null,
-          "titel": "Evenementen op Hembrugterrein niet ter discussie; afwikkeling wel"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/cda-dz-kan-je-feesten-en-wonen-op-hembrugterrein/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-18T23:00:00.000Z",
-          "type": null,
-          "titel": "Feesten én wonen op Hembrugterrein (met ‘aanvaardbare overlast’)"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaanstad-verdedigt-vergunningvrije-status-music-on-by-night/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-03T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad verdedigt vergunningvrije status Music On By Night"
-        }
-      ]
-    },
     {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
       "kop": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost",
@@ -727,6 +669,58 @@
       ]
     },
     {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09",
+      "kop": "Schriftelijke inspraak agenda-initiatief Evenementen op de Hemkade en het Hembrugterrein",
+      "meting": {
+        "stukken": 5,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 3,
+        "eerste": "2026-11-16T23:00:00.000Z",
+        "laatste": "2026-12-03T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-16T23:00:00.000Z",
+          "type": null,
+          "titel": "Schriftelijke inspraak agenda-initiatief Evenementen op de Hemkade en…"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-bbd5c0",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-18T08:05:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/evenementen-op-hembrugterrein-niet-ter-discussie-",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-18T14:00:00.000Z",
+          "type": null,
+          "titel": "Evenementen op Hembrugterrein niet ter discussie; afwikkeling wel"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/cda-dz-kan-je-feesten-en-wonen-op-hembrugterrein/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Feesten én wonen op Hembrugterrein (met ‘aanvaardbare overlast’)"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaanstad-verdedigt-vergunningvrije-status-music-on-by-night/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-03T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad verdedigt vergunningvrije status Music On By Night"
+        }
+      ]
+    },
+    {
       "id": "b:https://zaanstad.nieuws.nl/actueel/aanknopingspunten-voor-fusie-wormerland-en-purmerend",
       "kop": "'Aanknopingspunten' voor fusie Wormerland en Purmerend",
       "meting": {
@@ -775,51 +769,6 @@
           "datum": "2026-11-28T23:00:00.000Z",
           "type": null,
           "titel": "Bestuurlijke fusie Oostzaan; CDA tekent niet zomaar bij het kruisje"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/tweede-aanhouding-straatroof-assendelft-17-jarige-jongen-opgepakt/",
-      "kop": "Tweede aanhouding straatroof Assendelft: 17-jarige jongen opgepakt",
-      "meting": {
-        "stukken": 4,
-        "media": 2,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 4,
-        "eerste": "2026-11-04T23:00:00.000Z",
-        "laatste": "2026-12-02T13:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/tweede-aanhouding-straatroof-assendelft-17-jarige-jongen-opgepakt/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-04T23:00:00.000Z",
-          "type": null,
-          "titel": "Tweede aanhouding straatroof Assendelft: 17-jarige jongen opgepakt"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "type": null,
-          "titel": "Gewapende beroving bij verkoopafspraak in Krommenie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/112/gewapende-straatroof-serooskerkestraat-in-krommenie",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-27T09:22:00.000Z",
-          "type": "incident",
-          "titel": "Gewapende straatroof Serooskerkestraat in Krommenie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/112/zaankanters-van-zestien-vast-voor-overvallen-en-een-straatroof",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-02T13:30:00.000Z",
-          "type": "incident",
-          "titel": "Zaankanters van zestien vast voor overvallen en een straatroof"
         }
       ]
     },
@@ -990,6 +939,44 @@
       ]
     },
     {
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
+      "kop": "Stroomstoring in Wormer",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-24T12:00:45.965Z",
+        "laatste": "2026-11-29T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T12:00:45.965Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Wormer"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/regionale-stroomstoring-trof-ruim-27000-aansluitingen",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-26T15:16:00.000Z",
+          "type": null,
+          "titel": "Regionale stroomstoring trof ruim 27.000 aansluitingen"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/brand-in-appartement-boven-obs-de-eendragt-in-wormer/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Brand in appartement boven OBS De Eendragt in Wormer"
+        }
+      ]
+    },
+    {
       "id": "b:https://zaanstad.nieuws.nl/actueel/ouders-verongelukte-finn-21-laten-hem-voortleven-in-boek",
       "kop": "Ouders verongelukte Finn (21) laten hem voortleven in boek",
       "meting": {
@@ -1100,6 +1087,44 @@
           "datum": "2026-11-27T10:46:00.000Z",
           "type": null,
           "titel": "Coenbrug verzwakt: smallere rijstroken en langzamer rijden"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
+      "kop": "Gewapende beroving bij verkoopafspraak in Krommenie",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-26T23:00:00.000Z",
+        "laatste": "2026-12-02T13:30:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Gewapende beroving bij verkoopafspraak in Krommenie"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/112/gewapende-straatroof-serooskerkestraat-in-krommenie",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-27T09:22:00.000Z",
+          "type": "incident",
+          "titel": "Gewapende straatroof Serooskerkestraat in Krommenie"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/112/zaankanters-van-zestien-vast-voor-overvallen-en-een-straatroof",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-02T13:30:00.000Z",
+          "type": "incident",
+          "titel": "Zaankanters van zestien vast voor overvallen en een straatroof"
         }
       ]
     },
@@ -1388,37 +1413,6 @@
           "titel": "Nieuw Grondstoffenplan: Zaanstad stapt bij flats over op nascheiding…"
         }
       ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
-      "kop": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-27T23:00:00.000Z",
-        "laatste": "2026-11-28T12:28:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-27T23:00:00.000Z",
-          "type": "incident",
-          "titel": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amste…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/roltrappen-station-zaandam-preventief-uit-vanwege-veiligheid",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-28T12:28:00.000Z",
-          "type": null,
-          "titel": "Roltrappen station Zaandam preventief uit vanwege veiligheid"
-        }
-      ]
     }
   ],
   "aiVeto": {},
@@ -1485,18 +1479,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-11-21": {
-      "nieuwRood": [],
-      "zonderDoel": [
-        {
-          "verhaal": "b:https://www.rodi.nl/zaanstad/nieuws/512983/appartementen-vervangen-kunstgalerie-unknown-zaandam-viert-afscheid-met-feest",
-          "kop": "Appartementen vervangen kunstgalerie UNKnowN: Zaandam viert afscheid met feest",
-          "route": "breed",
-          "reden": "Breed opgepikt: 3 media in 14 uur (Rodi (Zaanstad), Zaanstad.nieuws.nl, DeOrkaan)",
-          "sinds": "2026-11-20T23:00:48.659Z"
-        }
-      ]
-    },
     "2026-11-22": {
       "nieuwRood": [],
       "zonderDoel": []
@@ -1581,6 +1563,10 @@
       "zonderDoel": []
     },
     "2026-12-04": {
+      "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2026-12-05": {
       "nieuwRood": [],
       "zonderDoel": []
     }
