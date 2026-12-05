@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-05T07:28:02.583Z",
+  "gegenereerdOp": "2026-12-05T17:03:27.783Z",
   "promptVersie": "2026-11-22-batch-tekst6000-kop-soort-tag-checklist-agendapunten",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,317 @@
   ],
   "berichten": [
     {
+      "id": "a4c074c98c-v1",
+      "groepId": "a4c074c98c",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/wormerveer-2026-12-05-0ff1c8",
+      "kop": "Stroomstoring in Wormerveer",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-05T09:13:00.000Z",
+      "heeftTijd": true,
+      "woorden": 48,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-05T17:03:27.783Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
+      "bronTitel": "Stroomstoring in Wormerveer",
+      "bronLengte": 336,
+      "rood": {
+        "sinds": "2026-12-05T17:03:27.783Z",
+        "score": 1,
+        "route": "regel",
+        "reden": "Stroomstoring in Zaanstreek-Waterland",
+        "label": "stroomstoring"
+      }
+    },
+    {
+      "id": "e9cf5e8610-v1",
+      "groepId": "e9cf5e8610",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/snoep-voor-het-oog-westerwindpad/",
+      "kop": "Snoep voor het oog: Westerwindpad",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-04T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 85,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-05T17:03:27.783Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
+      "bronTitel": "Snoep voor het oog: Westerwindpad",
+      "bronLengte": 472,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "aaa37a9021-v1",
+      "groepId": "aaa37a9021",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/sint-nog-in-het-land-kerststallen-al-uitgestald-in-bonifatiuskerk/",
+      "kop": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-04T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 123,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-05T17:03:27.783Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
+      "bronTitel": "Sint nog in het land, kerststallen al uitgestald in Bonifatiuskerk",
+      "bronLengte": 842,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "f68ea56d7a-v1",
+      "groepId": "f68ea56d7a",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/pakket-bezorgen-een-zooitje/",
+      "kop": "Pakket bezorgen – ‘Een zooitje’",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-04T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 479,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-05T17:03:27.783Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
+      "bronTitel": "Pakket bezorgen – ‘Een zooitje’",
+      "bronLengte": 2893,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "3013e5688d-v1",
+      "groepId": "3013e5688d",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/bestuurlijke-toekomst-armoede-en-burgemeesters-in-de-week-van-de-orkaan-%f0%9f%8e%99/",
+      "kop": "Bestuurlijke toekomst, armoede en burgemeesters in De Week van De Orkaan 🎙",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "trefwoord",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-04T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 169,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-05T17:03:27.783Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
+      "bronTitel": "Bestuurlijke toekomst, armoede en burgemeesters in De Week van De Orkaan 🎙",
+      "bronLengte": 1015,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "422a9ed5f3-v1",
+      "groepId": "422a9ed5f3",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/sint-en-de-zaanstreek-een-goed-stel/",
+      "kop": "Sint en de Zaanstreek: een goed stel!",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-04T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 245,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-05T17:03:27.783Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
+      "bronTitel": "Sint en de Zaanstreek: een goed stel!",
+      "bronLengte": 1491,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "8fb7d315b0-v1",
+      "groepId": "8fb7d315b0",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/bouw-fort71-gestart-westzijde-zaandam-bouwmarathon/",
+      "kop": "Bouw Fort71 gestart (Westzijde, Zaandam) #bouwmarathon",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-04T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 581,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-05T17:03:27.783Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
+      "bronTitel": "Bouw Fort71 gestart (Westzijde, Zaandam) #bouwmarathon",
+      "bronLengte": 3599,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": 200,
+        "geldbedragEuro": 815000,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "4a3c4beee1-v1",
+      "groepId": "4a3c4beee1",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/purmerend-in-het-vizier-wormerland-en-oostzaan-koersen-op-2031/",
+      "kop": "Purmerend in het vizier, Wormerland en Oostzaan koersen op 2031",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-04T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 845,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-05T17:03:27.783Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
+      "bronTitel": "Purmerend in het vizier, Wormerland en Oostzaan koersen op 2031",
+      "bronLengte": 5812,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 136000000,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "agendapunten": [
+        {
+          "titel": "Raadsvergadering — Purmerend in het vizier, Wormerland en Oostzaan koersen op 2031",
+          "dag": "2026-12-07",
+          "start": null,
+          "eind": null,
+          "plaats": "Wormerland",
+          "zekerheid": "afgeleid"
+        }
+      ],
+      "agendapuntenBron": "patroon",
+      "alleenAgenda": true,
+      "agendaIds": [
+        "e733699eb2"
+      ]
+    },
+    {
       "id": "c80f9d61c4-v1",
       "groepId": "c80f9d61c4",
       "versie": 1,
@@ -452,7 +763,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-05T07:28:02.583Z",
-      "gecontroleerdOp": "2026-12-05T07:28:02.583Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
       "bronTitel": "Waarheen: Show Yours Skills, Hans van der Stadt, 2e Kans Kunst🎙",
       "bronLengte": 1127,
       "checklist": {
@@ -468,7 +779,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "9357659b4b-v1",
@@ -490,7 +802,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-05T07:28:02.583Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
       "bronTitel": "Ruimte voor wonen op vrijkomende agrarische erven",
       "bronLengte": 2512,
       "checklist": {
@@ -528,7 +840,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-05T07:28:02.583Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
       "bronTitel": "Kabinet wil samen met provincie overvolle stroomnet aanpakken",
       "bronLengte": 1302,
       "checklist": {
@@ -697,7 +1009,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "9e8ed9625a-v1",
@@ -734,7 +1047,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "69f19376a5-v1",
@@ -772,6 +1086,7 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
+      "tagVersie": 2,
       "alertKandidaat": {
         "niveau": "oranje",
         "categorie": "economie",
@@ -815,7 +1130,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "37b7125cc2-v1",
@@ -852,7 +1168,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "0851baefb7-v1",
@@ -874,7 +1191,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-05T07:28:02.583Z",
-      "gecontroleerdOp": "2026-12-05T07:28:02.583Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
       "bronTitel": "Handhaver mishandeld door scooterrijder in Zaandam",
       "bronLengte": 1350,
       "checklist": {
@@ -890,7 +1207,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "2921e27511-v1",
@@ -912,7 +1230,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T23:48:43.494Z",
-      "gecontroleerdOp": "2026-12-05T07:28:02.583Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
       "bronTitel": "Snoep voor het oog: Mist, licht en een balletje ⚽ 📸",
       "bronLengte": 521,
       "checklist": {
@@ -951,7 +1269,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T23:48:43.494Z",
-      "gecontroleerdOp": "2026-12-05T07:28:02.583Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
       "bronTitel": "Casper (14) uit Zaandam doet mee aan The Voice Kids",
       "bronLengte": 3520,
       "checklist": {
@@ -990,7 +1308,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-04T23:48:43.494Z",
-      "gecontroleerdOp": "2026-12-05T07:28:02.583Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
       "bronTitel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam",
       "bronLengte": 340,
       "camera": {
@@ -1027,7 +1345,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-05T07:28:02.583Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
       "bronTitel": "Regen van bezwaren tegen project Silhouet in Wormer (maar veel ligt al vast)",
       "bronLengte": 6000,
       "checklist": {
@@ -1339,7 +1657,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-05T07:28:02.583Z",
+      "gecontroleerdOp": "2026-12-05T17:03:27.783Z",
       "bronTitel": "Metrostoring 2 oktober 2026",
       "bronLengte": 2724,
       "checklist": {
@@ -14007,38 +14325,6 @@
       "checklistBron": "ai",
       "analyse": true,
       "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "d3636015a0-v1",
-      "groepId": "d3636015a0",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-21-1011e7",
-      "kop": "Stroomstoring in Zaandam",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-21T09:06:00.000Z",
-      "heeftTijd": true,
-      "woorden": 45,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-21T09:37:28.395Z",
-      "gecontroleerdOp": "2026-11-21T09:37:28.395Z",
-      "bronTitel": "Stroomstoring in Zaandam",
-      "bronLengte": 317,
-      "rood": {
-        "sinds": "2026-11-21T09:37:28.395Z",
-        "score": 1,
-        "route": "regel",
-        "reden": "Stroomstoring in Zaanstreek-Waterland",
-        "label": "stroomstoring"
-      },
       "tagVersie": 2
     }
   ]
