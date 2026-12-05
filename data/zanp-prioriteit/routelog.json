@@ -1,10 +1,10 @@
 {
-  "gegenereerdOp": "2026-12-04T23:48:43.494Z",
+  "gegenereerdOp": "2026-12-05T07:28:02.583Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 865,
-    "verhalen": 664,
+    "stukken": 872,
+    "verhalen": 672,
     "metMeerStukken": 95,
     "bijgesneden": 0,
     "teGroot": 0,
@@ -939,44 +939,6 @@
       ]
     },
     {
-      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
-      "kop": "Stroomstoring in Wormer",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-24T12:00:45.965Z",
-        "laatste": "2026-11-29T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-24T12:00:45.965Z",
-          "type": "incident",
-          "titel": "Stroomstoring in Wormer"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/actueel/regionale-stroomstoring-trof-ruim-27000-aansluitingen",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-26T15:16:00.000Z",
-          "type": null,
-          "titel": "Regionale stroomstoring trof ruim 27.000 aansluitingen"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/brand-in-appartement-boven-obs-de-eendragt-in-wormer/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": "incident",
-          "titel": "Brand in appartement boven OBS De Eendragt in Wormer"
-        }
-      ]
-    },
-    {
       "id": "b:https://zaanstad.nieuws.nl/actueel/ouders-verongelukte-finn-21-laten-hem-voortleven-in-boek",
       "kop": "Ouders verongelukte Finn (21) laten hem voortleven in boek",
       "meting": {
@@ -1411,6 +1373,37 @@
           "datum": "2026-11-27T07:32:00.000Z",
           "type": null,
           "titel": "Nieuw Grondstoffenplan: Zaanstad stapt bij flats over op nascheiding…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
+      "kop": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
+      "meting": {
+        "stukken": 2,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 2,
+        "eerste": "2026-11-27T23:00:00.000Z",
+        "laatste": "2026-11-28T12:28:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-27T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amste…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/roltrappen-station-zaandam-preventief-uit-vanwege-veiligheid",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-28T12:28:00.000Z",
+          "type": null,
+          "titel": "Roltrappen station Zaandam preventief uit vanwege veiligheid"
         }
       ]
     }
