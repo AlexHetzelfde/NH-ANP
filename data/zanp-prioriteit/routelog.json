@@ -1,14 +1,14 @@
 {
-  "gegenereerdOp": "2026-12-05T17:03:27.783Z",
+  "gegenereerdOp": "2026-12-05T23:06:09.061Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 879,
-    "verhalen": 678,
+    "stukken": 859,
+    "verhalen": 664,
     "metMeerStukken": 96,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 24,
+    "aiGevraagd": 18,
     "aiBanden": 0,
     "metRoute": 0,
     "nieuwRood": 0,
@@ -17,27 +17,20 @@
   },
   "verhalen": [
     {
-      "id": "n:https://www.deorkaan.nl/volgend-weekend-den-uylbrug-afgesloten/",
-      "kop": "Volgend weekend (13-16 november) Den Uylbrug afgesloten",
+      "id": "n:https://www.deorkaan.nl/thorbeckeweg-bouwput-wordt-eindelijk-echte-tunnel/",
+      "kop": "Thorbeckeweg: bouwput wordt eindelijk echte tunnel",
       "meting": {
-        "stukken": 12,
+        "stukken": 11,
         "media": 3,
-        "mediaStukken": 10,
+        "mediaStukken": 9,
         "echo": 0,
         "onafhankelijk": 5,
-        "dagen": 10,
-        "eerste": "2026-11-05T23:00:00.000Z",
+        "dagen": 9,
+        "eerste": "2026-11-06T23:00:00.000Z",
         "laatste": "2026-12-01T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/volgend-weekend-den-uylbrug-afgesloten/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-05T23:00:00.000Z",
-          "type": null,
-          "titel": "Volgend weekend (13-16 november) Den Uylbrug afgesloten"
-        },
         {
           "k": "n:https://www.deorkaan.nl/thorbeckeweg-bouwput-wordt-eindelijk-echte-tunnel/",
           "bron": "DeOrkaan",
@@ -933,6 +926,44 @@
       ]
     },
     {
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
+      "kop": "Stroomstoring in Wormer",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-24T12:00:45.965Z",
+        "laatste": "2026-11-29T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T12:00:45.965Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Wormer"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/regionale-stroomstoring-trof-ruim-27000-aansluitingen",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-26T15:16:00.000Z",
+          "type": null,
+          "titel": "Regionale stroomstoring trof ruim 27.000 aansluitingen"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/brand-in-appartement-boven-obs-de-eendragt-in-wormer/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Brand in appartement boven OBS De Eendragt in Wormer"
+        }
+      ]
+    },
+    {
       "id": "b:https://zaanstad.nieuws.nl/actueel/ouders-verongelukte-finn-21-laten-hem-voortleven-in-boek",
       "kop": "Ouders verongelukte Finn (21) laten hem voortleven in boek",
       "meting": {
@@ -967,44 +998,6 @@
           "datum": "2026-11-26T08:39:00.000Z",
           "type": null,
           "titel": "Edith en Roy uit Zaandam schrijven boek over hun plotseling overleden…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/2abfc102-7635-4996-8184-b0daa54b68db",
-      "kop": "Spoedverzoek: publicatie brief klankbordgroep Parkeren Gouwpark – VVD-motie 26 november",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-24T23:00:00.000Z",
-        "laatste": "2026-12-01T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/2abfc102-7635-4996-8184-b0daa54b68db",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "type": "overig",
-          "titel": "Spoedverzoek: publicatie brief klankbordgroep Parkeren Gouwpark – VVD…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/vraag-vvd-om-uitstel-oplossing-parkeren-valt-verkeerd-in-gouwpark",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-25T14:00:00.000Z",
-          "type": null,
-          "titel": "Vraag VVD om uitstel oplossing parkeren valt verkeerd in Gouwpark"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/parkeren-het-favoriete-onderwerp-van-de-zaanse-gemeenteraad/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-01T23:00:00.000Z",
-          "type": null,
-          "titel": "Parkeren, het favoriete onderwerp van de Zaanse gemeenteraad"
         }
       ]
     },
@@ -1473,10 +1466,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-11-22": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
     "2026-11-23": {
       "nieuwRood": [],
       "zonderDoel": []
@@ -1561,6 +1550,10 @@
       "zonderDoel": []
     },
     "2026-12-05": {
+      "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2026-12-06": {
       "nieuwRood": [],
       "zonderDoel": []
     }
