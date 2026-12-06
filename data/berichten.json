@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-06T13:14:13.354Z",
+  "gegenereerdOp": "2026-12-06T21:46:34.239Z",
   "promptVersie": "2026-11-22-batch-tekst6000-kop-soort-tag-checklist-agendapunten",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,151 @@
   ],
   "berichten": [
     {
+      "id": "c3b0c7f282-v2",
+      "groepId": "c3b0c7f282",
+      "versie": 2,
+      "url": "https://www.deorkaan.nl/zcfc-vecht-zich-naar-cruciale-driepunter-tegen-purmerland-%e2%9a%bd%ef%b8%8f%f0%9f%8e%a5/",
+      "kop": "ZCFC vecht zich naar cruciale driepunter tegen Purmerland ⚽️🎥",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-06T21:46:34.239Z",
+      "heeftTijd": true,
+      "woorden": 452,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-06T21:46:34.239Z",
+      "gecontroleerdOp": "2026-12-06T21:46:34.239Z",
+      "bronTitel": "ZCFC vecht zich naar cruciale driepunter tegen Purmerland ⚽️🎥",
+      "bronLengte": 2818,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "ebfb0add7b-v1",
+      "groepId": "ebfb0add7b",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-06-027dfc",
+      "kop": "Stroomstoring in Zaandam",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-06T21:34:00.000Z",
+      "heeftTijd": true,
+      "woorden": 48,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-06T21:46:34.239Z",
+      "gecontroleerdOp": "2026-12-06T21:46:34.239Z",
+      "bronTitel": "Stroomstoring in Zaandam",
+      "bronLengte": 344,
+      "rood": {
+        "sinds": "2026-12-06T21:46:34.239Z",
+        "score": 1,
+        "route": "regel",
+        "reden": "Stroomstoring in Zaanstreek-Waterland",
+        "label": "stroomstoring"
+      }
+    },
+    {
+      "id": "4e059555cb-v1",
+      "groepId": "4e059555cb",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/nachtelijke-inbraak-bij-cigo-in-assendelft/",
+      "kop": "Nachtelijke inbraak bij CIGO in Assendelft",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "trefwoord",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-05T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 206,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-06T21:46:34.239Z",
+      "gecontroleerdOp": "2026-12-06T21:46:34.239Z",
+      "bronTitel": "Nachtelijke inbraak bij CIGO in Assendelft",
+      "bronLengte": 1232,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "5b09a10546-v1",
+      "groepId": "5b09a10546",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/kerst-klinkt-goed-in-krommenie/",
+      "kop": "Kerst klinkt goed in Krommenie 📹",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-05T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 74,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-06T21:46:34.239Z",
+      "gecontroleerdOp": "2026-12-06T21:46:34.239Z",
+      "bronTitel": "Kerst klinkt goed in Krommenie 📹",
+      "bronLengte": 429,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
       "id": "78287d7415-v1",
       "groepId": "78287d7415",
       "versie": 1,
@@ -452,7 +597,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-06T13:14:13.354Z",
-      "gecontroleerdOp": "2026-12-06T13:14:13.354Z",
+      "gecontroleerdOp": "2026-12-06T21:46:34.239Z",
       "bronTitel": "Handhaving bij Camperplaats Wormerveer, maar waar moeten bewoners heen?",
       "bronLengte": 5996,
       "checklist": {
@@ -468,7 +613,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "fa67e90151-v1",
@@ -490,7 +636,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-06T13:14:13.354Z",
-      "gecontroleerdOp": "2026-12-06T13:14:13.354Z",
+      "gecontroleerdOp": "2026-12-06T21:46:34.239Z",
       "bronTitel": "Zaanse Olifantenpaadjes XXXII: de Weer, Zaandam",
       "bronLengte": 1423,
       "checklist": {
@@ -506,7 +652,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "8fb4ba3460-v1",
@@ -528,7 +675,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-06T13:14:13.354Z",
-      "gecontroleerdOp": "2026-12-06T13:14:13.354Z",
+      "gecontroleerdOp": "2026-12-06T21:46:34.239Z",
       "bronTitel": "Fototijdreis: Tolstoistraat Zaandam",
       "bronLengte": 3699,
       "checklist": {
@@ -544,7 +691,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "940917f27c-v1",
@@ -566,7 +714,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-06T13:14:13.354Z",
-      "gecontroleerdOp": "2026-12-06T13:14:13.354Z",
+      "gecontroleerdOp": "2026-12-06T21:46:34.239Z",
       "bronTitel": "Waarheen ‘Kerst Special’: December 2026",
       "bronLengte": 5997,
       "checklist": {
@@ -582,7 +730,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "0e8c49fccb-v1",
@@ -604,7 +753,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-06T13:14:13.354Z",
-      "gecontroleerdOp": "2026-12-06T13:14:13.354Z",
+      "gecontroleerdOp": "2026-12-06T21:46:34.239Z",
       "bronTitel": "Waarheen: Amélie, kerstmarkt, trekvogels en overwinteraars 🎙",
       "bronLengte": 1256,
       "checklist": {
@@ -620,7 +769,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "6e19d9f059-v1",
@@ -642,7 +792,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-06T13:14:13.354Z",
-      "gecontroleerdOp": "2026-12-06T13:14:13.354Z",
+      "gecontroleerdOp": "2026-12-06T21:46:34.239Z",
       "bronTitel": "Water van de Zaan, Zuiddijksloot",
       "bronLengte": 697,
       "checklist": {
@@ -658,7 +808,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "a4c074c98c-v1",
@@ -728,7 +879,8 @@
         "inRegio": false
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "765ec098d6-v1",
@@ -750,7 +902,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-05T23:06:09.061Z",
-      "gecontroleerdOp": "2026-12-06T13:14:13.354Z",
+      "gecontroleerdOp": "2026-12-06T21:46:34.239Z",
       "bronTitel": "Feest! Bijna 95 jaar vv Knollendam! ⚽️",
       "bronLengte": 970,
       "checklist": {
@@ -789,7 +941,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-05T17:03:27.783Z",
-      "gecontroleerdOp": "2026-12-06T13:14:13.354Z",
+      "gecontroleerdOp": "2026-12-06T21:46:34.239Z",
       "bronTitel": "Snoep voor het oog: Westerwindpad",
       "bronLengte": 472,
       "checklist": {
@@ -867,7 +1019,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-05T17:03:27.783Z",
-      "gecontroleerdOp": "2026-12-06T13:14:13.354Z",
+      "gecontroleerdOp": "2026-12-06T21:46:34.239Z",
       "bronTitel": "Pakket bezorgen – ‘Een zooitje’",
       "bronLengte": 2893,
       "checklist": {
@@ -14068,126 +14220,6 @@
         "bestuurlijkeCrisis": false,
         "besluitMetGrootGevolg": false,
         "tijdkritisch": true,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "4f9759e4c4-v3",
-      "groepId": "4f9759e4c4",
-      "versie": 3,
-      "url": "https://www.deorkaan.nl/geslaagde-boekpresentatie-the-black-smith/",
-      "kop": "Geslaagde boekpresentatie The Black Smith 🎥",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-22T21:00:47.629Z",
-      "heeftTijd": true,
-      "woorden": 105,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-22T21:00:47.629Z",
-      "gecontroleerdOp": "2026-11-23T14:00:56.794Z",
-      "bronTitel": "Geslaagde boekpresentatie The Black Smith 🎥",
-      "bronLengte": 617,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "4f9759e4c4-v2",
-      "groepId": "4f9759e4c4",
-      "versie": 2,
-      "url": "https://www.deorkaan.nl/geslaagde-boekpresentatie-the-black-smith/",
-      "kop": "Geslaagde boekpresentatie The Black Smith 🎥",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-22T18:27:17.810Z",
-      "heeftTijd": true,
-      "woorden": 32,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-22T18:27:17.810Z",
-      "gecontroleerdOp": "2026-11-22T18:27:17.810Z",
-      "bronTitel": "Geslaagde boekpresentatie The Black Smith 🎥",
-      "bronLengte": 149,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": false
-      },
-      "checklistBron": "ai",
-      "analyse": true,
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "0f2d9ea61b-v2",
-      "groepId": "0f2d9ea61b",
-      "versie": 2,
-      "url": "https://www.deorkaan.nl/hercules-bewijst-zich-in-zaandijk-%f0%9f%8e%a5/",
-      "kop": "Hercules bewijst zich in Zaandijk ⚽️/🎥",
-      "tekst": null,
-      "rubriek": "SPO",
-      "tagBron": "ai",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-22T15:00:49.185Z",
-      "heeftTijd": true,
-      "woorden": 365,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "analyse-ok",
-      "eerstGezienOp": "2026-11-22T15:00:49.185Z",
-      "gecontroleerdOp": "2026-11-23T10:00:46.396Z",
-      "bronTitel": "Hercules bewijst zich in Zaandijk ⚽️/🎥",
-      "bronLengte": 2216,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
         "betrokkenen": null,
         "geldbedragEuro": null,
         "banen": null,
