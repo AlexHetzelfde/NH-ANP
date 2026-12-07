@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-07T03:19:00.732Z",
+  "gegenereerdOp": "2026-12-07T15:02:02.212Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,20 +10,20 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
+      "werklijst": 13,
+      "lokaal": 13,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 0,
-    "vergeten": 12,
-    "tekstenOpgeruimd": 1,
+    "bewijsNieuw": 8,
+    "vergeten": 1,
+    "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 729,
-    "bewijsStukken": 170,
-    "kandidaten": 21,
-    "metAnker": 20,
+    "stukken": 741,
+    "bewijsStukken": 178,
+    "kandidaten": 18,
+    "metAnker": 17,
     "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 1,
@@ -38,14 +38,14 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 863,
-      "verhalen": 667,
-      "metMeerStukken": 97,
+      "stukken": 883,
+      "verhalen": 675,
+      "metMeerStukken": 101,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 13,
+      "aiGevraagd": 20,
       "aiBanden": 0,
-      "metRoute": 0,
+      "metRoute": 7,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 3
@@ -56,11 +56,11 @@
       "key": "a:053eab63f6",
       "soort": "agenda",
       "kop": "Regioraad",
-      "S": 0.47,
-      "Sa": 0.47,
+      "S": 0.45,
+      "Sa": 0.45,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.46,
+      "K": 0.45,
       "Kp": 0.2,
       "n": 9,
       "dagen": 8,
@@ -108,31 +108,112 @@
       ]
     },
     {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/97210eb5-5e73-4692-9680-1bd5771fb249",
-      "soort": "nieuws",
-      "kop": "Ontwikkelingen nieuwkomersonderwijs primair onderwijs in de Zaanstreek",
-      "S": 0.07,
-      "Sa": 0.07,
+      "key": "a:e694b9a1f5",
+      "soort": "agenda",
+      "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
+      "S": 0.33,
+      "Sa": 0.33,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.53,
-      "Kp": 0.22,
+      "K": 0.5,
+      "Kp": 0.21,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 2,
+      "ankers": [
+        "opiumwet",
+        "parkrijklan",
+        "sluiting",
+        "overtreding"
+      ],
+      "bewijs": [
+        {
+          "bron": "zaanstad-hoorzittingen",
+          "datum": "2026-11-10T10:00:56.746Z",
+          "c": 0.91,
+          "plek": "kop",
+          "titel": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
+        }
+      ]
+    },
+    {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-07-d52942",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Zaandam",
+      "S": 0.33,
+      "Sa": 0.33,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.86,
+      "Kp": 0.71,
+      "n": 4,
+      "dagen": 4,
+      "bronnen": 1,
+      "ankers": [
+        "poelenburg"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "c": 0.75,
+          "plek": "intro",
+          "titel": "Help! Juf Rubia is haar ‘benen’ kwijt: brommer gestolen in Westerkoog"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-17T23:00:00.000Z",
+          "c": 0.74,
+          "plek": "intro",
+          "titel": "Vanaf 13 december rijden sommige Zaanse bussen anders"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "c": 0.72,
+          "plek": "intro",
+          "titel": "Pact: bijna helft controles Interventieteam gericht op glazenwassers"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-18T23:00:00.000Z",
+          "c": 0.25,
+          "plek": "tekst",
+          "titel": "Streep door GTA VI en weer de pleintjes op: “Wij zetten de eerste stap”⚽️🎙"
+        }
+      ]
+    },
+    {
+      "key": "a:07b798f88b",
+      "soort": "agenda",
+      "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
+      "S": 0.29,
+      "Sa": 0.29,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.58,
+      "Kp": 0.25,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
       "ankers": [
-        "onderwij",
-        "nieuwkomersonderwij",
-        "ontwikkeling",
-        "convenant"
+        "pardebloemweg",
+        "moske"
       ],
       "bewijs": [
         {
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-11-18T23:00:00.000Z",
-          "c": 0.71,
-          "plek": "intro",
-          "titel": "Indienen zienswijzen en lobbybrief aanvragen nieuwe scholen PO en VO"
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
         }
       ]
     },
@@ -181,7 +262,7 @@
       "Sa": 0.03,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.31,
+      "K": 0.3,
       "Kp": 0.15,
       "n": 1,
       "dagen": 1,
@@ -208,7 +289,7 @@
       "Sa": 0.03,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.16,
+      "K": 0.15,
       "Kp": 0,
       "n": 1,
       "dagen": 1,
@@ -228,68 +309,6 @@
       ]
     },
     {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/61c07240-c32b-4f54-852b-f431e69138a4",
-      "soort": "nieuws",
-      "kop": "Overzicht moties en toezeggingen wethouder van der Laan afgedaan",
-      "S": 0.03,
-      "Sa": 0.03,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.37,
-      "Kp": 0.19,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "overzicht",
-        "vluchtelingenopvang",
-        "afgedan",
-        "geheimhouding",
-        "toezegging",
-        "gebiedsontwikkeling",
-        "dienstverlening",
-        "ruimtelijk"
-      ],
-      "bewijs": [
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-11-08T23:00:00.000Z",
-          "c": 0.61,
-          "plek": "intro",
-          "titel": "Flexibiliteit in begrotingsuitwerking voor OV en deelmobiliteit"
-        }
-      ]
-    },
-    {
-      "key": "a:e694b9a1f5",
-      "soort": "agenda",
-      "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
-      "S": 0.01,
-      "Sa": 0.01,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.15,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "opiumwet",
-        "parkrijklan",
-        "sluiting",
-        "overtreding"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-10T10:00:56.746Z",
-          "c": 0.91,
-          "plek": "kop",
-          "titel": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan"
-        }
-      ]
-    },
-    {
       "key": "a:d168d461ce",
       "soort": "agenda",
       "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
@@ -304,25 +323,6 @@
       "bronnen": 0,
       "ankers": [
         "schrijf"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:07b798f88b",
-      "soort": "agenda",
-      "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.48,
-      "Kp": 0.2,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "pardebloemweg",
-        "moske"
       ],
       "bewijs": []
     },
@@ -469,6 +469,26 @@
       "bewijs": []
     },
     {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/De_weelde_van_Welgelegen_nieuw_boek_Paviljoen_Welgelegen",
+      "soort": "nieuws",
+      "kop": "De weelde van Welgelegen; nieuw boek Paviljoen Welgelegen",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "welgeleg",
+        "paviljo",
+        "wonder"
+      ],
+      "bewijs": []
+    },
+    {
       "key": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-06-027dfc",
       "soort": "nieuws",
       "kop": "Stroomstoring in Zaandam",
@@ -504,77 +524,6 @@
       "ankers": [
         "bruijnweg",
         "ruijterkad"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/43e0f03c-e396-4f05-8171-7e000a27d9e5",
-      "soort": "nieuws",
-      "kop": "Afronding rioolopgave Kreekrijk en overname riool",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.7,
-      "Kp": 0.38,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "afronding",
-        "krekrijk",
-        "riolopgav",
-        "overnam"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/c16efab0-1f42-4131-a4ee-cb14ff320f4b",
-      "soort": "nieuws",
-      "kop": "Regionale werkagenda AZWA, begroting SPUK AZWA en mandaat en machtigingenbesluit AZWA",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.53,
-      "Kp": 0.38,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "werkagenda",
-        "machtigingenbesluit",
-        "regional",
-        "mandat",
-        "azwa",
-        "welzijnsakkord",
-        "spuk",
-        "anvullend",
-        "begroting",
-        "spuk_azwa",
-        "zorgdomein"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/2d3fd5c6-a7a2-4845-b09b-60cf6677582a",
-      "soort": "nieuws",
-      "kop": "Verlengen Regeling Stimuleren funderingsherstel 2026",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.63,
-      "Kp": 0.48,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "stimuler",
-        "funderingsherstel",
-        "verleng",
-        "regeling",
-        "funderingsproblematiek"
       ],
       "bewijs": []
     }
@@ -3259,6 +3208,30 @@
         "n": 9,
         "bronnen": 3
       },
+      "a:e694b9a1f5": {
+        "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
+        "S": 0.33,
+        "route": "aanhoudend",
+        "K": 0.5,
+        "n": 2,
+        "bronnen": 2
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-07-d52942": {
+        "kop": "Stroomstoring in Zaandam",
+        "S": 0.33,
+        "route": "aanhoudend",
+        "K": 0.86,
+        "n": 4,
+        "bronnen": 1
+      },
+      "a:07b798f88b": {
+        "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
+        "S": 0.29,
+        "route": "aanhoudend",
+        "K": 0.58,
+        "n": 1,
+        "bronnen": 1
+      },
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/97210eb5-5e73-4692-9680-1bd5771fb249": {
         "kop": "Ontwikkelingen nieuwkomersonderwijs primair onderwijs in de Zaanstreek",
         "S": 0.07,
@@ -3299,27 +3272,11 @@
         "n": 1,
         "bronnen": 1
       },
-      "a:e694b9a1f5": {
-        "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
-        "S": 0.01,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 1,
-        "bronnen": 1
-      },
       "a:d168d461ce": {
         "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
         "S": 0,
         "route": "geen",
         "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:07b798f88b": {
-        "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
-        "S": 0,
-        "route": "geen",
-        "K": 0.48,
         "n": 0,
         "bronnen": 0
       },
@@ -3408,6 +3365,14 @@
         "S": 0,
         "route": "geen",
         "K": 0.63,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/De_weelde_van_Welgelegen_nieuw_boek_Paviljoen_Welgelegen": {
+        "kop": "De weelde van Welgelegen; nieuw boek Paviljoen Welgelegen",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
         "n": 0,
         "bronnen": 0
       }
