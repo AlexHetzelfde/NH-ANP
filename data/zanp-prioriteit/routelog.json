@@ -1,94 +1,36 @@
 {
-  "gegenereerdOp": "2026-12-06T21:46:34.239Z",
+  "gegenereerdOp": "2026-12-07T03:19:00.732Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 870,
-    "verhalen": 674,
+    "stukken": 863,
+    "verhalen": 667,
     "metMeerStukken": 97,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 22,
+    "aiGevraagd": 13,
     "aiBanden": 0,
-    "metRoute": 1,
+    "metRoute": 0,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 3
   },
   "verhalen": [
     {
-      "id": "n:https://www.deorkaan.nl/fototijdreis-guisweg-ter-hoogte-van-spoorwegovergang-zaandijk/",
-      "kop": "Fototijdreis: Guisweg ter hoogte van spoorwegovergang (Zaandijk)",
+      "id": "n:https://www.deorkaan.nl/fietstunnel-skoon-bijna-open-verlengde-stellingweg-weekend-dicht/",
+      "kop": "Fietstunnel Skoon bijna open, Verlengde Stellingweg weekend dicht",
       "meting": {
-        "stukken": 4,
-        "media": 1,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 1,
-        "dagen": 4,
-        "eerste": "2026-11-07T23:00:00.000Z",
-        "laatste": "2026-12-05T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 28 dagen met stukken op 4 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/fototijdreis-guisweg-ter-hoogte-van-spoorwegovergang-zaandijk/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-07T23:00:00.000Z",
-          "type": null,
-          "titel": "Fototijdreis: Guisweg ter hoogte van spoorwegovergang (Zaandijk)"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/fototijdreis-militaireweg-krommenie/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-21T23:00:00.000Z",
-          "type": null,
-          "titel": "Fototijdreis: Militaireweg Krommenie"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/fototijdreis-zuiderkerk-zaandam/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-28T23:00:00.000Z",
-          "type": null,
-          "titel": "Fototijdreis: Zuiderkerk Zaandam"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/fototijdreis-tolstoistraat-zaandam/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-05T23:00:00.000Z",
-          "type": null,
-          "titel": "Fototijdreis: Tolstoistraat Zaandam"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/thorbeckeweg-bouwput-wordt-eindelijk-echte-tunnel/",
-      "kop": "Thorbeckeweg: bouwput wordt eindelijk echte tunnel",
-      "meting": {
-        "stukken": 11,
+        "stukken": 10,
         "media": 3,
-        "mediaStukken": 9,
+        "mediaStukken": 8,
         "echo": 0,
         "onafhankelijk": 5,
-        "dagen": 9,
-        "eerste": "2026-11-06T23:00:00.000Z",
+        "dagen": 8,
+        "eerste": "2026-11-10T23:00:00.000Z",
         "laatste": "2026-12-01T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/thorbeckeweg-bouwput-wordt-eindelijk-echte-tunnel/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Thorbeckeweg: bouwput wordt eindelijk echte tunnel"
-        },
         {
           "k": "n:https://www.deorkaan.nl/fietstunnel-skoon-bijna-open-verlengde-stellingweg-weekend-dicht/",
           "bron": "DeOrkaan",
@@ -1420,6 +1362,37 @@
           "titel": "Nieuw Grondstoffenplan: Zaanstad stapt bij flats over op nascheiding…"
         }
       ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
+      "kop": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
+      "meting": {
+        "stukken": 2,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 2,
+        "eerste": "2026-11-27T23:00:00.000Z",
+        "laatste": "2026-11-28T12:28:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-27T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amste…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/roltrappen-station-zaandam-preventief-uit-vanwege-veiligheid",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-28T12:28:00.000Z",
+          "type": null,
+          "titel": "Roltrappen station Zaandam preventief uit vanwege veiligheid"
+        }
+      ]
     }
   ],
   "aiVeto": {},
@@ -1486,10 +1459,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-11-23": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
     "2026-11-24": {
       "nieuwRood": [],
       "zonderDoel": []
@@ -1574,6 +1543,10 @@
       "zonderDoel": []
     },
     "2026-12-06": {
+      "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2026-12-07": {
       "nieuwRood": [],
       "zonderDoel": []
     }
