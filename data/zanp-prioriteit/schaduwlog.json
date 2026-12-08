@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-08T04:14:58.464Z",
+  "gegenereerdOp": "2026-12-08T16:32:52.608Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,27 +10,27 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 8,
-      "lokaal": 7,
+      "werklijst": 15,
+      "lokaal": 14,
       "opgehaald": 1,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 0,
-    "vergeten": 10,
-    "tekstenOpgeruimd": 1,
+    "bewijsNieuw": 10,
+    "vergeten": 1,
+    "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 739,
-    "bewijsStukken": 178,
-    "kandidaten": 23,
-    "metAnker": 22,
+    "stukken": 753,
+    "bewijsStukken": 188,
+    "kandidaten": 26,
+    "metAnker": 25,
     "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
-      "boven": 0,
-      "wacht": 0,
+      "boven": 2,
+      "wacht": 2,
       "onderdrukt": 0,
       "veto": 0,
       "nieuwRood": 0,
@@ -38,32 +38,90 @@
     },
     "rood": 6,
     "verhalen": {
-      "stukken": 881,
-      "verhalen": 679,
-      "metMeerStukken": 102,
+      "stukken": 905,
+      "verhalen": 693,
+      "metMeerStukken": 103,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 18,
+      "aiGevraagd": 24,
       "aiBanden": 0,
       "metRoute": 4,
-      "nieuwRood": 0,
+      "nieuwRood": 1,
       "zonderDoel": 0,
-      "routeRood": 3
+      "routeRood": 4
     }
   },
   "top": [
     {
+      "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8fb05dba-ff5c-4be9-aa89-bdcfd9f12bb4",
+      "soort": "nieuws",
+      "kop": "Technische vragen 2e bestuursrapportage 2026",
+      "S": 0.55,
+      "Sa": 0.55,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.89,
+      "Kp": 0.52,
+      "n": 6,
+      "dagen": 5,
+      "bronnen": 1,
+      "ankers": [
+        "bestursrapportag",
+        "technisch",
+        "vragensteller",
+        "bonenkamp",
+        "regioradsvergadering"
+      ],
+      "bewijs": [
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-12-07T23:00:00.000Z",
+          "c": 0.74,
+          "plek": "intro",
+          "titel": "Status initiatiefvoorstel Gastvrije stations en haltes"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-12-07T23:00:00.000Z",
+          "c": 0.71,
+          "plek": "intro",
+          "titel": "Prioritering EBS van buslijnen tijdens stakingen"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Vervoerplan 2027 Amstelland-Meerlanden (voortgang uitbreiding bushalte Ouderkerk-West)"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-12T23:00:00.000Z",
+          "c": 0.67,
+          "plek": "intro",
+          "titel": "Proefweekend nieuw metronetwerk en onveiligheid Van der Madeweg"
+        },
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-12-03T23:00:00.000Z",
+          "c": 0.65,
+          "plek": "intro",
+          "titel": "Metrostoring 2 oktober 2026"
+        }
+      ]
+    },
+    {
       "key": "a:053eab63f6",
       "soort": "agenda",
       "kop": "Regioraad",
-      "S": 0.43,
-      "Sa": 0.43,
+      "S": 0.53,
+      "Sa": 0.53,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.44,
-      "Kp": 0.19,
+      "K": 0.46,
+      "Kp": 0.18,
       "n": 9,
-      "dagen": 8,
+      "dagen": 9,
       "bronnen": 3,
       "ankers": [
         "regiorad",
@@ -87,7 +145,7 @@
         {
           "bron": "vervoerregio-overzichten",
           "datum": "2026-11-23T23:00:00.000Z",
-          "c": 0.68,
+          "c": 0.67,
           "plek": "intro",
           "titel": "Implementatie nieuw metronetwerk en maatregelen"
         },
@@ -111,12 +169,12 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3ef0f50-0857-43db-ac35-5454720f4526",
       "soort": "nieuws",
       "kop": "Ontslag Saskia Groenewoud",
-      "S": 0.35,
-      "Sa": 0.35,
+      "S": 0.33,
+      "Sa": 0.33,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.48,
-      "Kp": 0.32,
+      "K": 0.47,
+      "Kp": 0.31,
       "n": 4,
       "dagen": 4,
       "bronnen": 1,
@@ -160,11 +218,11 @@
       "key": "a:e694b9a1f5",
       "soort": "agenda",
       "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
-      "S": 0.31,
-      "Sa": 0.31,
+      "S": 0.3,
+      "Sa": 0.3,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.49,
+      "K": 0.48,
       "Kp": 0.21,
       "n": 2,
       "dagen": 2,
@@ -195,12 +253,12 @@
       "key": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-07-d52942",
       "soort": "nieuws",
       "kop": "Stroomstoring in Zaandam",
-      "S": 0.31,
-      "Sa": 0.31,
+      "S": 0.3,
+      "Sa": 0.3,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.85,
-      "Kp": 0.71,
+      "K": 0.84,
+      "Kp": 0.7,
       "n": 4,
       "dagen": 4,
       "bronnen": 1,
@@ -242,8 +300,8 @@
       "key": "a:07b798f88b",
       "soort": "agenda",
       "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
-      "S": 0.28,
-      "Sa": 0.28,
+      "S": 0.27,
+      "Sa": 0.27,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.57,
@@ -273,8 +331,8 @@
       "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.23,
-      "Kp": 0.15,
+      "K": 0.22,
+      "Kp": 0.14,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -294,15 +352,48 @@
       ]
     },
     {
+      "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8de9e98a-11e5-41c6-abbb-fa98b8dd03f8",
+      "soort": "nieuws",
+      "kop": "Status initiatiefvoorstel Gastvrije stations en haltes",
+      "S": 0.12,
+      "Sa": 0.12,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.2,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "gastvrij",
+        "halte",
+        "status",
+        "initiatiefvorstel",
+        "station",
+        "voerman",
+        "arian",
+        "jeffrey"
+      ],
+      "bewijs": [
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "c": 0.67,
+          "plek": "intro",
+          "titel": "Vervoerplan 2027 Amstelland-Meerlanden (voortgang uitbreiding bushalte Ouderkerk-West)"
+        }
+      ]
+    },
+    {
       "key": "a:13de5744fa",
       "soort": "agenda",
       "kop": "Afwijzing verzoek tot handhaving verwijderen laadpaal Leverkruidweg t.h.v. Fluitekruidweg 1.",
-      "S": 0.06,
-      "Sa": 0.06,
+      "S": 0.05,
+      "Sa": 0.05,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.19,
-      "Kp": 0.04,
+      "Kp": 0.03,
       "n": 2,
       "dagen": 2,
       "bronnen": 1,
@@ -451,8 +542,7 @@
         "wandelweg",
         "fractie",
         "gelegenheid",
-        "insprak",
-        "pact"
+        "insprak"
       ],
       "bewijs": []
     },
@@ -548,6 +638,25 @@
       "bewijs": []
     },
     {
+      "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/d7200b55-370c-46d5-b9ad-2b3a23ae6807",
+      "soort": "nieuws",
+      "kop": "Prioritering EBS van buslijnen tijdens stakingen",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.19,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "prioritering",
+        "buslijn"
+      ],
+      "bewijs": []
+    },
+    {
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/De_weelde_van_Welgelegen_nieuw_boek_Paviljoen_Welgelegen",
       "soort": "nieuws",
       "kop": "De weelde van Welgelegen; nieuw boek Paviljoen Welgelegen",
@@ -632,10 +741,10 @@
         "talloz",
         "speculer",
         "brief",
-        "professional",
         "betreft",
         "borging",
-        "beweging"
+        "beweging",
+        "burthuiz"
       ],
       "bewijs": []
     },
@@ -653,8 +762,7 @@
       "dagen": 0,
       "bronnen": 0,
       "ankers": [
-        "tulpstrat",
-        "markus"
+        "tulpstrat"
       ],
       "bewijs": []
     },
@@ -3327,11 +3435,19 @@
       }
     },
     "2026-12-08": {
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8fb05dba-ff5c-4be9-aa89-bdcfd9f12bb4": {
+        "kop": "Technische vragen 2e bestuursrapportage 2026",
+        "S": 0.55,
+        "route": "aanhoudend",
+        "K": 0.89,
+        "n": 6,
+        "bronnen": 1
+      },
       "a:053eab63f6": {
         "kop": "Regioraad",
-        "S": 0.43,
+        "S": 0.53,
         "route": "aanhoudend",
-        "K": 0.44,
+        "K": 0.46,
         "n": 9,
         "bronnen": 3
       },
@@ -3372,6 +3488,14 @@
         "S": 0.15,
         "route": "aanhoudend",
         "K": 0.23,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8de9e98a-11e5-41c6-abbb-fa98b8dd03f8": {
+        "kop": "Status initiatiefvoorstel Gastvrije stations en haltes",
+        "S": 0.12,
+        "route": "aanhoudend",
+        "K": 0.2,
         "n": 1,
         "bronnen": 1
       },
@@ -3500,6 +3624,14 @@
         "S": 0,
         "route": "geen",
         "K": 0.61,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/d7200b55-370c-46d5-b9ad-2b3a23ae6807": {
+        "kop": "Prioritering EBS van buslijnen tijdens stakingen",
+        "S": 0,
+        "route": "geen",
+        "K": 0.19,
         "n": 0,
         "bronnen": 0
       }

@@ -1,162 +1,69 @@
 {
-  "gegenereerdOp": "2026-12-08T04:14:58.464Z",
+  "gegenereerdOp": "2026-12-08T16:32:52.608Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 881,
-    "verhalen": 679,
-    "metMeerStukken": 102,
+    "stukken": 905,
+    "verhalen": 693,
+    "metMeerStukken": 103,
     "bijgesneden": 0,
     "teGroot": 0,
-    "aiGevraagd": 18,
+    "aiGevraagd": 24,
     "aiBanden": 0,
     "metRoute": 4,
-    "nieuwRood": 0,
+    "nieuwRood": 1,
     "zonderDoel": 0,
-    "routeRood": 3
+    "routeRood": 4
   },
   "verhalen": [
     {
-      "id": "n:https://www.deorkaan.nl/bewoners-russische-buurt-starten-petitie-om-poller-te-behouden/",
-      "kop": "Bewoners Russische Buurt starten petitie om poller te behouden",
+      "id": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
+      "kop": "Wethouder Saskia Groenewoud (D66) stapt per direct op",
       "meting": {
-        "stukken": 7,
-        "media": 2,
-        "mediaStukken": 7,
+        "stukken": 4,
+        "media": 3,
+        "mediaStukken": 3,
         "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 6,
-        "eerste": "2026-11-12T23:00:00.000Z",
-        "laatste": "2026-12-07T09:39:00.000Z"
+        "onafhankelijk": 4,
+        "dagen": 2,
+        "eerste": "2026-12-06T23:00:00.000Z",
+        "laatste": "2026-12-07T13:43:00.000Z"
       },
       "routes": [
         {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 24 dagen met stukken op 6 dagen en een nieuw stuk",
-          "doel": null
+          "route": "breed",
+          "reden": "Breed opgepikt: 3 media in 15 uur (De Orkaan, Zaanstad.nieuws.nl, Rodi (Zaanstad))",
+          "doel": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3ef0f50-0857-43db-ac35-5454720f4526"
         }
       ],
       "leden": [
         {
-          "k": "n:https://www.deorkaan.nl/bewoners-russische-buurt-starten-petitie-om-poller-te-behouden/",
+          "k": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
           "bron": "DeOrkaan",
-          "datum": "2026-11-12T23:00:00.000Z",
+          "datum": "2026-12-06T23:00:00.000Z",
           "type": null,
-          "titel": "Bewoners Russische Buurt starten petitie om poller te behouden"
+          "titel": "Wethouder Saskia Groenewoud (D66) stapt per direct op"
         },
         {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/russische-buurt-wil-poller-houden-truc-voor-247-opening-busbrug",
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3ef0f50-0857-43db-ac35-5454720f4526",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Ontslag Saskia Groenewoud"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/wethouder-saskia-groenewoud-per-direct-weg-om-prive-redenen",
           "bron": "zaanstad-nieuws",
-          "datum": "2026-11-19T08:00:00.000Z",
+          "datum": "2026-12-07T13:00:00.000Z",
           "type": null,
-          "titel": "Russische Buurt wil poller houden; truc voor 24/7 opening busbrug"
+          "titel": "Wethouder Saskia Groenewoud per direct weg om privé redenen"
         },
         {
-          "k": "n:https://www.deorkaan.nl/poller-omlaag-winst-of-verlies/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-19T23:00:00.000Z",
-          "type": null,
-          "titel": "Poller omlaag: winst of verlies?"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/schiphol-poller-en-zaanse-schans-in-de-week-van-de-orkaan/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-27T23:00:00.000Z",
-          "type": null,
-          "titel": "Schiphol, poller en Zaanse Schans in de Week van De Orkaan 🎧"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/nog-een-bezwaar-tegen-verdwijnen-poller-eerst-de-veiligheid-regelen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-30T23:00:00.000Z",
-          "type": null,
-          "titel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/fietsersbond-vecht-weghalen-poller-czaar-peterstraat-aan",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-07T09:39:00.000Z",
-          "type": null,
-          "titel": "Fietsersbond vecht weghalen poller Czaar Peterstraat aan"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/vanaf-13-december-nieuwe-dienstregeling-voor-bussen-in-zaanstad/",
-      "kop": "Vanaf 13 december rijden sommige Zaanse bussen anders",
-      "meting": {
-        "stukken": 7,
-        "media": 2,
-        "mediaStukken": 5,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 6,
-        "eerste": "2026-11-17T23:00:00.000Z",
-        "laatste": "2026-12-07T11:54:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 20 dagen met stukken op 6 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/vanaf-13-december-nieuwe-dienstregeling-voor-bussen-in-zaanstad/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Vanaf 13 december rijden sommige Zaanse bussen anders"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512921/het-plein-is-van-ons-studenten-van-hva-organiseren-voetbalmiddag-in-poelenburg-zaandam",
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514760/d66-wethouder-saskia-groenewoud-legt-functie-neer-in-zaanstad-vanwege-persoonlijke-omstandigheden",
           "bron": "rodi-zaanstad",
-          "datum": "2026-11-18T10:50:00.000Z",
+          "datum": "2026-12-07T13:43:00.000Z",
           "type": null,
-          "titel": "‘Het Plein Is Van Ons’: Studenten van HvA organiseren voetbalmiddag i…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/streep-door-gta-vi-en-weer-de-pleintjes-op-wij-zetten-de-eerste-stap/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-18T23:00:00.000Z",
-          "type": null,
-          "titel": "Streep door GTA VI en weer de pleintjes op: “Wij zetten de eerste sta…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/help-juf-rubia-is-haar-benen-kwijt-brommer-gestolen-in-westerkoog/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "type": "incident",
-          "titel": "Help! Juf Rubia is haar ‘benen’ kwijt: brommer gestolen in Westerkoog"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/pact-bijna-helft-controles-interventieteam-gericht-op-glazenwassers/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-02T23:00:00.000Z",
-          "type": null,
-          "titel": "Pact: bijna helft controles Interventieteam gericht op glazenwassers"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-03-a56292",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-03T08:43:00.000Z",
-          "type": "incident",
-          "titel": "Stroomstoring in Zaandam"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-07-d52942",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-07T11:54:00.000Z",
-          "type": "incident",
-          "titel": "Stroomstoring in Zaandam"
+          "titel": "D66-wethouder Saskia Groenewoud legt functie neer in Zaanstad vanwege…"
         }
       ]
     },
@@ -164,19 +71,19 @@
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
       "kop": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost",
       "meting": {
-        "stukken": 5,
+        "stukken": 7,
         "media": 2,
-        "mediaStukken": 3,
+        "mediaStukken": 4,
         "echo": 0,
-        "onafhankelijk": 4,
-        "dagen": 5,
+        "onafhankelijk": 5,
+        "dagen": 6,
         "eerste": "2026-11-23T23:00:00.000Z",
-        "laatste": "2026-12-07T14:11:00.000Z"
+        "laatste": "2026-12-07T23:00:00.000Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 14 dagen met stukken op 5 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 14 dagen met stukken op 6 dagen en een nieuw stuk",
           "doel": null
         }
       ],
@@ -210,11 +117,25 @@
           "titel": "Schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteur…"
         },
         {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/97671d61-8820-419f-91e5-01ae63058182",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Brief aan de gemeenteraad over de toekomst van Zaandam-Oost"
+        },
+        {
           "k": "b:https://zaanstad.nieuws.nl/gemeente/pact-professionals-uiten-zorgen-over-continuiteit-in-zaandam-oost",
           "bron": "zaanstad-nieuws",
           "datum": "2026-12-07T14:11:00.000Z",
           "type": null,
           "titel": "Pact-professionals uiten zorgen over continuïteit in Zaandam Oost"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/professionals-zaandam-oost-vrezen-verlies-van-opgebouwd-werk-na-vertrek-pact-directeuren/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-07T23:00:00.000Z",
+          "type": null,
+          "titel": "Professionals Zaandam-Oost vrezen verlies van opgebouwd werk na vertr…"
         }
       ]
     },
@@ -222,14 +143,14 @@
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/2e99a57e-2808-4c25-9ea8-6baf3549a5f1",
       "kop": "Motie verworpen: Focus op Fluxus bij bezuinigingen Kunst en Cultuur",
       "meting": {
-        "stukken": 3,
-        "media": 1,
-        "mediaStukken": 1,
+        "stukken": 4,
+        "media": 2,
+        "mediaStukken": 2,
         "echo": 0,
-        "onafhankelijk": 2,
+        "onafhankelijk": 3,
         "dagen": 3,
         "eerste": "2026-11-10T23:08:49.684Z",
-        "laatste": "2026-12-07T11:50:00.000Z"
+        "laatste": "2026-12-07T23:00:00.000Z"
       },
       "routes": [
         {
@@ -259,6 +180,78 @@
           "datum": "2026-12-07T11:50:00.000Z",
           "type": null,
           "titel": "FluXus verandert in 2027 in Cultuurbedrijf Zaanstad"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/na-26-jaar-wordt-fluxus-noor-brak-en-locc-geen-mu/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-07T23:00:00.000Z",
+          "type": null,
+          "titel": "Na 26 jaar wordt Fluxus NOOR, BRAK en LOCC (geen MU)"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/cameratoezicht-elzenstraat-voor-vierde-keer-verlengd/",
+      "kop": "Cameratoezicht Elzenstraat voor vierde keer verlengd",
+      "meting": {
+        "stukken": 6,
+        "media": 1,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 4,
+        "eerste": "2026-11-30T23:00:00.000Z",
+        "laatste": "2026-12-07T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 7 dagen met stukken op 4 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/cameratoezicht-elzenstraat-voor-vierde-keer-verlengd/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Cameratoezicht Elzenstraat voor vierde keer verlengd"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/39d03aed-627f-4ce0-ba50-0464473011a0",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Kennisgeving burgemeester Hamming: Raad en bewonersbrief verlenging m…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/5e03b2ce-1594-448a-9fd4-6a7bcec59bc6",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "Kennisgeving van Burgemeester Hamming: Verlenging sluiting woning Zui…"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-567768.html",
+          "bron": "zaanstad-camera",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Elzenstraat in…"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-569477.html",
+          "bron": "zaanstad-camera",
+          "datum": "2026-12-03T23:00:00.000Z",
+          "type": null,
+          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Za…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/cameratoezicht-zuiddijk-opnieuw-verlengd/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-07T23:00:00.000Z",
+          "type": null,
+          "titel": "Cameratoezicht Zuiddijk opnieuw verlengd"
         }
       ]
     },
@@ -565,6 +558,44 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/albert-heijn-marktplein-wormerveer-ruim-twee-weken-dicht-winkel-wordt-40-procent-groter/",
+      "kop": "Albert Heijn Marktplein Wormerveer ruim twee weken dicht, winkel wordt 40 procent groter",
+      "meting": {
+        "stukken": 3,
+        "media": 3,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 2,
+        "eerste": "2026-11-13T23:00:00.000Z",
+        "laatste": "2026-12-08T12:37:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/albert-heijn-marktplein-wormerveer-ruim-twee-weken-dicht-winkel-wordt-40-procent-groter/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-13T23:00:00.000Z",
+          "type": null,
+          "titel": "Albert Heijn Marktplein Wormerveer ruim twee weken dicht, winkel word…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vernieuwde-en-vergrote-winkel-albert-heijn-open-in-wormerveer",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-08T12:29:00.000Z",
+          "type": null,
+          "titel": "Vernieuwde en vergrote winkel Albert Heijn open in Wormerveer"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514895/albert-heijn-op-marktplein-in-wormerveer-is-weer-geopend-dit-is-er-veranderd",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-08T12:37:00.000Z",
+          "type": null,
+          "titel": "Albert Heijn op Marktplein in Wormerveer is weer geopend: dit is er v…"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/lintjes-voor-fabriek-vrijwilligers/",
       "kop": "Lintjes voor Fabriek-vrijwilligers",
       "meting": {
@@ -791,6 +822,138 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/bewoners-russische-buurt-starten-petitie-om-poller-te-behouden/",
+      "kop": "Bewoners Russische Buurt starten petitie om poller te behouden",
+      "meting": {
+        "stukken": 7,
+        "media": 2,
+        "mediaStukken": 7,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 6,
+        "eerste": "2026-11-12T23:00:00.000Z",
+        "laatste": "2026-12-07T09:39:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/bewoners-russische-buurt-starten-petitie-om-poller-te-behouden/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-12T23:00:00.000Z",
+          "type": null,
+          "titel": "Bewoners Russische Buurt starten petitie om poller te behouden"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/russische-buurt-wil-poller-houden-truc-voor-247-opening-busbrug",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-19T08:00:00.000Z",
+          "type": null,
+          "titel": "Russische Buurt wil poller houden; truc voor 24/7 opening busbrug"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/poller-omlaag-winst-of-verlies/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-19T23:00:00.000Z",
+          "type": null,
+          "titel": "Poller omlaag: winst of verlies?"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/schiphol-poller-en-zaanse-schans-in-de-week-van-de-orkaan/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-27T23:00:00.000Z",
+          "type": null,
+          "titel": "Schiphol, poller en Zaanse Schans in de Week van De Orkaan 🎧"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/nog-een-bezwaar-tegen-verdwijnen-poller-eerst-de-veiligheid-regelen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/fietsersbond-vecht-weghalen-poller-czaar-peterstraat-aan",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-07T09:39:00.000Z",
+          "type": null,
+          "titel": "Fietsersbond vecht weghalen poller Czaar Peterstraat aan"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/vanaf-13-december-nieuwe-dienstregeling-voor-bussen-in-zaanstad/",
+      "kop": "Vanaf 13 december rijden sommige Zaanse bussen anders",
+      "meting": {
+        "stukken": 7,
+        "media": 2,
+        "mediaStukken": 5,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 6,
+        "eerste": "2026-11-17T23:00:00.000Z",
+        "laatste": "2026-12-07T11:54:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/vanaf-13-december-nieuwe-dienstregeling-voor-bussen-in-zaanstad/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Vanaf 13 december rijden sommige Zaanse bussen anders"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512921/het-plein-is-van-ons-studenten-van-hva-organiseren-voetbalmiddag-in-poelenburg-zaandam",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-18T10:50:00.000Z",
+          "type": null,
+          "titel": "‘Het Plein Is Van Ons’: Studenten van HvA organiseren voetbalmiddag i…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/streep-door-gta-vi-en-weer-de-pleintjes-op-wij-zetten-de-eerste-stap/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Streep door GTA VI en weer de pleintjes op: “Wij zetten de eerste sta…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/help-juf-rubia-is-haar-benen-kwijt-brommer-gestolen-in-westerkoog/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Help! Juf Rubia is haar ‘benen’ kwijt: brommer gestolen in Westerkoog"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/pact-bijna-helft-controles-interventieteam-gericht-op-glazenwassers/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "Pact: bijna helft controles Interventieteam gericht op glazenwassers"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-03-a56292",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-03T08:43:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-07-d52942",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-07T11:54:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Zaandam"
+        }
+      ]
+    },
+    {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09",
       "kop": "Schriftelijke inspraak agenda-initiatief Evenementen op de Hemkade en het Hembrugterrein",
       "meting": {
@@ -839,58 +1002,6 @@
           "datum": "2026-12-03T23:00:00.000Z",
           "type": null,
           "titel": "Zaanstad verdedigt vergunningvrije status Music On By Night"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/actueel/aanknopingspunten-voor-fusie-wormerland-en-purmerend",
-      "kop": "'Aanknopingspunten' voor fusie Wormerland en Purmerend",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 5,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-20T12:06:00.000Z",
-        "laatste": "2026-11-28T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/actueel/aanknopingspunten-voor-fusie-wormerland-en-purmerend",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-20T12:06:00.000Z",
-          "type": null,
-          "titel": "'Aanknopingspunten' voor fusie Wormerland en Purmerend"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/oostzaan-wil-verder-praten-met-purmerend/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Oostzaan wil verder praten met Purmerend"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/wormerland-en-oostzaan-nemen-stap-richting-purmerend/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Wormerland en Oostzaan zetten stap richting Purmerend"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/drie-oostzaanse-wethouders-bij-radio-9/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-23T14:00:56.794Z",
-          "type": null,
-          "titel": "Drie Oostzaanse wethouders bij Radio 9 📻"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/bestuurlijke-fusie-oostzaan-cda-tekent-niet-zomaar-bij-het-kruisje/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-28T23:00:00.000Z",
-          "type": null,
-          "titel": "Bestuurlijke fusie Oostzaan; CDA tekent niet zomaar bij het kruisje"
         }
       ]
     },
@@ -1061,6 +1172,44 @@
       ]
     },
     {
+      "id": "b:https://zaanstad.nieuws.nl/actueel/aanknopingspunten-voor-fusie-wormerland-en-purmerend",
+      "kop": "'Aanknopingspunten' voor fusie Wormerland en Purmerend",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 1,
+        "eerste": "2026-11-20T12:06:00.000Z",
+        "laatste": "2026-11-20T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/aanknopingspunten-voor-fusie-wormerland-en-purmerend",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-20T12:06:00.000Z",
+          "type": null,
+          "titel": "'Aanknopingspunten' voor fusie Wormerland en Purmerend"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/oostzaan-wil-verder-praten-met-purmerend/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-20T23:00:00.000Z",
+          "type": null,
+          "titel": "Oostzaan wil verder praten met Purmerend"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/wormerland-en-oostzaan-nemen-stap-richting-purmerend/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-20T23:00:00.000Z",
+          "type": null,
+          "titel": "Wormerland en Oostzaan zetten stap richting Purmerend"
+        }
+      ]
+    },
+    {
       "id": "b:https://zaanstad.nieuws.nl/actueel/ouders-verongelukte-finn-21-laten-hem-voortleven-in-boek",
       "kop": "Ouders verongelukte Finn (21) laten hem voortleven in boek",
       "meting": {
@@ -1213,6 +1362,44 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/accu-opgeladen-tractor-in-brand/",
+      "kop": "Accu opgeladen, tractor in brand",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 2,
+        "eerste": "2026-11-27T23:00:00.000Z",
+        "laatste": "2026-11-28T14:46:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/accu-opgeladen-tractor-in-brand/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-27T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Accu opgeladen, tractor in brand"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/112/brandweer-blust-tractor-in-loods-aan-ringweg-zaandam",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-28T14:46:00.000Z",
+          "type": "incident",
+          "titel": "Brandweer blust tractor in loods aan Ringweg Zaandam"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/brandweer-blust-tractor-in-loods-aan-ringweg-zaandam",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-28T14:46:00.000Z",
+          "type": null,
+          "titel": "Brandweer blust tractor in loods aan Ringweg Zaandam"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-dood-ana-maria-fataal-ongeval-kleine-tocht/",
       "kop": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht",
       "meting": {
@@ -1251,8 +1438,8 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
-      "kop": "Wethouder Saskia Groenewoud (D66) stapt per direct op",
+      "id": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Gedeputeerde_Staten_willen_ontheffing_verlenen_voor_batterijopslag_in_Wijdewormer",
+      "kop": "Gedeputeerde Staten willen ontheffing verlenen voor batterijopslag in Wijdewormer",
       "meting": {
         "stukken": 3,
         "media": 2,
@@ -1260,31 +1447,31 @@
         "echo": 0,
         "onafhankelijk": 3,
         "dagen": 2,
-        "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-07T13:00:00.000Z"
+        "eerste": "2026-12-02T09:53:18.000Z",
+        "laatste": "2026-12-07T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
         {
-          "k": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
+          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Gedeputeerde_Staten_willen_ontheffing_verlenen_voor_batterijopslag_in_Wijdewormer",
+          "bron": "nh-actueel",
+          "datum": "2026-12-02T09:53:18.000Z",
           "type": null,
-          "titel": "Wethouder Saskia Groenewoud (D66) stapt per direct op"
+          "titel": "Gedeputeerde Staten willen ontheffing verlenen voor batterijopslag in…"
         },
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3ef0f50-0857-43db-ac35-5454720f4526",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Ontslag Saskia Groenewoud"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/wethouder-saskia-groenewoud-per-direct-weg-om-prive-redenen",
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/enorme-batterijopslag-in-beschermd-landschap-wijdewormer",
           "bron": "zaanstad-nieuws",
-          "datum": "2026-12-07T13:00:00.000Z",
+          "datum": "2026-12-02T11:00:00.000Z",
           "type": null,
-          "titel": "Wethouder Saskia Groenewoud per direct weg om privé redenen"
+          "titel": "Enorme batterijopslag in Beschermd Landschap Wijdewormer"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/megabatterij-wijdewormer-miljoen-euro-voor-neck-tijdsdruk-bij-landschapscompensatie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-07T23:00:00.000Z",
+          "type": null,
+          "titel": "Megabatterij Wijdewormer: miljoen euro voor Neck, tijdsdruk bij lands…"
         }
       ]
     },
@@ -1347,130 +1534,6 @@
           "datum": "2026-11-18T09:10:00.000Z",
           "type": null,
           "titel": "Van banketletters tot cadeautasjes: Sinterklaasmuseum in Westzaan too…"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/112/waarschuwing-voor-ziekmakende-hondenbrokken-op-straat",
-      "kop": "Waarschuwing voor ziekmakende hondenbrokken op straat",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 1,
-        "eerste": "2026-11-17T12:17:00.000Z",
-        "laatste": "2026-11-17T13:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/112/waarschuwing-voor-ziekmakende-hondenbrokken-op-straat",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-17T12:17:00.000Z",
-          "type": "incident",
-          "titel": "Waarschuwing voor ziekmakende hondenbrokken op straat"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512801/politiewaarschuwing-voor-hondenbrokjes-in-saendelft-zorgt-voor-ongeruste-reacties",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-17T13:30:00.000Z",
-          "type": null,
-          "titel": "Politiewaarschuwing voor hondenbrokjes in Saendelft zorgt voor ongeru…"
-        }
-      ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/513084/counter-schenkt-vijftig-prentenboeken-aan-zaanse-gezinnen-voor-meer-leesplezier",
-      "kop": "Counter schenkt vijftig prentenboeken aan Zaanse gezinnen voor meer leesplezier",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 1,
-        "eerste": "2026-11-19T11:51:00.000Z",
-        "laatste": "2026-11-19T15:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513084/counter-schenkt-vijftig-prentenboeken-aan-zaanse-gezinnen-voor-meer-leesplezier",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-19T11:51:00.000Z",
-          "type": null,
-          "titel": "Counter schenkt vijftig prentenboeken aan Zaanse gezinnen voor meer l…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/samenwerking-om-voorlezen-verder-te-verspreiden",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-19T15:00:00.000Z",
-          "type": null,
-          "titel": "Samenwerking om voorlezen verder te verspreiden"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/technische-storing-107-onterechte-busbrugboetes/",
-      "kop": "Technische storing: 107 onterechte busbrugboetes",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-23T23:00:00.000Z",
-        "laatste": "2026-11-24T15:26:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/technische-storing-107-onterechte-busbrugboetes/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-23T23:00:00.000Z",
-          "type": null,
-          "titel": "Technische storing: 107 onterechte busbrugboetes"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513551/storing-zorgt-voor-107-onterechte-boetes-van-139-euro-op-busbrug-de-binding-in-zaanstad",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-24T15:26:00.000Z",
-          "type": null,
-          "titel": "Storing zorgt voor 107 onterechte boetes van 139 euro op busbrug De B…"
-        }
-      ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/513485/aantal-ongelukken-neemt-toe-in-zaanstad-provincialeweg-drie-jaar-op-rij-plek-van-ongevallen-met-slachtoffers",
-      "kop": "Aantal ongelukken neemt toe in Zaanstad: Provincialeweg drie jaar op rij plek van ongevallen met slachtoffers",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 1,
-        "eerste": "2026-11-24T14:09:00.000Z",
-        "laatste": "2026-11-24T14:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513485/aantal-ongelukken-neemt-toe-in-zaanstad-provincialeweg-drie-jaar-op-rij-plek-van-ongevallen-met-slachtoffers",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-24T14:09:00.000Z",
-          "type": null,
-          "titel": "Aantal ongelukken neemt toe in Zaanstad: Provincialeweg drie jaar op…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/vorig-jaar-in-zaanstad-64-meer-ongelukken-dan-in-2024",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-24T14:30:00.000Z",
-          "type": null,
-          "titel": "Vorig jaar in Zaanstad 64 meer ongelukken dan in 2024"
         }
       ]
     }
@@ -1627,7 +1690,19 @@
       "zonderDoel": []
     },
     "2026-12-08": {
-      "nieuwRood": [],
+      "nieuwRood": [
+        {
+          "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3ef0f50-0857-43db-ac35-5454720f4526",
+          "sinds": "2026-12-08T16:32:52.608Z",
+          "routes": [
+            "breed"
+          ],
+          "label": "Breed opgepikt",
+          "reden": "Breed opgepikt: 3 media in 15 uur (De Orkaan, Zaanstad.nieuws.nl, Rodi (Zaanstad))",
+          "kop": "Wethouder Saskia Groenewoud (D66) stapt per direct op",
+          "verhaal": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/"
+        }
+      ],
       "zonderDoel": []
     }
   }
