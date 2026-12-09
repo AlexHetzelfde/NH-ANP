@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-09T02:29:18.645Z",
+  "gegenereerdOp": "2026-12-09T16:23:36.818Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,42 +10,42 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 2,
-      "lokaal": 2,
-      "opgehaald": 0,
+      "werklijst": 17,
+      "lokaal": 14,
+      "opgehaald": 3,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 0,
-    "vergeten": 29,
-    "tekstenOpgeruimd": 1,
+    "bewijsNieuw": 9,
+    "vergeten": 4,
+    "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 726,
-    "bewijsStukken": 188,
-    "kandidaten": 26,
-    "metAnker": 25,
+    "stukken": 739,
+    "bewijsStukken": 197,
+    "kandidaten": 29,
+    "metAnker": 28,
     "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
-      "boven": 2,
+      "boven": 1,
       "wacht": 0,
       "onderdrukt": 1,
       "veto": 0,
-      "nieuwRood": 1,
+      "nieuwRood": 0,
       "noodrem": false
     },
     "rood": 7,
     "verhalen": {
-      "stukken": 882,
-      "verhalen": 674,
-      "metMeerStukken": 99,
+      "stukken": 905,
+      "verhalen": 691,
+      "metMeerStukken": 101,
       "bijgesneden": 0,
       "teGroot": 0,
-      "aiGevraagd": 23,
+      "aiGevraagd": 24,
       "aiBanden": 0,
-      "metRoute": 1,
+      "metRoute": 2,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 4
@@ -56,12 +56,12 @@
       "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8fb05dba-ff5c-4be9-aa89-bdcfd9f12bb4",
       "soort": "nieuws",
       "kop": "Technische vragen 2e bestuursrapportage 2026",
-      "S": 0.55,
-      "Sa": 0.55,
+      "S": 0.53,
+      "Sa": 0.53,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.89,
-      "Kp": 0.52,
+      "K": 0.88,
+      "Kp": 0.51,
       "n": 6,
       "dagen": 5,
       "bronnen": 1,
@@ -114,12 +114,12 @@
       "key": "a:053eab63f6",
       "soort": "agenda",
       "kop": "Regioraad",
-      "S": 0.53,
-      "Sa": 0.53,
+      "S": 0.51,
+      "Sa": 0.51,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.45,
-      "Kp": 0.17,
+      "K": 0.44,
+      "Kp": 0.16,
       "n": 9,
       "dagen": 8,
       "bronnen": 3,
@@ -138,7 +138,7 @@
         {
           "bron": "vervoerregio-overzichten",
           "datum": "2026-11-23T23:00:00.000Z",
-          "c": 0.67,
+          "c": 0.68,
           "plek": "intro",
           "titel": "Implementatie nieuw metronetwerk en maatregelen"
         },
@@ -166,15 +166,49 @@
       ]
     },
     {
+      "key": "a:07b798f88b",
+      "soort": "agenda",
+      "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
+      "S": 0.48,
+      "Sa": 0.48,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.94,
+      "Kp": 0.58,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 1,
+      "ankers": [
+        "pardebloemweg",
+        "moske"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Buurt klaagt over parkeeroverlast, moskee Kogerveld denkt mee"
+        }
+      ]
+    },
+    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3ef0f50-0857-43db-ac35-5454720f4526",
       "soort": "nieuws",
       "kop": "Ontslag Saskia Groenewoud",
-      "S": 0.32,
-      "Sa": 0.32,
+      "S": 0.31,
+      "Sa": 0.31,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.46,
-      "Kp": 0.31,
+      "K": 0.45,
+      "Kp": 0.3,
       "n": 4,
       "dagen": 4,
       "bronnen": 1,
@@ -218,12 +252,12 @@
       "key": "a:e694b9a1f5",
       "soort": "agenda",
       "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
-      "S": 0.29,
-      "Sa": 0.29,
+      "S": 0.28,
+      "Sa": 0.28,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.48,
-      "Kp": 0.21,
+      "K": 0.47,
+      "Kp": 0.2,
       "n": 2,
       "dagen": 2,
       "bronnen": 2,
@@ -250,76 +284,51 @@
       ]
     },
     {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-07-d52942",
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_reserveert_8_5_miljoen_voor_bereikbaarheid_van_woningbouw_in_Amsterdam_Zuidoost_en_Ouder_Amstel",
       "soort": "nieuws",
-      "kop": "Stroomstoring in Zaandam",
-      "S": 0.29,
-      "Sa": 0.29,
+      "kop": "Provincie reserveert € 8,5 miljoen voor bereikbaarheid van woningbouw in Amsterdam Zuidoost en Ouder-Amstel",
+      "S": 0.25,
+      "Sa": 0.25,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.83,
-      "Kp": 0.69,
-      "n": 4,
-      "dagen": 4,
+      "K": 0.94,
+      "Kp": 0.67,
+      "n": 3,
+      "dagen": 3,
       "bronnen": 1,
       "ankers": [
-        "poelenburg"
+        "zuidost",
+        "amstel",
+        "reservert",
+        "ouder",
+        "amstelvord",
+        "bijlmer",
+        "entrada",
+        "arena",
+        "bereikbarheid",
+        "woningbouw"
       ],
       "bewijs": [
         {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "c": 0.75,
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "c": 0.68,
           "plek": "intro",
-          "titel": "Help! Juf Rubia is haar ‘benen’ kwijt: brommer gestolen in Westerkoog"
+          "titel": "Vervoerplan 2027 Amstelland-Meerlanden (voortgang uitbreiding bushalte Ouderkerk-West)"
         },
         {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-17T23:00:00.000Z",
-          "c": 0.74,
-          "plek": "intro",
-          "titel": "Vanaf 13 december rijden sommige Zaanse bussen anders"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-02T23:00:00.000Z",
-          "c": 0.72,
-          "plek": "intro",
-          "titel": "Pact: bijna helft controles Interventieteam gericht op glazenwassers"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-18T23:00:00.000Z",
-          "c": 0.25,
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "c": 0.39,
           "plek": "tekst",
-          "titel": "Streep door GTA VI en weer de pleintjes op: “Wij zetten de eerste stap”⚽️🎙"
-        }
-      ]
-    },
-    {
-      "key": "a:07b798f88b",
-      "soort": "agenda",
-      "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
-      "S": 0.26,
-      "Sa": 0.26,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.57,
-      "Kp": 0.24,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "pardebloemweg",
-        "moske"
-      ],
-      "bewijs": [
+          "titel": "Implementatie nieuw metronetwerk en maatregelenpakket"
+        },
         {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "c": 0.89,
-          "plek": "kop",
-          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-11-09T23:00:00.000Z",
+          "c": 0.36,
+          "plek": "tekst",
+          "titel": "Nieuw metronetwerk Amsterdam"
         }
       ]
     },
@@ -332,7 +341,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.21,
-      "Kp": 0.14,
+      "Kp": 0.13,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -378,9 +387,36 @@
         {
           "bron": "vervoerregio-overzichten",
           "datum": "2026-11-29T23:00:00.000Z",
-          "c": 0.67,
+          "c": 0.68,
           "plek": "intro",
           "titel": "Vervoerplan 2027 Amstelland-Meerlanden (voortgang uitbreiding bushalte Ouderkerk-West)"
+        }
+      ]
+    },
+    {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/monnickendam-2026-12-09-3417db",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Monnickendam",
+      "S": 0.06,
+      "Sa": 0.06,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.65,
+      "Kp": 0.51,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "monnickendam",
+        "goisch"
+      ],
+      "bewijs": [
+        {
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-26T11:44:00.000Z",
+          "c": 0.87,
+          "plek": "kop",
+          "titel": "Stroomstoring in Amsterdam, Beets, Broek in Waterland, De Rijp, Den Ilp, Ilpendam, Jisp, Landsmeer, Middenbeemster, Monnickendam, Noordbeems"
         }
       ]
     },
@@ -452,8 +488,8 @@
       "key": "a:e38b5e1899",
       "soort": "agenda",
       "kop": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam",
-      "S": 0.03,
-      "Sa": 0.03,
+      "S": 0.02,
+      "Sa": 0.02,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.15,
@@ -667,6 +703,83 @@
       "bewijs": []
     },
     {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-09-dea1fd",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Volendam",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.61,
+      "Kp": 0.49,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "volendam",
+        "conijnstrat",
+        "dwarsstrat",
+        "europaplein"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/De_Vier_van_Noord_Holland_tussen_de_profs_door_jagen_jonge_schaatsers_hun_droom_na",
+      "soort": "nieuws",
+      "kop": "De Vier van Noord-Holland: tussen de profs door jagen jonge schaatsers hun droom na",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "jagen",
+        "schatser",
+        "clarissa",
+        "jasper",
+        "ijsban",
+        "jonge",
+        "prof",
+        "marathon",
+        "schat",
+        "passi",
+        "allerbelangrijkst",
+        "wedstrijdontbijt"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_in_gesprek_met_grondeigenaren_over_natuur_in_binnenduinrand",
+      "soort": "nieuws",
+      "kop": "Provincie in gesprek met grondeigenaren over natuur in binnenduinrand",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "grondeigenar",
+        "binnenduinrand",
+        "weids",
+        "kennemerland",
+        "naturnetwerk",
+        "natur",
+        "polder",
+        "ontwikkelrichting",
+        "gesprek",
+        "afrond"
+      ],
+      "bewijs": []
+    },
+    {
       "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/d7200b55-370c-46d5-b9ad-2b3a23ae6807",
       "soort": "nieuws",
       "kop": "Prioritering EBS van buslijnen tijdens stakingen",
@@ -682,26 +795,6 @@
       "ankers": [
         "prioritering",
         "buslijn"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/De_weelde_van_Welgelegen_nieuw_boek_Paviljoen_Welgelegen",
-      "soort": "nieuws",
-      "kop": "De weelde van Welgelegen; nieuw boek Paviljoen Welgelegen",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "welgeleg",
-        "paviljo",
-        "wonder"
       ],
       "bewijs": []
     },
@@ -773,7 +866,7 @@
         "betreft",
         "borging",
         "beweging",
-        "burthuiz"
+        "professional"
       ],
       "bewijs": []
     },
@@ -3460,6 +3553,14 @@
         "n": 9,
         "bronnen": 3
       },
+      "a:07b798f88b": {
+        "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
+        "S": 0.48,
+        "route": "aanhoudend",
+        "K": 0.94,
+        "n": 2,
+        "bronnen": 1
+      },
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3ef0f50-0857-43db-ac35-5454720f4526": {
         "kop": "Ontslag Saskia Groenewoud",
         "S": 0.32,
@@ -3484,12 +3585,12 @@
         "n": 4,
         "bronnen": 1
       },
-      "a:07b798f88b": {
-        "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
-        "S": 0.26,
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_reserveert_8_5_miljoen_voor_bereikbaarheid_van_woningbouw_in_Amsterdam_Zuidoost_en_Ouder_Amstel": {
+        "kop": "Provincie reserveert € 8,5 miljoen voor bereikbaarheid van woningbouw in Amsterdam Zuidoost en Ouder-Amstel",
+        "S": 0.25,
         "route": "aanhoudend",
-        "K": 0.57,
-        "n": 1,
+        "K": 0.94,
+        "n": 3,
         "bronnen": 1
       },
       "a:f54c5d6ca5": {
@@ -3505,6 +3606,14 @@
         "S": 0.11,
         "route": "aanhoudend",
         "K": 0.2,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/monnickendam-2026-12-09-3417db": {
+        "kop": "Stroomstoring in Monnickendam",
+        "S": 0.06,
+        "route": "aanhoudend",
+        "K": 0.65,
         "n": 1,
         "bronnen": 1
       },
@@ -3625,22 +3734,6 @@
         "S": 0,
         "route": "geen",
         "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/97671d61-8820-419f-91e5-01ae63058182": {
-        "kop": "Brief aan de gemeenteraad over de toekomst van Zaandam-Oost",
-        "S": 0,
-        "route": "geen",
-        "K": 0.51,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-567194.html": {
-        "kop": "Melding toepassen grond en baggerspecie - Nabij Tulpstraat 21 Wormerveer , 18 meter richting zuidoosten",
-        "S": 0,
-        "route": "geen",
-        "K": 0.15,
         "n": 0,
         "bronnen": 0
       }
