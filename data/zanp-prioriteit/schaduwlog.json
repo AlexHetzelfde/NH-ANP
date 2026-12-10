@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-09T16:23:36.818Z",
+  "gegenereerdOp": "2026-12-10T06:46:37.324Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,37 +10,37 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 17,
-      "lokaal": 14,
-      "opgehaald": 3,
+      "werklijst": 21,
+      "lokaal": 19,
+      "opgehaald": 2,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 9,
-    "vergeten": 4,
-    "tekstenOpgeruimd": 0,
+    "bewijsNieuw": 1,
+    "vergeten": 24,
+    "tekstenOpgeruimd": 1,
     "tekstDekkingPct": 100,
-    "stukken": 739,
-    "bewijsStukken": 197,
-    "kandidaten": 29,
-    "metAnker": 28,
+    "stukken": 736,
+    "bewijsStukken": 198,
+    "kandidaten": 35,
+    "metAnker": 34,
     "zonderAnker": 1,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
       "boven": 1,
-      "wacht": 0,
-      "onderdrukt": 1,
+      "wacht": 1,
+      "onderdrukt": 0,
       "veto": 0,
       "nieuwRood": 0,
       "noodrem": false
     },
     "rood": 7,
     "verhalen": {
-      "stukken": 905,
-      "verhalen": 691,
-      "metMeerStukken": 101,
+      "stukken": 896,
+      "verhalen": 682,
+      "metMeerStukken": 98,
       "bijgesneden": 0,
       "teGroot": 0,
       "aiGevraagd": 24,
@@ -53,15 +53,69 @@
   },
   "top": [
     {
+      "key": "a:61308b6346",
+      "soort": "agenda",
+      "kop": "Besluit aanwijzing toezichthouders afdeling Bouw R.O. gemeente Zaanstad 2026",
+      "S": 0.58,
+      "Sa": 0.58,
+      "Sp": 0.56,
+      "route": "aanhoudend",
+      "K": 0.68,
+      "Kp": 0.4,
+      "n": 4,
+      "dagen": 3,
+      "bronnen": 3,
+      "ankers": [
+        "cvdr771698",
+        "anwijzing",
+        "toezichthouder",
+        "afdeling",
+        "belast",
+        "naleving",
+        "regeling",
+        "bevoegd"
+      ],
+      "bewijs": [
+        {
+          "bron": "bekendmakingen",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Besluit aanwijzing toezichthouders afdeling Bouw R.O. gemeente Zaanstad 2026"
+        },
+        {
+          "bron": "wetenregelgeving",
+          "datum": "2026-12-04T07:46:06.012Z",
+          "c": 0.62,
+          "plek": "intro",
+          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Zaandam"
+        },
+        {
+          "bron": "wetenregelgeving",
+          "datum": "2026-11-27T08:06:56.776Z",
+          "c": 0.61,
+          "plek": "intro",
+          "titel": "Verordening Onroerende-zaakbelastingen Zaanstad 2026"
+        },
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.4,
+          "plek": "tekst",
+          "titel": "Besluitenlijst B&W Zaanstad 01-12-2026, 03-12-2026, 04-12-2026"
+        }
+      ]
+    },
+    {
       "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8fb05dba-ff5c-4be9-aa89-bdcfd9f12bb4",
       "soort": "nieuws",
       "kop": "Technische vragen 2e bestuursrapportage 2026",
-      "S": 0.53,
-      "Sa": 0.53,
+      "S": 0.51,
+      "Sa": 0.51,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.88,
-      "Kp": 0.51,
+      "K": 0.87,
+      "Kp": 0.5,
       "n": 6,
       "dagen": 5,
       "bronnen": 1,
@@ -111,158 +165,63 @@
       ]
     },
     {
-      "key": "a:053eab63f6",
-      "soort": "agenda",
-      "kop": "Regioraad",
-      "S": 0.51,
-      "Sa": 0.51,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.44,
-      "Kp": 0.16,
-      "n": 9,
-      "dagen": 8,
-      "bronnen": 3,
-      "ankers": [
-        "regiorad",
-        "inhoud"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-kalender",
-          "datum": "2026-12-01T10:41:37.892Z",
-          "c": 0.74,
-          "plek": "intro",
-          "titel": "Reces: Kerstreces tot en met 3 januari 2027"
-        },
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-11-23T23:00:00.000Z",
-          "c": 0.68,
-          "plek": "intro",
-          "titel": "Implementatie nieuw metronetwerk en maatregelen"
-        },
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-11-19T23:00:44.960Z",
-          "c": 0.67,
-          "plek": "intro",
-          "titel": "Verlaag tarieven OV"
-        },
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-11-22T23:00:00.000Z",
-          "c": 0.64,
-          "plek": "intro",
-          "titel": "Aanvullende vragen nieuwe ov-abonnementenstructuur"
-        },
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-12-07T23:00:00.000Z",
-          "c": 0.63,
-          "plek": "intro",
-          "titel": "Prioritering EBS van buslijnen tijdens stakingen"
-        }
-      ]
-    },
-    {
-      "key": "a:07b798f88b",
-      "soort": "agenda",
-      "kop": "Omgevingsvergunning bouwen van een moskee locatie Paardebloemweg 21 te Zaandam",
-      "S": 0.48,
-      "Sa": 0.48,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.94,
-      "Kp": 0.58,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 1,
-      "ankers": [
-        "pardebloemweg",
-        "moske"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "c": 0.89,
-          "plek": "kop",
-          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-08T23:00:00.000Z",
-          "c": 0.86,
-          "plek": "kop",
-          "titel": "Buurt klaagt over parkeeroverlast, moskee Kogerveld denkt mee"
-        }
-      ]
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3ef0f50-0857-43db-ac35-5454720f4526",
+      "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-571428.html",
       "soort": "nieuws",
-      "kop": "Ontslag Saskia Groenewoud",
-      "S": 0.31,
-      "Sa": 0.31,
+      "kop": "Besluit aanwijzing toezichthouders afdeling Bouw R.O. gemeente Zaanstad 2026",
+      "S": 0.49,
+      "Sa": 0.49,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.45,
-      "Kp": 0.3,
-      "n": 4,
-      "dagen": 4,
-      "bronnen": 1,
-      "ankers": [
-        "saskia",
-        "ontslag",
-        "groenewoud"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "c": 0.93,
-          "plek": "kop",
-          "titel": "Wethouder Saskia Groenewoud (D66) stapt per direct op"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-27T23:00:00.000Z",
-          "c": 0.68,
-          "plek": "intro",
-          "titel": "Schiphol, poller en Zaanse Schans in de Week van De Orkaan 🎧"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "c": 0.63,
-          "plek": "intro",
-          "titel": "Zaanstad tegen Schiphol-plannen: stop nachtvluchten"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-11-16T23:00:00.000Z",
-          "c": 0.3,
-          "plek": "tekst",
-          "titel": "Info-avond FvD ‘Krommenie Aardgasvrij’, UPDATE: pilot afgeschoten"
-        }
-      ]
-    },
-    {
-      "key": "a:e694b9a1f5",
-      "soort": "agenda",
-      "kop": "Sluiting woning i.v.m. overtreding Opiumwet Parkrijklaan 101 te Assendelft",
-      "S": 0.28,
-      "Sa": 0.28,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.47,
-      "Kp": 0.2,
+      "K": 0.51,
+      "Kp": 0.26,
       "n": 2,
       "dagen": 2,
       "bronnen": 2,
       "ankers": [
-        "opiumwet",
+        "anwijzing",
+        "toezichthouder",
+        "afdeling",
+        "overwegend",
+        "bestursorgan",
+        "beschik",
+        "bevoegdhed",
+        "titel",
+        "belast",
+        "algemen",
+        "naleving",
+        "vorschrift"
+      ],
+      "bewijs": [
+        {
+          "bron": "wetenregelgeving",
+          "datum": "2026-12-10T06:46:37.324Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Besluit aanwijzing toezichthouders afdeling Bouw R.O. gemeente Zaanstad 2026"
+        },
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.41,
+          "plek": "tekst",
+          "titel": "Besluitenlijst B&W Zaanstad 01-12-2026, 03-12-2026, 04-12-2026"
+        }
+      ]
+    },
+    {
+      "key": "a:e6273eef19",
+      "soort": "agenda",
+      "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
+      "S": 0.45,
+      "Sa": 0.45,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.69,
+      "Kp": 0.41,
+      "n": 4,
+      "dagen": 4,
+      "bronnen": 3,
+      "ankers": [
         "parkrijklan",
         "sluiting"
       ],
@@ -270,16 +229,154 @@
         {
           "bron": "zaanstad-hoorzittingen",
           "datum": "2026-11-10T10:00:56.746Z",
-          "c": 0.91,
+          "c": 1,
           "plek": "kop",
           "titel": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan"
         },
         {
           "bron": "DeOrkaan",
           "datum": "2026-12-06T23:00:00.000Z",
-          "c": 0.89,
+          "c": 0.9,
           "plek": "kop",
           "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
+        },
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "c": 0.85,
+          "plek": "kop",
+          "titel": "Kennisgeving van Burgemeester Hamming: Verlenging sluiting woning Zuiddijk 172 en cameratoezicht"
+        },
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "c": 0.63,
+          "plek": "intro",
+          "titel": "Kennisgeving burgemeester Hamming: Raad en bewonersbrief verlenging maatregelen Elzenstraat"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/29450189-5c3c-40ff-890c-4fc349c0fd04",
+      "soort": "nieuws",
+      "kop": "Wil je weten wat er te doen is in jouw buurt?",
+      "S": 0.3,
+      "Sa": 0.3,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.64,
+      "Kp": 0.33,
+      "n": 2,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "subject",
+        "dorstur",
+        "weten",
+        "spansgro",
+        "jouw",
+        "categorie",
+        "ingekom",
+        "ander",
+        "digital",
+        "ontvangt",
+        "mailbox",
+        "mariek"
+      ],
+      "bewijs": [
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.72,
+          "plek": "intro",
+          "titel": "Publicatie Als je het ons vraagt 2026"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.64,
+          "plek": "intro",
+          "titel": "Bekijk onze nieuwsbrief Jeugd 12-18"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d2beef85-4712-496f-ad17-b70885a4c4e4",
+      "soort": "nieuws",
+      "kop": "Bekijk onze nieuwsbrief Jeugd 12-18",
+      "S": 0.29,
+      "Sa": 0.29,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.61,
+      "Kp": 0.33,
+      "n": 2,
+      "dagen": 2,
+      "bronnen": 1,
+      "ankers": [
+        "bekijk",
+        "jeugd",
+        "categorie",
+        "subject"
+      ],
+      "bewijs": [
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Aanbieding Werkprogramma 2027-2030 Inspectie Overheidsinformatie en Erfgoed"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "c": 0.6,
+          "plek": "intro",
+          "titel": "Wil je weten wat er te doen is in jouw buurt?"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/258c8afa-6fda-4a87-b95d-ebd17214e830",
+      "soort": "nieuws",
+      "kop": "Kennisgeving Vertrek wethouder Saskia Groenewoud",
+      "S": 0.26,
+      "Sa": 0.26,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.28,
+      "Kp": 0.12,
+      "n": 3,
+      "dagen": 3,
+      "bronnen": 2,
+      "ankers": [
+        "saskia",
+        "vertrek",
+        "groenewoud",
+        "julie",
+        "hierbij"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "c": 0.88,
+          "plek": "kop",
+          "titel": "Wethouder Saskia Groenewoud (D66) stapt per direct op"
+        },
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-23T23:00:00.000Z",
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost"
+        },
+        {
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-16T23:00:00.000Z",
+          "c": 0.86,
+          "plek": "kop",
+          "titel": "Kennisgeving wethouder Groenewoud: persbericht warmtenet Krommenie"
         }
       ]
     },
@@ -287,14 +384,14 @@
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_reserveert_8_5_miljoen_voor_bereikbaarheid_van_woningbouw_in_Amsterdam_Zuidoost_en_Ouder_Amstel",
       "soort": "nieuws",
       "kop": "Provincie reserveert € 8,5 miljoen voor bereikbaarheid van woningbouw in Amsterdam Zuidoost en Ouder-Amstel",
-      "S": 0.25,
-      "Sa": 0.25,
+      "S": 0.23,
+      "Sa": 0.23,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.94,
-      "Kp": 0.67,
-      "n": 3,
-      "dagen": 3,
+      "K": 0.93,
+      "Kp": 0.66,
+      "n": 2,
+      "dagen": 2,
       "bronnen": 1,
       "ankers": [
         "zuidost",
@@ -322,13 +419,6 @@
           "c": 0.39,
           "plek": "tekst",
           "titel": "Implementatie nieuw metronetwerk en maatregelenpakket"
-        },
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-11-09T23:00:00.000Z",
-          "c": 0.36,
-          "plek": "tekst",
-          "titel": "Nieuw metronetwerk Amsterdam"
         }
       ]
     },
@@ -336,11 +426,11 @@
       "key": "a:f54c5d6ca5",
       "soort": "agenda",
       "kop": "Amnesty schrijfactie",
-      "S": 0.14,
-      "Sa": 0.14,
+      "S": 0.13,
+      "Sa": 0.13,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.21,
+      "K": 0.2,
       "Kp": 0.13,
       "n": 1,
       "dagen": 1,
@@ -364,8 +454,8 @@
       "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8de9e98a-11e5-41c6-abbb-fa98b8dd03f8",
       "soort": "nieuws",
       "kop": "Status initiatiefvoorstel Gastvrije stations en haltes",
-      "S": 0.11,
-      "Sa": 0.11,
+      "S": 0.1,
+      "Sa": 0.1,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.2,
@@ -390,6 +480,62 @@
           "c": 0.68,
           "plek": "intro",
           "titel": "Vervoerplan 2027 Amstelland-Meerlanden (voortgang uitbreiding bushalte Ouderkerk-West)"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/abaa410b-aff9-4416-99d5-4f24c3ab5055",
+      "soort": "nieuws",
+      "kop": "Bekijk onze nieuwsbrief Jeugd 0-4",
+      "S": 0.1,
+      "Sa": 0.1,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.38,
+      "Kp": 0.26,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "jeugd",
+        "bekijk",
+        "categorie",
+        "subject"
+      ],
+      "bewijs": [
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "c": 0.69,
+          "plek": "intro",
+          "titel": "Aanbieding Werkprogramma 2027-2030 Inspectie Overheidsinformatie en Erfgoed"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-572562.html",
+      "soort": "nieuws",
+      "kop": "Aanwijsbesluit bij Parkeerverordening Zaanstad",
+      "S": 0.06,
+      "Sa": 0.06,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.43,
+      "Kp": 0.22,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "anwijsbesluit",
+        "parkerverordening"
+      ],
+      "bewijs": [
+        {
+          "bron": "bekendmakingen",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "c": 0.59,
+          "plek": "intro",
+          "titel": "Verordening parkeerbelastingen Zaanstad 2026"
         }
       ]
     },
@@ -458,60 +604,6 @@
       ]
     },
     {
-      "key": "a:860bf35798",
-      "soort": "agenda",
-      "kop": "Tegen verkeersbesluit 10407261 plaatsen laadpaal locatie Saendelverlaan Assendelft",
-      "S": 0.03,
-      "Sa": 0.03,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.3,
-      "Kp": 0.15,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "saendelverlan",
-        "ladpal"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-17T23:00:51.705Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Afwijzing verzoek tot handhaving verwijderen laadpaal Leverkruidweg t.h.v. Fluitekruidweg 1."
-        }
-      ]
-    },
-    {
-      "key": "a:e38b5e1899",
-      "soort": "agenda",
-      "kop": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam",
-      "S": 0.02,
-      "Sa": 0.02,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.15,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "fluitekruidweg",
-        "schutting"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-11-17T23:00:51.705Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Afwijzing verzoek tot handhaving verwijderen laadpaal Leverkruidweg t.h.v. Fluitekruidweg 1."
-        }
-      ]
-    },
-    {
       "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-570116.html",
       "soort": "nieuws",
       "kop": "Melding graven bodem - Nabij Oostzijde 300 Zaandam , 17 meter richting zuidoosten",
@@ -539,49 +631,6 @@
           "titel": "Melding graven bodem - Nabij Dorpsstraat 742 Assendelft , 34 meter richting noorden"
         }
       ]
-    },
-    {
-      "key": "a:d168d461ce",
-      "soort": "agenda",
-      "kop": "Maling Academie Najaar 2026 - Schrijf u in!!",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "academi",
-        "schrijf",
-        "najar",
-        "maling"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:04822ca725",
-      "soort": "agenda",
-      "kop": "Jaap Schipperlezing | De winnaars van de Jonge Maaskantprijs 2026!",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "schipperlezing",
-        "maskantprij",
-        "jonge",
-        "winnar",
-        "babel"
-      ],
-      "bewijs": []
     },
     {
       "key": "a:ae4e72f89a",
@@ -678,8 +727,8 @@
         "catsburg",
         "culturhistorisch",
         "participatieprotocol",
-        "agendapunt",
-        "griffier"
+        "griffier",
+        "agendapunt"
       ],
       "bewijs": []
     },
@@ -703,6 +752,24 @@
       "bewijs": []
     },
     {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-09-3d6640",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Oostzaan",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.56,
+      "Kp": 0.44,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "kerkburt"
+      ],
+      "bewijs": []
+    },
+    {
       "key": "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-09-dea1fd",
       "soort": "nieuws",
       "kop": "Stroomstoring in Volendam",
@@ -720,6 +787,31 @@
         "conijnstrat",
         "dwarsstrat",
         "europaplein"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://odnzkg.nl/nieuws/tata-steel-vraagt-opnieuw-uitstel-voor-aanvullende-informatie-verduurzamingsproject/",
+      "soort": "nieuws",
+      "kop": "Tata Steel vraagt opnieuw uitstel voor aanvullende informatie verduurzamingsproject",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.13,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "verdurzamingsproject",
+        "uitstel",
+        "koksgasfabriek",
+        "anvullend",
+        "tata",
+        "vragt",
+        "anlever",
+        "projectbesluit"
       ],
       "bewijs": []
     },
@@ -780,6 +872,184 @@
       "bewijs": []
     },
     {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/7baf236a-3189-45fc-af85-220f31f6fcc1",
+      "soort": "nieuws",
+      "kop": "Uitvoering bij Begroting 2027 aangenomen moties",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.69,
+      "Kp": 0.38,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "begroting",
+        "financi",
+        "inkop",
+        "hieronder",
+        "onclin"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/6486b8b9-3163-4907-8788-8f0743f6256c",
+      "soort": "nieuws",
+      "kop": "Besluitenlijst B&W Zaanstad 01-12-2026, 03-12-2026, 04-12-2026",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.53,
+      "Kp": 0.25,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "besluitenlijst",
+        "westzanerwerf"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/c4f5f4ef-caf7-4014-97c6-619282ae475c",
+      "soort": "nieuws",
+      "kop": "Rapport Tussenevaluatie uitvoeringsplan Bestuursopdracht Zaanstad Noord J&V",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.6,
+      "Kp": 0.5,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "tussenevaluati",
+        "rapport",
+        "bestursopdracht",
+        "uitvoeringsplan"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/189d665c-a573-4275-830f-12b2b64dcb14",
+      "soort": "nieuws",
+      "kop": "Rechterlijke toets exploitatievergunning-vestiging glazenwassers",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.57,
+      "Kp": 0.43,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "rechterlijk",
+        "vestiging",
+        "glazenwasser"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/6ba5eebe-a614-4e8f-8bd7-25eb98fd1865",
+      "soort": "nieuws",
+      "kop": "Verzoek aan de gemeenteraad: Huis niet uit kunnen zonder hulpmiddelen",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.66,
+      "Kp": 0.34,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "hulpmiddel",
+        "verzoek",
+        "burger",
+        "gestapeld",
+        "liftvorziening"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/ee63046a-0aa3-4c58-aeaf-ef701bc7f762",
+      "soort": "nieuws",
+      "kop": "Bekijk onze nieuwsbrief Jeugd 4-12",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "jeugd",
+        "bekijk"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/d88c0175-bb80-4965-af38-1e7fcfb03125",
+      "soort": "nieuws",
+      "kop": "Waarom moet je participeren?",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "participer",
+        "academi",
+        "warom",
+        "afzender",
+        "campaign",
+        "archiv",
+        "f2ed58617",
+        "c1ac2b96f8d27d0288d70a373",
+        "a5989f5e29"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/1e29b364-202b-4f16-b69a-82ad6ca1168c",
+      "soort": "nieuws",
+      "kop": "Publicatie Als je het ons vraagt 2026",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.23,
+      "Kp": 0.23,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "ombudsman",
+        "publicati",
+        "categorie",
+        "subject",
+        "rapport",
+        "vragt",
+        "hierbij",
+        "publicatie",
+        "mevrouw",
+        "welzijn",
+        "kinderombudsman",
+        "projectleider"
+      ],
+      "bewijs": []
+    },
+    {
       "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/d7200b55-370c-46d5-b9ad-2b3a23ae6807",
       "soort": "nieuws",
       "kop": "Prioritering EBS van buslijnen tijdens stakingen",
@@ -795,96 +1065,6 @@
       "ankers": [
         "prioritering",
         "buslijn"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://odnzkg.nl/nieuws/van-rioolslib-naar-stadionwarmte-achter-de-vergunning-van-een-duurzame-innovatie/",
-      "soort": "nieuws",
-      "kop": "Van rioolslib naar stadionwarmte: achter de vergunning van een duurzame innovatie",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.1,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "innovati",
-        "riolslib",
-        "stadionwarmt",
-        "roland",
-        "willig",
-        "operation",
-        "petra"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/77b37e5f-838c-4af1-8aff-96a81f67dd7b",
-      "soort": "nieuws",
-      "kop": "Aanmelding voor dé Zaanse Nieuwjaarsbijeenkomst geopend!",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "nieuwjarsbijenkomst",
-        "anmelding"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/97671d61-8820-419f-91e5-01ae63058182",
-      "soort": "nieuws",
-      "kop": "Brief aan de gemeenteraad over de toekomst van Zaandam-Oost",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.51,
-      "Kp": 0.22,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "participatieteam",
-        "toekomst",
-        "jeugdwerk",
-        "participatieproject",
-        "gezondheidsprogramma",
-        "talloz",
-        "speculer",
-        "brief",
-        "betreft",
-        "borging",
-        "beweging",
-        "professional"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-567194.html",
-      "soort": "nieuws",
-      "kop": "Melding toepassen grond en baggerspecie - Nabij Tulpstraat 21 Wormerveer , 18 meter richting zuidoosten",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.15,
-      "Kp": 0.15,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "tulpstrat"
       ],
       "bewijs": []
     }
@@ -934,208 +1114,6 @@
     "aiPerVerzoek": 6
   },
   "dagen": {
-    "2026-11-26": {
-      "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e": {
-        "kop": "Stroomstoring in Wormer",
-        "S": 0.76,
-        "route": "aanhoudend",
-        "K": 1,
-        "n": 19,
-        "bronnen": 2
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-11-25-23d37d": {
-        "kop": "Stroomstoring in Landsmeer",
-        "S": 0.5,
-        "route": "piek",
-        "K": 0.79,
-        "n": 3,
-        "bronnen": 3
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-11-26-fe3457": {
-        "kop": "Stroomstoring in Landsmeer",
-        "S": 0.5,
-        "route": "piek",
-        "K": 0.78,
-        "n": 3,
-        "bronnen": 3
-      },
-      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/3c86e354-508d-47ac-889a-93a6cf5cda23": {
-        "kop": "Implementatie nieuw metronetwerk en maatregelen",
-        "S": 0.42,
-        "route": "aanhoudend",
-        "K": 0.82,
-        "n": 4,
-        "bronnen": 1
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547830.html": {
-        "kop": "Parameters 2027 voor omzetting recht van erfpacht naar vol eigendom",
-        "S": 0.35,
-        "route": "aanhoudend",
-        "K": 0.51,
-        "n": 2,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-24-326b02": {
-        "kop": "Stroomstoring in Zaandam",
-        "S": 0.31,
-        "route": "aanhoudend",
-        "K": 0.71,
-        "n": 2,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800": {
-        "kop": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost",
-        "S": 0.27,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Provinciehuis_kleurt_oranje_voor_Orange_the_World": {
-        "kop": "Provinciehuis kleurt oranje voor Orange the World",
-        "S": 0.25,
-        "route": "aanhoudend",
-        "K": 0.66,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:e09bb78351": {
-        "kop": "Orange The World: Op pad met ROSA!",
-        "S": 0.24,
-        "route": "aanhoudend",
-        "K": 0.59,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:a7d8a22d6c": {
-        "kop": "WC-Symposium",
-        "S": 0.22,
-        "route": "aanhoudend",
-        "K": 0.59,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547896.html": {
-        "kop": "Aanwijzingsbesluit verblijfsontzegging omgeving De Tref te Zaandam",
-        "S": 0.22,
-        "route": "aanhoudend",
-        "K": 0.89,
-        "n": 3,
-        "bronnen": 3
-      },
-      "a:aea0d9f918": {
-        "kop": "Last onder bestuursdwang sluiting bedrijfspand Rak 39 te Westzaan",
-        "S": 0.21,
-        "route": "aanhoudend",
-        "K": 0.17,
-        "n": 3,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/de-rijp-2026-11-26-6c1bda": {
-        "kop": "Stroomstoring in De Rijp, Den Ilp, Jisp, Middenbeemster, Oost-Graftdijk, Oostknollendam, Purmerland, Spijkerboor, Starnmeer, Westbeemster, Wijdewormer en Wormer",
-        "S": 0.21,
-        "route": "aanhoudend",
-        "K": 0.72,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/amsterdam-2026-11-26-6c1bda": {
-        "kop": "Stroomstoring in Amsterdam, Beets, Broek in Waterland, De Rijp, Den Ilp, Ilpendam, Jisp, Landsmeer, Middenbeemster, Monnickendam, Noordbeemster, Oost-Graftdijk, Oostknollendam, Oostzaan, Oudendijk, Purmerend, Purmerland, Spijkerboor, Starnmeer, Watergang, Westbeemster, Wijdewormer, Wormer en Zuidoostbeemster",
-        "S": 0.18,
-        "route": "aanhoudend",
-        "K": 0.72,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547894.html": {
-        "kop": "Aanwijzingsbesluit verblijfsontzegging omgeving Gibraltar te Zaandam",
-        "S": 0.17,
-        "route": "aanhoudend",
-        "K": 0.9,
-        "n": 2,
-        "bronnen": 2
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/broek-in-waterland-2026-11-24-79d24f": {
-        "kop": "Stroomstoring in Broek in Waterland",
-        "S": 0.16,
-        "route": "aanhoudend",
-        "K": 0.67,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547876.html": {
-        "kop": "Beleidsregel ontheffingsbevoegdheid Wet veilige jaarwisseling gemeente Zaanstad 2026",
-        "S": 0.11,
-        "route": "aanhoudend",
-        "K": 0.58,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547203.html": {
-        "kop": "Verordening rioolheffing Zaanstad 2026",
-        "S": 0.1,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:860bf35798": {
-        "kop": "Tegen verkeersbesluit 10407261 plaatsen laadpaal locatie Saendelverlaan Assendelft",
-        "S": 0.09,
-        "route": "aanhoudend",
-        "K": 0.31,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:e38b5e1899": {
-        "kop": "Last onder dwangsom m.b.t. schuttingen locatie Fluitekruidweg 1 Zaandam",
-        "S": 0.09,
-        "route": "aanhoudend",
-        "K": 0.16,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Gedeputeerde_Staten_stellen_N203_langs_spoor_in_Krommenie_voor": {
-        "kop": "Gedeputeerde Staten stellen N203 langs spoor in Krommenie voor",
-        "S": 0.08,
-        "route": "aanhoudend",
-        "K": 0.66,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:ced2c284f8": {
-        "kop": "Zaanstad Beraad Raadzaal",
-        "S": 0.04,
-        "route": "aanhoudend",
-        "K": 0.15,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/33bd783b-04ee-4650-8b3f-77c007454246": {
-        "kop": "Besluitenlijst B&W 17-11-2026",
-        "S": 0.04,
-        "route": "aanhoudend",
-        "K": 0.49,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Beperkingen_voor_scheepvaart_en_verkeersstops_voor_wegverkeer_tijdens_bouw_Stolperbrug": {
-        "kop": "Beperkingen voor scheepvaart en verkeersstops voor wegverkeer tijdens bouw Stolperbrug",
-        "S": 0.04,
-        "route": "aanhoudend",
-        "K": 0.54,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547095.html": {
-        "kop": "Verordening parkeerbelastingen Zaanstad 2026",
-        "S": 0.03,
-        "route": "aanhoudend",
-        "K": 0.33,
-        "n": 1,
-        "bronnen": 1
-      }
-    },
     "2026-11-27": {
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/c10b884e-a835-46d5-a7f4-824ffb421179": {
         "kop": "Motie verworpen: Volg de visie op participatie, ook voor de Zaanse Schans",
@@ -3731,6 +3709,208 @@
       },
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/77b37e5f-838c-4af1-8aff-96a81f67dd7b": {
         "kop": "Aanmelding voor dé Zaanse Nieuwjaarsbijeenkomst geopend!",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-10": {
+      "a:61308b6346": {
+        "kop": "Besluit aanwijzing toezichthouders afdeling Bouw R.O. gemeente Zaanstad 2026",
+        "S": 0.58,
+        "route": "aanhoudend",
+        "K": 0.68,
+        "n": 4,
+        "bronnen": 3
+      },
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8fb05dba-ff5c-4be9-aa89-bdcfd9f12bb4": {
+        "kop": "Technische vragen 2e bestuursrapportage 2026",
+        "S": 0.51,
+        "route": "aanhoudend",
+        "K": 0.87,
+        "n": 6,
+        "bronnen": 1
+      },
+      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-571428.html": {
+        "kop": "Besluit aanwijzing toezichthouders afdeling Bouw R.O. gemeente Zaanstad 2026",
+        "S": 0.49,
+        "route": "aanhoudend",
+        "K": 0.51,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:e6273eef19": {
+        "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
+        "S": 0.45,
+        "route": "aanhoudend",
+        "K": 0.69,
+        "n": 4,
+        "bronnen": 3
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/29450189-5c3c-40ff-890c-4fc349c0fd04": {
+        "kop": "Wil je weten wat er te doen is in jouw buurt?",
+        "S": 0.3,
+        "route": "aanhoudend",
+        "K": 0.64,
+        "n": 2,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d2beef85-4712-496f-ad17-b70885a4c4e4": {
+        "kop": "Bekijk onze nieuwsbrief Jeugd 12-18",
+        "S": 0.29,
+        "route": "aanhoudend",
+        "K": 0.61,
+        "n": 2,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/258c8afa-6fda-4a87-b95d-ebd17214e830": {
+        "kop": "Kennisgeving Vertrek wethouder Saskia Groenewoud",
+        "S": 0.26,
+        "route": "aanhoudend",
+        "K": 0.28,
+        "n": 3,
+        "bronnen": 2
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_reserveert_8_5_miljoen_voor_bereikbaarheid_van_woningbouw_in_Amsterdam_Zuidoost_en_Ouder_Amstel": {
+        "kop": "Provincie reserveert € 8,5 miljoen voor bereikbaarheid van woningbouw in Amsterdam Zuidoost en Ouder-Amstel",
+        "S": 0.23,
+        "route": "aanhoudend",
+        "K": 0.93,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:f54c5d6ca5": {
+        "kop": "Amnesty schrijfactie",
+        "S": 0.13,
+        "route": "aanhoudend",
+        "K": 0.2,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/8de9e98a-11e5-41c6-abbb-fa98b8dd03f8": {
+        "kop": "Status initiatiefvoorstel Gastvrije stations en haltes",
+        "S": 0.1,
+        "route": "aanhoudend",
+        "K": 0.2,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/abaa410b-aff9-4416-99d5-4f24c3ab5055": {
+        "kop": "Bekijk onze nieuwsbrief Jeugd 0-4",
+        "S": 0.1,
+        "route": "aanhoudend",
+        "K": 0.38,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-572562.html": {
+        "kop": "Aanwijsbesluit bij Parkeerverordening Zaanstad",
+        "S": 0.06,
+        "route": "aanhoudend",
+        "K": 0.43,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/monnickendam-2026-12-09-3417db": {
+        "kop": "Stroomstoring in Monnickendam",
+        "S": 0.06,
+        "route": "aanhoudend",
+        "K": 0.65,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:13de5744fa": {
+        "kop": "Afwijzing verzoek tot handhaving verwijderen laadpaal Leverkruidweg t.h.v. Fluitekruidweg 1.",
+        "S": 0.05,
+        "route": "aanhoudend",
+        "K": 0.19,
+        "n": 2,
+        "bronnen": 1
+      },
+      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-570116.html": {
+        "kop": "Melding graven bodem - Nabij Oostzijde 300 Zaandam , 17 meter richting zuidoosten",
+        "S": 0.01,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:ae4e72f89a": {
+        "kop": "Zaanstad Beraad",
+        "S": 0,
+        "route": "geen",
+        "K": 0.13,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:ce65f6086a": {
+        "kop": "Is cultuur een kostenpost of motor voor de ontwikkeling van de stad?",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:346de8eb3b": {
+        "kop": "Geweigerde omgevingsvergunning O2025048257 aanleggen van een in- of uitrit Raaigras 88 Assendelt",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:973668581e": {
+        "kop": "Raadsvergadering",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:255f9af56a": {
+        "kop": "Reces: Kerstreces tot en met 3 januari 2027",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-09-3d6640": {
+        "kop": "Stroomstoring in Oostzaan",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-09-dea1fd": {
+        "kop": "Stroomstoring in Volendam",
+        "S": 0,
+        "route": "geen",
+        "K": 0.61,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://odnzkg.nl/nieuws/tata-steel-vraagt-opnieuw-uitstel-voor-aanvullende-informatie-verduurzamingsproject/": {
+        "kop": "Tata Steel vraagt opnieuw uitstel voor aanvullende informatie verduurzamingsproject",
+        "S": 0,
+        "route": "geen",
+        "K": 0.13,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/De_Vier_van_Noord_Holland_tussen_de_profs_door_jagen_jonge_schaatsers_hun_droom_na": {
+        "kop": "De Vier van Noord-Holland: tussen de profs door jagen jonge schaatsers hun droom na",
+        "S": 0,
+        "route": "geen",
+        "K": 0,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_in_gesprek_met_grondeigenaren_over_natuur_in_binnenduinrand": {
+        "kop": "Provincie in gesprek met grondeigenaren over natuur in binnenduinrand",
         "S": 0,
         "route": "geen",
         "K": 0,
