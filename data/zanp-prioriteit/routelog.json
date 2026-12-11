@@ -1,31 +1,226 @@
 {
-  "gegenereerdOp": "2026-12-10T23:58:04.310Z",
+  "gegenereerdOp": "2026-12-11T14:53:13.451Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 877,
-    "verhalen": 667,
-    "metMeerStukken": 100,
+    "stukken": 929,
+    "verhalen": 699,
+    "metMeerStukken": 110,
     "bijgesneden": 1,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 0,
+    "metRoute": 3,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 4
   },
   "verhalen": [
     {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
+      "kop": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost",
+      "meting": {
+        "stukken": 10,
+        "media": 2,
+        "mediaStukken": 5,
+        "echo": 0,
+        "onafhankelijk": 5,
+        "dagen": 9,
+        "eerste": "2026-11-23T23:00:00.000Z",
+        "laatste": "2026-12-10T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 17 dagen met stukken op 9 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-23T23:00:00.000Z",
+          "type": null,
+          "titel": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaand…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/beide-directeuren-pact-zaandam-oost-stoppen-dz-stelt-35-raadsvragen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Beide directeuren Pact Zaandam-Oost stoppen: DZ stelt 35 raadsvragen"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/rosa-en-dz-ongerust-over-gerommel-binnen-pact-zaandam-oost",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-03T15:30:00.000Z",
+          "type": null,
+          "titel": "Rosa en DZ ongerust over gerommel binnen Pact Zaandam Oost"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-04T07:46:25.597Z",
+          "type": null,
+          "titel": "Schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteur…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/97671d61-8820-419f-91e5-01ae63058182",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Brief aan de gemeenteraad over de toekomst van Zaandam-Oost"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/pact-professionals-uiten-zorgen-over-continuiteit-in-zaandam-oost",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-07T14:11:00.000Z",
+          "type": null,
+          "titel": "Pact-professionals uiten zorgen over continuïteit in Zaandam Oost"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/professionals-zaandam-oost-vrezen-verlies-van-opgebouwd-werk-na-vertrek-pact-directeuren/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-07T23:00:00.000Z",
+          "type": null,
+          "titel": "Professionals Zaandam-Oost vrezen verlies van opgebouwd werk na vertr…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/29450189-5c3c-40ff-890c-4fc349c0fd04",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "type": null,
+          "titel": "Wil je weten wat er te doen is in jouw buurt?"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3299fe70-9de1-4860-a90d-b486b711d51b",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-09T16:23:39.185Z",
+          "type": null,
+          "titel": "Antwoord op schriftelijke vragen: Artikel 51 vragen DZ Vertrek progra…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/wethouder-sahin-opstappen-directeuren-pact-gezond-raad-onrustig-door-gebrek-aan-reflectie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-10T23:00:00.000Z",
+          "type": null,
+          "titel": "Wethouder Şahin: opstappen directeuren PACT ‘gezond’, raad onrustig d…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/ac60a361-4ab3-4331-ae0a-afc64106bfd2",
+      "kop": "Dringende zorgen over verkeersveiligheid Vaartdijk Assendelft en afhandeling bewonersmeldingen",
+      "meting": {
+        "stukken": 5,
+        "media": 1,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 5,
+        "eerste": "2026-11-29T23:00:00.000Z",
+        "laatste": "2026-12-11T10:54:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 11 dagen met stukken op 5 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/ac60a361-4ab3-4331-ae0a-afc64106bfd2",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Dringende zorgen over verkeersveiligheid Vaartdijk Assendelft en afha…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/bewoners-vaartdijk-en-gemeente-tegenover-elkaar-over-veiligheid-",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-02T12:00:00.000Z",
+          "type": null,
+          "titel": "Bewoners Vaartdijk en gemeente tegenover elkaar over veiligheid"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/vaartdijk-volgens-gemeente-niet-onveiliger-dan-andere-wegen",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-08T11:11:00.000Z",
+          "type": null,
+          "titel": "Vaartdijk volgens gemeente niet onveiliger dan andere wegen"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-577034.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-12-10T23:00:00.000Z",
+          "type": null,
+          "titel": "Melding toepassen grond en baggerspecie - Nabij Vaartdijk 10 Assendel…"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/assendelft-2026-12-11-0035d4",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-11T10:54:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Assendelft"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/rekenfouten-zetten-fusiedebat-oostzaan-op-scherp/",
+      "kop": "Rekenfouten zetten fusiedebat Oostzaan op scherp",
+      "meting": {
+        "stukken": 3,
+        "media": 1,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 1,
+        "dagen": 3,
+        "eerste": "2026-12-03T23:00:00.000Z",
+        "laatste": "2026-12-10T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 7 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/rekenfouten-zetten-fusiedebat-oostzaan-op-scherp/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-03T23:00:00.000Z",
+          "type": null,
+          "titel": "Rekenfouten zetten fusiedebat Oostzaan op scherp"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/polak-wil-burgemeester-oostzaan-blijven/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Polak wil burgemeester Oostzaan blijven 🎧"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/oostzaanse-raad-wil-verder-met-burgemeester-polak/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-10T23:00:00.000Z",
+          "type": null,
+          "titel": "Oostzaanse raad wil verder met burgemeester Polak"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/dit-weekend-den-uylbrug-afgesloten/",
       "kop": "Dit weekend Den Uylbrug afgesloten",
       "meting": {
-        "stukken": 12,
+        "stukken": 13,
         "media": 3,
-        "mediaStukken": 10,
+        "mediaStukken": 11,
         "echo": 0,
         "onafhankelijk": 5,
-        "dagen": 10,
+        "dagen": 11,
         "eerste": "2026-11-12T23:00:00.000Z",
         "laatste": "2026-12-09T23:00:00.000Z"
       },
@@ -100,6 +295,13 @@
           "datum": "2026-12-01T23:00:00.000Z",
           "type": null,
           "titel": "Den Uylbrug dicht, Frankentunnel open, kruising Wibautstraat 4 maande…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/opnieuw-ongeluk-op-kolkweg-in-oostzaan/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Opnieuw ongeluk op Kolkweg in Oostzaan"
         },
         {
           "k": "n:https://www.deorkaan.nl/fietspad-langs-verlengde-stellingweg-weer-open/",
@@ -433,6 +635,121 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/vanaf-13-december-nieuwe-dienstregeling-voor-bussen-in-zaanstad/",
+      "kop": "Vanaf 13 december rijden sommige Zaanse bussen anders",
+      "meting": {
+        "stukken": 14,
+        "media": 2,
+        "mediaStukken": 5,
+        "echo": 0,
+        "onafhankelijk": 5,
+        "dagen": 7,
+        "eerste": "2026-11-17T23:00:00.000Z",
+        "laatste": "2026-12-09T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/vanaf-13-december-nieuwe-dienstregeling-voor-bussen-in-zaanstad/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Vanaf 13 december rijden sommige Zaanse bussen anders"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512921/het-plein-is-van-ons-studenten-van-hva-organiseren-voetbalmiddag-in-poelenburg-zaandam",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-18T10:50:00.000Z",
+          "type": null,
+          "titel": "‘Het Plein Is Van Ons’: Studenten van HvA organiseren voetbalmiddag i…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/streep-door-gta-vi-en-weer-de-pleintjes-op-wij-zetten-de-eerste-stap/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Streep door GTA VI en weer de pleintjes op: “Wij zetten de eerste sta…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/help-juf-rubia-is-haar-benen-kwijt-brommer-gestolen-in-westerkoog/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Help! Juf Rubia is haar ‘benen’ kwijt: brommer gestolen in Westerkoog"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/pact-bijna-helft-controles-interventieteam-gericht-op-glazenwassers/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "Pact: bijna helft controles Interventieteam gericht op glazenwassers"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-03-a56292",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-03T08:43:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-07-d52942",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-07T11:54:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/9fea17fd-0ce5-4e9c-86cb-650cda4ddd6a",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Aanleg bushaltes vervoerplan 2027"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-558187.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Verkeersbesluit aanleg bushaltes op De Weer te Zaandam"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-558217.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Verkeersbesluit aanleg bushaltes Noorderveenweg te Assendelft"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-558231.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Verkeersbesluit aanleg bushaltes op de Ramsbeek te Zaandam"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-558324.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Verkeersbesluit aanleg twee bushaltes Spierkoog te Zaandam"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-558364.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Verkeersbesluit aanleg bushaltes Noorderveenweg ter hoogte van Parkri…"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-558392.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Verkeersbesluit aanleg bushaltes Noorderveenweg ter hoogte van Dorpss…"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/de-duinkaart-is-terug-vanaf-maart-2027-vrijwillige-bijdrage-voor-zaanse-schans/",
       "kop": "De Duinkaart is terug! Vanaf maart 2027 ‘vrijwillige bijdrage’ voor Zaanse Schans",
       "meting": {
@@ -628,156 +945,10 @@
       ]
     },
     {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
-      "kop": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost",
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09",
+      "kop": "Schriftelijke inspraak agenda-initiatief Evenementen op de Hemkade en het Hembrugterrein",
       "meting": {
-        "stukken": 9,
-        "media": 2,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 5,
-        "dagen": 8,
-        "eerste": "2026-11-23T23:00:00.000Z",
-        "laatste": "2026-12-09T16:23:39.185Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-11-23T23:00:00.000Z",
-          "type": null,
-          "titel": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaand…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/beide-directeuren-pact-zaandam-oost-stoppen-dz-stelt-35-raadsvragen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "type": null,
-          "titel": "Beide directeuren Pact Zaandam-Oost stoppen: DZ stelt 35 raadsvragen"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/rosa-en-dz-ongerust-over-gerommel-binnen-pact-zaandam-oost",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-03T15:30:00.000Z",
-          "type": null,
-          "titel": "Rosa en DZ ongerust over gerommel binnen Pact Zaandam Oost"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/5c3626f1-e06d-41ac-b03d-759663b86088",
-          "bron": "zaanstad-schriftelijke-vragen",
-          "datum": "2026-12-04T07:46:25.597Z",
-          "type": null,
-          "titel": "Schriftelijke vragen: Artikel 51 vragen DZ Vertrek programmadirecteur…"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/97671d61-8820-419f-91e5-01ae63058182",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Brief aan de gemeenteraad over de toekomst van Zaandam-Oost"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/pact-professionals-uiten-zorgen-over-continuiteit-in-zaandam-oost",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-07T14:11:00.000Z",
-          "type": null,
-          "titel": "Pact-professionals uiten zorgen over continuïteit in Zaandam Oost"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/professionals-zaandam-oost-vrezen-verlies-van-opgebouwd-werk-na-vertrek-pact-directeuren/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-07T23:00:00.000Z",
-          "type": null,
-          "titel": "Professionals Zaandam-Oost vrezen verlies van opgebouwd werk na vertr…"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/29450189-5c3c-40ff-890c-4fc349c0fd04",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-08T23:00:00.000Z",
-          "type": null,
-          "titel": "Wil je weten wat er te doen is in jouw buurt?"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3299fe70-9de1-4860-a90d-b486b711d51b",
-          "bron": "zaanstad-schriftelijke-vragen",
-          "datum": "2026-12-09T16:23:39.185Z",
-          "type": null,
-          "titel": "Antwoord op schriftelijke vragen: Artikel 51 vragen DZ Vertrek progra…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/vanaf-13-december-nieuwe-dienstregeling-voor-bussen-in-zaanstad/",
-      "kop": "Vanaf 13 december rijden sommige Zaanse bussen anders",
-      "meting": {
-        "stukken": 7,
-        "media": 2,
-        "mediaStukken": 5,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 6,
-        "eerste": "2026-11-17T23:00:00.000Z",
-        "laatste": "2026-12-07T11:54:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/vanaf-13-december-nieuwe-dienstregeling-voor-bussen-in-zaanstad/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Vanaf 13 december rijden sommige Zaanse bussen anders"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512921/het-plein-is-van-ons-studenten-van-hva-organiseren-voetbalmiddag-in-poelenburg-zaandam",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-18T10:50:00.000Z",
-          "type": null,
-          "titel": "‘Het Plein Is Van Ons’: Studenten van HvA organiseren voetbalmiddag i…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/streep-door-gta-vi-en-weer-de-pleintjes-op-wij-zetten-de-eerste-stap/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-18T23:00:00.000Z",
-          "type": null,
-          "titel": "Streep door GTA VI en weer de pleintjes op: “Wij zetten de eerste sta…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/help-juf-rubia-is-haar-benen-kwijt-brommer-gestolen-in-westerkoog/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "type": null,
-          "titel": "Help! Juf Rubia is haar ‘benen’ kwijt: brommer gestolen in Westerkoog"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/pact-bijna-helft-controles-interventieteam-gericht-op-glazenwassers/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-02T23:00:00.000Z",
-          "type": null,
-          "titel": "Pact: bijna helft controles Interventieteam gericht op glazenwassers"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-03-a56292",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-03T08:43:00.000Z",
-          "type": "incident",
-          "titel": "Stroomstoring in Zaandam"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-07-d52942",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-07T11:54:00.000Z",
-          "type": "incident",
-          "titel": "Stroomstoring in Zaandam"
-        }
-      ]
-    },
-    {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/249a96a7-738c-4ec8-9b71-d4674ddb9e1c",
-      "kop": "Verzoek om spreektijd en verspreiding stukken TAETS – Zaanstad Beraad 17 november, agendapunt 5",
-      "meting": {
-        "stukken": 6,
+        "stukken": 5,
         "media": 2,
         "mediaStukken": 3,
         "echo": 0,
@@ -788,13 +959,6 @@
       },
       "routes": [],
       "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/249a96a7-738c-4ec8-9b71-d4674ddb9e1c",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-16T23:00:00.000Z",
-          "type": null,
-          "titel": "Verzoek om spreektijd en verspreiding stukken TAETS – Zaanstad Beraad…"
-        },
         {
           "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09",
           "bron": "ibabs-ingekomen-stukken",
@@ -1427,68 +1591,6 @@
           "datum": "2026-11-18T15:00:00.000Z",
           "type": "incident",
           "titel": "Zaandamse zeiler (62) levenloos gevonden op Duits eiland"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/dit-komt-aan-de-czarinastraat-voormalige-fondue-fondue-bouwmarathon/",
-      "kop": "Dit komt aan de Czarinastraat (voormalige Fondue & Fondue) #bouwmarathon",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-17T23:00:00.000Z",
-        "laatste": "2026-12-09T15:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/dit-komt-aan-de-czarinastraat-voormalige-fondue-fondue-bouwmarathon/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Dit komt aan de Czarinastraat (voormalige Fondue & Fondue) #bouwmarat…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/geen-vergunning-voor-verbouwing-al-gesloopte-voormalige-coffeeshop",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-09T15:00:00.000Z",
-          "type": null,
-          "titel": "Geen vergunning voor verbouwing al gesloopte voormalige coffeeshop"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/westzaan-weer-sint-dorp/",
-      "kop": "Westzaan weer Sint-dorp 🎥",
-      "meting": {
-        "stukken": 2,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-17T23:00:00.000Z",
-        "laatste": "2026-11-18T09:10:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/westzaan-weer-sint-dorp/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Westzaan weer Sint-dorp 🎥"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512870/van-banketletters-tot-cadeautasjes-sinterklaasmuseum-in-westzaan-toont-inpakpapier-door-de-jaren-heen",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-18T09:10:00.000Z",
-          "type": null,
-          "titel": "Van banketletters tot cadeautasjes: Sinterklaasmuseum in Westzaan too…"
         }
       ]
     }
