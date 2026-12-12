@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-11T14:53:13.451Z",
+  "gegenereerdOp": "2026-12-12T07:37:15.450Z",
   "promptVersie": "2026-11-22-batch-tekst6000-kop-soort-tag-checklist-agendapunten",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,150 @@
   ],
   "berichten": [
     {
+      "id": "673c74da22-v1",
+      "groepId": "673c74da22",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-12-876f27",
+      "kop": "Stroomstoring in Zaandam",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-12T04:36:00.000Z",
+      "heeftTijd": true,
+      "woorden": 49,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-12T07:37:15.450Z",
+      "gecontroleerdOp": "2026-12-12T07:37:15.450Z",
+      "bronTitel": "Stroomstoring in Zaandam",
+      "bronLengte": 350,
+      "rood": {
+        "sinds": "2026-12-12T07:37:15.450Z",
+        "score": 1,
+        "route": "regel",
+        "reden": "Stroomstoring in Zaanstreek-Waterland",
+        "label": "stroomstoring"
+      }
+    },
+    {
+      "id": "6e73a79c17-v1",
+      "groepId": "6e73a79c17",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/waarheen-maartje-en-kine-nuron-mukumi-swapshare%f0%9f%8e%99/",
+      "kop": "Waarheen: Maartje en Kine, Nuron Mukumi, SwapShare🎙",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-11T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 196,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-12T07:37:15.450Z",
+      "gecontroleerdOp": "2026-12-12T07:37:15.450Z",
+      "bronTitel": "Waarheen: Maartje en Kine, Nuron Mukumi, SwapShare🎙",
+      "bronLengte": 1204,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "f5eecea650-v1",
+      "groepId": "f5eecea650",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/afsluiting-den-uylbrug-en-kruispunt-wibautstraat-%f0%9f%8e%a5-%f0%9f%93%b8/",
+      "kop": "Afsluiting Den Uylbrug en kruispunt Wibautstraat 🎥 / 📸",
+      "tekst": null,
+      "rubriek": "VER",
+      "tagBron": "trefwoord",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-11T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 115,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-12T07:37:15.450Z",
+      "gecontroleerdOp": "2026-12-12T07:37:15.450Z",
+      "bronTitel": "Afsluiting Den Uylbrug en kruispunt Wibautstraat 🎥 / 📸",
+      "bronLengte": 699,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "4fd8cd4526-v1",
+      "groepId": "4fd8cd4526",
+      "versie": 1,
+      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Commissaris_van_de_Koning_bezoekt_Bloemendaal",
+      "kop": "Commissaris van de Koning bezoekt Bloemendaal",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "trefwoord",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-12-11T16:20:06.000Z",
+      "heeftTijd": true,
+      "woorden": 525,
+      "afgekapt": false,
+      "bronId": "nh-actueel",
+      "bronNaam": "Provincie Noord-Holland — Actueel",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-12T07:37:15.450Z",
+      "gecontroleerdOp": "2026-12-12T07:37:15.450Z",
+      "bronTitel": "Commissaris van de Koning bezoekt Bloemendaal",
+      "bronLengte": 3507,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "patroon"
+    },
+    {
       "id": "f42ad600f3-v1",
       "groepId": "f42ad600f3",
       "versie": 1,
@@ -461,7 +605,8 @@
         "route": "regel",
         "reden": "Stroomstoring in Zaanstreek-Waterland",
         "label": "stroomstoring"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "83d2fcf7b0-v1",
@@ -492,7 +637,8 @@
         "route": "regel",
         "reden": "Stroomstoring in Zaanstreek-Waterland",
         "label": "stroomstoring"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "c07f10693c-v1",
@@ -536,6 +682,196 @@
       "tagVersie": 2
     },
     {
+      "id": "b0a0ea0eb7-v1",
+      "groepId": "b0a0ea0eb7",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/afscheid-van-de-ddi-wachten-op-de-tunnel-%f0%9f%8e%a5/",
+      "kop": "Afscheid van de DDI, wachten op de tunnel… 🎥",
+      "tekst": null,
+      "rubriek": "VER",
+      "tagBron": "trefwoord",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-10T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 130,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-12T07:37:15.450Z",
+      "gecontroleerdOp": "2026-12-12T07:37:15.450Z",
+      "bronTitel": "Afscheid van de DDI, wachten op de tunnel… 🎥",
+      "bronLengte": 834,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "2a9b307fee-v1",
+      "groepId": "2a9b307fee",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/kerst-2026-kattegatkerst/",
+      "kop": "Kerst 2026: Kattegatkerst",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-10T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 101,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-12T07:37:15.450Z",
+      "gecontroleerdOp": "2026-12-12T07:37:15.450Z",
+      "bronTitel": "Kerst 2026: Kattegatkerst",
+      "bronLengte": 672,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "0cad76c33b-v1",
+      "groepId": "0cad76c33b",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/kruising-peperstraat-oostzijde-weer-open/",
+      "kop": "Kruising Peperstraat – Oostzijde weer open",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-10T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 127,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-12T07:37:15.450Z",
+      "gecontroleerdOp": "2026-12-12T07:37:15.450Z",
+      "bronTitel": "Kruising Peperstraat – Oostzijde weer open",
+      "bronLengte": 765,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "0811cd0b2b-v1",
+      "groepId": "0811cd0b2b",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/de-kaaijkster-wordt-ontstoken-kijk-omhoog/",
+      "kop": "De Kaaijkster wordt ontstoken: kijk omhoog!",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-10T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 352,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-12T07:37:15.450Z",
+      "gecontroleerdOp": "2026-12-12T07:37:15.450Z",
+      "bronTitel": "De Kaaijkster wordt ontstoken: kijk omhoog!",
+      "bronLengte": 2075,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "6116407148-v1",
+      "groepId": "6116407148",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/arrogantie-van-amsterdam-zaanse-politiek-haalt-uit-over-windmolenplannen/",
+      "kop": "‘Arrogantie van Amsterdam’: Zaanse politiek haalt uit naar windmolenplannen",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-10T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 959,
+      "afgekapt": true,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-12T07:37:15.450Z",
+      "gecontroleerdOp": "2026-12-12T07:37:15.450Z",
+      "bronTitel": "‘Arrogantie van Amsterdam’: Zaanse politiek haalt uit naar windmolenplannen",
+      "bronLengte": 5996,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
       "id": "eb2962281d-v1",
       "groepId": "eb2962281d",
       "versie": 1,
@@ -571,6 +907,7 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
+      "tagVersie": 2,
       "alertKandidaat": {
         "niveau": "oranje",
         "categorie": "economie",
@@ -614,7 +951,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "36cb827af9-v1",
@@ -651,7 +989,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "f378bd613c-v1",
@@ -688,7 +1027,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "cb1ad670c6-v1",
@@ -725,7 +1065,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "c1853f2b38-v1",
@@ -747,7 +1088,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-11T14:53:13.451Z",
-      "gecontroleerdOp": "2026-12-11T14:53:13.451Z",
+      "gecontroleerdOp": "2026-12-12T07:37:15.450Z",
       "bronTitel": "127 woningen aan de Kolksloot in Oostzaan",
       "bronLengte": 3191,
       "checklist": {
@@ -763,7 +1104,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "05700c3632-v1",
@@ -785,7 +1127,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-11T14:53:13.451Z",
-      "gecontroleerdOp": "2026-12-11T14:53:13.451Z",
+      "gecontroleerdOp": "2026-12-12T07:37:15.450Z",
       "bronTitel": "Uitwijkmanoeuvre eindigt op verkeerslichten",
       "bronLengte": 934,
       "checklist": {
@@ -801,7 +1143,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "b513fe0bab-v1",
@@ -823,7 +1166,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-11T14:53:13.451Z",
-      "gecontroleerdOp": "2026-12-11T14:53:13.451Z",
+      "gecontroleerdOp": "2026-12-12T07:37:15.450Z",
       "bronTitel": "Moeder vlucht naar Turkije en belandt na terugkeer in de cel",
       "bronLengte": 2303,
       "checklist": {
@@ -839,7 +1182,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "6a84d4d8bd-v1",
@@ -861,7 +1205,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-11T14:53:13.451Z",
-      "gecontroleerdOp": "2026-12-11T14:53:13.451Z",
+      "gecontroleerdOp": "2026-12-12T07:37:15.450Z",
       "bronTitel": "Gezondheidscentrum en ‘buurtkamer’ in nieuwbouw Jonker Juffer",
       "bronLengte": 1266,
       "checklist": {
@@ -877,7 +1221,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "bc1f23ba8e-v1",
@@ -899,7 +1244,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-11T14:53:13.451Z",
-      "gecontroleerdOp": "2026-12-11T14:53:13.451Z",
+      "gecontroleerdOp": "2026-12-12T07:37:15.450Z",
       "bronTitel": "De Orkaan in 2 minuten: 11 december 🎧",
       "bronLengte": 359,
       "checklist": {
@@ -915,7 +1260,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "17355e870e-v1",
@@ -953,7 +1299,8 @@
         "inRegio": false
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "8c489265ae-v1",
@@ -991,7 +1338,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "9d47f5ed0b-v1",
@@ -1029,7 +1377,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "0cd4aa2c4c-v1",
@@ -1067,7 +1416,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "06c74986b9-v1",
@@ -1105,7 +1455,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "f6e4cc5f02-v1",
@@ -1143,7 +1494,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "70ed86fc79-v1",
@@ -1308,7 +1660,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "73ac214b0c-v1",
@@ -1498,13 +1851,7 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alertKandidaat": {
-        "niveau": "oranje",
-        "categorie": "economie",
-        "reden": "bedrag van 1.1 miljoen euro (officiële bron)",
-        "aangemaaktOp": "2026-12-11T14:53:13.451Z",
-        "tot": "2026-12-12T14:53:13.451Z"
-      }
+      "tagVersie": 2
     },
     {
       "id": "215ba4b13f-v1",
@@ -1541,7 +1888,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "82309fdb9d-v1",
@@ -1579,13 +1927,7 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alertKandidaat": {
-        "niveau": "oranje",
-        "categorie": "economie",
-        "reden": "bedrag van 1 miljoen euro (officiële bron)",
-        "aangemaaktOp": "2026-12-11T14:53:13.451Z",
-        "tot": "2026-12-12T14:53:13.451Z"
-      }
+      "tagVersie": 2
     },
     {
       "id": "3c23688b88-v1",
@@ -1622,7 +1964,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "b3faff3b38-v1",
@@ -1659,7 +2002,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "549ccc907f-v1",
@@ -1697,13 +2041,7 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alertKandidaat": {
-        "niveau": "oranje",
-        "categorie": "economie",
-        "reden": "bedrag van 25000 miljoen euro (officiële bron)",
-        "aangemaaktOp": "2026-12-11T14:53:13.451Z",
-        "tot": "2026-12-12T14:53:13.451Z"
-      }
+      "tagVersie": 2
     },
     {
       "id": "63c31e8077-v1",
@@ -1740,7 +2078,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "95efd8b4db-v1",
@@ -1777,7 +2116,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "ea741ae522-v1",
@@ -1814,7 +2154,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "6cdb453faa-v1",
@@ -1851,7 +2192,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "ff306ed02d-v1",
@@ -1888,7 +2230,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "2ae5ab24c9-v1",
@@ -1925,7 +2268,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "f1a274e5e3-v1",
@@ -1962,7 +2306,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "effaeba98c-v1",
@@ -1999,7 +2344,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "313bd7f3c5-v1",
@@ -2036,7 +2382,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "36764a02aa-v1",
@@ -2073,7 +2420,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "25e81b7699-v1",
@@ -2110,7 +2458,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "e583f29e70-v1",
@@ -2147,7 +2496,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "76d202ea13-v1",
@@ -2184,7 +2534,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "6220fead9e-v1",
@@ -2221,7 +2572,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "8e0aa76e03-v1",
@@ -2258,7 +2610,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "09a3d07f85-v1",
@@ -2295,7 +2648,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "3a35fd0828-v1",
@@ -2333,7 +2687,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "2c24ed3843-v1",
@@ -11954,713 +12309,6 @@
       "bronLengte": 310,
       "rood": {
         "sinds": "2026-11-28T18:50:10.463Z",
-        "score": 1,
-        "route": "regel",
-        "reden": "Stroomstoring in Zaanstreek-Waterland",
-        "label": "stroomstoring"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "ac00a0eef0-v1",
-      "groepId": "ac00a0eef0",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/marken-2026-11-28-ca55c5",
-      "kop": "Stroomstoring in Marken",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-28T06:57:00.000Z",
-      "heeftTijd": true,
-      "woorden": 47,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-28T10:11:44.844Z",
-      "gecontroleerdOp": "2026-11-29T08:37:46.823Z",
-      "bronTitel": "Stroomstoring in Marken",
-      "bronLengte": 336,
-      "rood": {
-        "sinds": "2026-11-28T10:11:44.844Z",
-        "score": 1,
-        "route": "regel",
-        "reden": "Stroomstoring in Zaanstreek-Waterland",
-        "label": "stroomstoring"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "b8c096063c-v1",
-      "groepId": "b8c096063c",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/bmw-gaat-in-vlammen-op-bij-lidl-in-zaandam/",
-      "kop": "BMW gaat in vlammen op bij Lidl in Zaandam 🎥",
-      "tekst": null,
-      "rubriek": "ALG",
-      "tagBron": "geen",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-27T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 130,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-29T08:37:46.823Z",
-      "gecontroleerdOp": "2026-11-29T17:40:27.812Z",
-      "bronTitel": "BMW gaat in vlammen op bij Lidl in Zaandam 🎥",
-      "bronLengte": 757,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "a314b9f627-v1",
-      "groepId": "a314b9f627",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/rietbrand-in-westzijderveld-brandstichting-vermoed/",
-      "kop": "Rietbrand achter Vermaning Westzaan, brandstichting vermoed",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "trefwoord",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-27T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 139,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-29T17:40:27.812Z",
-      "bronTitel": "Rietbrand achter Vermaning Westzaan, brandstichting vermoed",
-      "bronLengte": 845,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "065f632a73-v1",
-      "groepId": "065f632a73",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/accu-opgeladen-tractor-in-brand/",
-      "kop": "Accu opgeladen, tractor in brand",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "trefwoord",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-27T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 82,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-29T08:37:46.823Z",
-      "bronTitel": "Accu opgeladen, tractor in brand",
-      "bronLengte": 468,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "248b2a30c9-v1",
-      "groepId": "248b2a30c9",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/het-liberalisme-verdient-beter-vvd-koers-onder-vuur-onder-zaanse-aanvoering/",
-      "kop": "‘Het liberalisme verdient beter’: VVD-koers onder vuur onder Zaanse aanvoering",
-      "tekst": null,
-      "rubriek": "ALG",
-      "tagBron": "geen",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-27T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 500,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-29T08:37:46.823Z",
-      "bronTitel": "‘Het liberalisme verdient beter’: VVD-koers onder vuur onder Zaanse aanvoering",
-      "bronLengte": 3117,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": true,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "2cadb0660d-v1",
-      "groepId": "2cadb0660d",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/de-eerste-schaatsmeters-in-het-twiske-%f0%9f%8e%a5/",
-      "kop": "De eerste schaatsmeters in het Twiske! 🎥",
-      "tekst": null,
-      "rubriek": "SPO",
-      "tagBron": "trefwoord",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-27T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 95,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-29T08:37:46.823Z",
-      "bronTitel": "De eerste schaatsmeters in het Twiske! 🎥",
-      "bronLengte": 544,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "db65f8e5ad-v1",
-      "groepId": "db65f8e5ad",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/vuurwerkpost-onderschept-in-wormerveer/",
-      "kop": "Vuurwerkpost onderschept in Wormerveer",
-      "tekst": null,
-      "rubriek": "ALG",
-      "tagBron": "geen",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-27T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 190,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-29T08:37:46.823Z",
-      "bronTitel": "Vuurwerkpost onderschept in Wormerveer",
-      "bronLengte": 1259,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "953011f0a4-v1",
-      "groepId": "953011f0a4",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/vier-centimeter-ijs-in-oostknollendam/",
-      "kop": "Vier centimeter ijs in Oostknollendam",
-      "tekst": null,
-      "rubriek": "ALG",
-      "tagBron": "geen",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-27T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 126,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-29T08:37:46.823Z",
-      "bronTitel": "Vier centimeter ijs in Oostknollendam",
-      "bronLengte": 747,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "e9a7d319e4-v1",
-      "groepId": "e9a7d319e4",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/schiphol-poller-en-zaanse-schans-in-de-week-van-de-orkaan/",
-      "kop": "Schiphol, poller en Zaanse Schans in de Week van De Orkaan 🎧",
-      "tekst": null,
-      "rubriek": "CUL",
-      "tagBron": "trefwoord",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-27T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 142,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-29T08:37:46.823Z",
-      "bronTitel": "Schiphol, poller en Zaanse Schans in de Week van De Orkaan 🎧",
-      "bronLengte": 841,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "79009d07ba-v1",
-      "groepId": "79009d07ba",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/weer-raak-op-kolkweg-bestuurder-gewond-naar-ziekenhuis/",
-      "kop": "Weer raak op Kolkweg, bestuurder gewond naar ziekenhuis",
-      "tekst": null,
-      "rubriek": "ALG",
-      "tagBron": "geen",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-27T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 139,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-28T18:50:10.463Z",
-      "gecontroleerdOp": "2026-11-29T08:37:46.823Z",
-      "bronTitel": "Weer raak op Kolkweg, bestuurder gewond naar ziekenhuis",
-      "bronLengte": 827,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": true,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "ffd9ca220c-v1",
-      "groepId": "ffd9ca220c",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/geluidsoverlast-nieuwbouw-houthavenkade-bewoners-van-kastje-naar-muur-gestuurd/",
-      "kop": "Geluidsoverlast nieuwbouw Houthavenkade, bewoners van kastje naar muur gestuurd",
-      "tekst": null,
-      "rubriek": "WON",
-      "tagBron": "trefwoord",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-27T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 542,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-28T10:11:44.844Z",
-      "gecontroleerdOp": "2026-11-29T08:37:46.823Z",
-      "bronTitel": "Geluidsoverlast nieuwbouw Houthavenkade, bewoners van kastje naar muur gestuurd",
-      "bronLengte": 3700,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "f8de423868-v1",
-      "groepId": "f8de423868",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
-      "kop": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "trefwoord",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-27T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 196,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-28T10:11:44.844Z",
-      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
-      "bronTitel": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
-      "bronLengte": 1303,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": true,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "4099954d1a-v1",
-      "groepId": "4099954d1a",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/waarheen-dictee-sinterklaas-boekenmarkt-%f0%9f%8e%99-2/",
-      "kop": "Waarheen: trimloop, Boban Benjamin Braspenning, Franks & Maddogs 🎙",
-      "tekst": null,
-      "rubriek": "ALG",
-      "tagBron": "geen",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-27T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 214,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-28T10:11:44.844Z",
-      "gecontroleerdOp": "2026-11-29T00:27:41.662Z",
-      "bronTitel": "Waarheen: trimloop, Boban Benjamin Braspenning, Franks & Maddogs 🎙",
-      "bronLengte": 1325,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "5863607653-v1",
-      "groepId": "5863607653",
-      "versie": 1,
-      "url": "https://www.deorkaan.nl/zie-de-maan-door-de-bovenleiding/",
-      "kop": "Zie de maan… (door de bovenleiding)",
-      "tekst": null,
-      "rubriek": "ALG",
-      "tagBron": "geen",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-27T23:00:00.000Z",
-      "heeftTijd": false,
-      "woorden": 156,
-      "afgekapt": false,
-      "bronId": "DeOrkaan",
-      "bronNaam": "De Orkaan",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-28T10:11:44.844Z",
-      "gecontroleerdOp": "2026-11-28T10:11:44.844Z",
-      "bronTitel": "Zie de maan… (door de bovenleiding)",
-      "bronLengte": 922,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "dbf2cea2d5-v1",
-      "groepId": "dbf2cea2d5",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/c757efec-bc55-40d1-a12f-b789f8cb0df3",
-      "kop": "Motie verworpen: Regie met een duidelijke grens geen voldongen feiten in de Assendelverpolder",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "bron",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-27T18:08:28.561Z",
-      "heeftTijd": true,
-      "woorden": 195,
-      "afgekapt": false,
-      "bronId": "zaanstad-moties",
-      "bronNaam": "Gemeente Zaanstad: moties en stemmingen (iBabs)",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-27T18:08:26.880Z",
-      "gecontroleerdOp": "2026-11-27T18:08:26.880Z",
-      "bronTitel": "Motie verworpen: Regie met een duidelijke grens geen voldongen feiten in de Assendelverpolder",
-      "bronLengte": 1325,
-      "stemming": {
-        "uitslag": "verworpen",
-        "voorPct": 35,
-        "tegenPct": 65,
-        "fractiesVoor": [
-          "Forum voor Democratie (3)",
-          "Partij voor de Dieren (1)",
-          "PRO (6)",
-          "ROSA (2)",
-          "SP (1)"
-        ],
-        "fractiesTegen": [
-          "CDA  (1)",
-          "D66 (3)",
-          "Democratisch Zaanstad (2)",
-          "DENK (2)",
-          "Lokaal Zaans (8)",
-          "POV (3)",
-          "PVV (3)",
-          "VVD (2)"
-        ],
-        "indiener": "Groot, Anna de",
-        "fracties": [
-          "SP",
-          "PRO",
-          "ROSA"
-        ],
-        "medeondertekenaars": [
-          "Marlen, David van",
-          "Schuttevaer, Mariska"
-        ],
-        "vergaderdatum": "2026-11-26",
-        "vergadering": "Raadsvergadering 2026",
-        "agendapunt": "7.3. Zienswijze ontwerp-voorkeursbeslissing 380 kV Netuitbreiding Noord-Holland Noord",
-        "type": "Motie",
-        "code": "26M93"
-      },
-      "strekking": {
-        "tekst": "Verzoekt het college: 1. bij deelname aan het ontwerpend onderzoek en het NOVEX NZKG-gebiedsproces expliciet uit te dragen dat dit geen instemming met het groene tracé of zoekgebieden ZW1/ZW2 inhoudt en dat het primaire standpunt tegen deze keuzes onverkort overeind blijft; 2. in die overleggen en bij een eventuele aanvulling op de zienswijze de leefbaarheid en gezondheid van inwoners als zwaarwegend uitgangspunt te blijven inbrengen — inclusief de cumulatieve belasting, magneetvelden en het belang van een open, recreatief en groen buitengebied — naast de geldende beschermingsregimes (zoals Beschermd Landschap, de UNESCO-bufferzone en cultuurhistorische linten), water en bodem sturend,…",
-        "aanleiding": "Constaterende dat: • de gemeenteraad en het college zich verzetten tegen de voorgenomen groene corridor (langs Assendelft en Krommeniedijk) en een 380 kV-station (met bijbehorende infrastructuur en 150 kV-station) in de zoekgebieden ZW1/ZW2 in de Assendelverpolder;",
-        "bron": "dictum"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "65cfb7a30e-v1",
-      "groepId": "65cfb7a30e",
-      "versie": 1,
-      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/4b6ce4b9-f340-42c8-93c2-ac43599b2f3f",
-      "kop": "Motie verworpen: Kies voor leefbaarheid en daarom tegen erfgoedstatus schootsvelden",
-      "tekst": null,
-      "rubriek": "GEM",
-      "tagBron": "bron",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-11-27T18:08:28.561Z",
-      "heeftTijd": true,
-      "woorden": 134,
-      "afgekapt": false,
-      "bronId": "zaanstad-moties",
-      "bronNaam": "Gemeente Zaanstad: moties en stemmingen (iBabs)",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-11-27T18:08:26.880Z",
-      "gecontroleerdOp": "2026-11-27T18:08:26.880Z",
-      "bronTitel": "Motie verworpen: Kies voor leefbaarheid en daarom tegen erfgoedstatus schootsvelden",
-      "bronLengte": 874,
-      "stemming": {
-        "uitslag": "verworpen",
-        "voorPct": 43,
-        "tegenPct": 57,
-        "fractiesVoor": [
-          "CDA  (1)",
-          "Democratisch Zaanstad (2)",
-          "DENK (2)",
-          "Forum voor Democratie (3)",
-          "POV (3)",
-          "PVV (3)",
-          "VVD (2)"
-        ],
-        "fractiesTegen": [
-          "D66 (3)",
-          "Lokaal Zaans (8)",
-          "Partij voor de Dieren (1)",
-          "PRO (6)",
-          "ROSA (2)",
-          "SP (1)"
-        ],
-        "indiener": "Davelaar, Casper",
-        "fracties": [
-          "CDA",
-          "VVD",
-          "POV",
-          "PVV"
-        ],
-        "medeondertekenaars": [
-          "Boomsma, Boy",
-          "Keijser, Nino",
-          "Hendriks, Nick"
-        ],
-        "vergaderdatum": "2026-11-26",
-        "vergadering": "Raadsvergadering 2026",
-        "agendapunt": "7.3. Zienswijze ontwerp-voorkeursbeslissing 380 kV Netuitbreiding Noord-Holland Noord",
-        "type": "Motie",
-        "code": "26M95"
-      },
-      "strekking": {
-        "tekst": "Verzoekt het college om: • Een formeel verzoek aan UNESCO om de schootsvelden van de werelderfgoedstatus voor de Stelling van Amsterdam, als onderdeel van de Hollandse Waterlinies, in te trekken. Namens de fractie van: VVD, Casper Davelaar POV, Nino Keijser PVV, Boy Boomsma CDA, Nick Hendriks",
-        "aanleiding": "Constaterende dat: • de Stelling van Amsterdam sinds 1996 UNESCO-werelderfgoed is • ICOMOS-deskundige Ana Luengo, na haar bezoek in 2017, negatieve gevolgen van de onderzochte A8-A9-varianten voor het erfgoed beschreef;",
-        "bron": "dictum"
-      },
-      "tagVersie": 2
-    },
-    {
-      "id": "e7a2315e8a-v1",
-      "groepId": "e7a2315e8a",
-      "versie": 1,
-      "url": "https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-11-27-799f83",
-      "kop": "Stroomstoring in Middenbeemster",
-      "tekst": null,
-      "rubriek": "112",
-      "tagBron": "bron",
-      "herkomst": "signaal",
-      "prio": 3,
-      "tijd": "2026-11-27T15:59:00.000Z",
-      "heeftTijd": true,
-      "woorden": 51,
-      "afgekapt": false,
-      "bronId": "stroomstoringkaart",
-      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
-      "ai": false,
-      "controle": "geen-ai",
-      "eerstGezienOp": "2026-11-27T18:08:26.880Z",
-      "gecontroleerdOp": "2026-11-27T18:08:26.880Z",
-      "bronTitel": "Stroomstoring in Middenbeemster",
-      "bronLengte": 366,
-      "rood": {
-        "sinds": "2026-11-27T18:08:26.880Z",
         "score": 1,
         "route": "regel",
         "reden": "Stroomstoring in Zaanstreek-Waterland",
