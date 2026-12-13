@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-12T23:58:23.701Z",
+  "gegenereerdOp": "2026-12-13T13:10:27.059Z",
   "promptVersie": "2026-11-22-batch-tekst6000-kop-soort-tag-checklist-agendapunten",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,234 @@
   ],
   "berichten": [
     {
+      "id": "c92be945c8-v1",
+      "groepId": "c92be945c8",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/creatieve-oplossing-schuin-oversteken-bij-savornin-lohmanstraat/",
+      "kop": "Creatieve oplossing: schuin oversteken bij Savornin Lohmanstraat…",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-12T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 158,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-13T13:10:27.059Z",
+      "gecontroleerdOp": "2026-12-13T13:10:27.059Z",
+      "bronTitel": "Creatieve oplossing: schuin oversteken bij Savornin Lohmanstraat…",
+      "bronLengte": 1000,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "f7876fcdb1-v1",
+      "groepId": "f7876fcdb1",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/brug-weg-2/",
+      "kop": "Brug weg… 🎥 / 📸",
+      "tekst": null,
+      "rubriek": "VER",
+      "tagBron": "trefwoord",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-12T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 241,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-13T13:10:27.059Z",
+      "gecontroleerdOp": "2026-12-13T13:10:27.059Z",
+      "bronTitel": "Brug weg… 🎥 / 📸",
+      "bronLengte": 1380,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "7599feb11c-v1",
+      "groepId": "7599feb11c",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/sluiproute-zuiddijk-snel-ontdekt-door-automobilisten/",
+      "kop": "Sluiproute Zuiddijk snel ontdekt door automobilisten – update",
+      "tekst": null,
+      "rubriek": "VER",
+      "tagBron": "trefwoord",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-12T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 444,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-13T13:10:27.059Z",
+      "gecontroleerdOp": "2026-12-13T13:10:27.059Z",
+      "bronTitel": "Sluiproute Zuiddijk snel ontdekt door automobilisten – update",
+      "bronLengte": 2648,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "2d7b79d09e-v1",
+      "groepId": "2d7b79d09e",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/opnieuw-ongeluk-op-kolkweg-automobilist-rijdt-verkeerslicht-omver/",
+      "kop": "Opnieuw ongeluk op Kolkweg: automobilist rijdt verkeerslicht omver",
+      "tekst": null,
+      "rubriek": "VER",
+      "tagBron": "trefwoord",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-12T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 222,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-13T13:10:27.059Z",
+      "gecontroleerdOp": "2026-12-13T13:10:27.059Z",
+      "bronTitel": "Opnieuw ongeluk op Kolkweg: automobilist rijdt verkeerslicht omver",
+      "bronLengte": 1349,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "571cb177c9-v1",
+      "groepId": "571cb177c9",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/van-pindakaas-tot-acai-karam-experimenteert-erop-los-bij-shake-it-up/",
+      "kop": "Van pindakaas tot açaí: Karam experimenteert erop los bij Shake It Up",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-12T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 472,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-13T13:10:27.059Z",
+      "gecontroleerdOp": "2026-12-13T13:10:27.059Z",
+      "bronTitel": "Van pindakaas tot açaí: Karam experimenteert erop los bij Shake It Up",
+      "bronLengte": 2812,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "83da70f395-v1",
+      "groepId": "83da70f395",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/waarheen-queer-art-expositie-nathalia-milstein-wereldlichtjesdag-%f0%9f%8e%99/",
+      "kop": "Waarheen: Queer Art-expositie, Nathalia Milstein, Wereldlichtjesdag 🎙",
+      "tekst": null,
+      "rubriek": "CUL",
+      "tagBron": "trefwoord",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-12T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 212,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-13T13:10:27.059Z",
+      "gecontroleerdOp": "2026-12-13T13:10:27.059Z",
+      "bronTitel": "Waarheen: Queer Art-expositie, Nathalia Milstein, Wereldlichtjesdag 🎙",
+      "bronLengte": 1320,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
       "id": "9439a7962d-v1",
       "groepId": "9439a7962d",
       "versie": 1,
@@ -461,7 +689,8 @@
         "route": "regel",
         "reden": "Stroomstoring in Zaanstreek-Waterland",
         "label": "stroomstoring"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "673c74da22-v1",
@@ -496,6 +725,44 @@
       "tagVersie": 2
     },
     {
+      "id": "c5070d79c7-v1",
+      "groepId": "c5070d79c7",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/sporting-krommenie-nog-altijd-koploper-na-heerlijke-clash-met-fortuna-wormerveer-%e2%9a%bd%ef%b8%8f%f0%9f%8e%99/",
+      "kop": "Sporting Krommenie nog altijd koploper na héérlijke clash met Fortuna Wormerveer ⚽️🎙",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-11T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 993,
+      "afgekapt": true,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-13T13:10:27.059Z",
+      "gecontroleerdOp": "2026-12-13T13:10:27.059Z",
+      "bronTitel": "Sporting Krommenie nog altijd koploper na héérlijke clash met Fortuna Wormerveer ⚽️🎙",
+      "bronLengte": 5970,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
       "id": "886fd847ee-v1",
       "groepId": "886fd847ee",
       "versie": 1,
@@ -515,7 +782,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-12T23:58:23.701Z",
-      "gecontroleerdOp": "2026-12-12T23:58:23.701Z",
+      "gecontroleerdOp": "2026-12-13T13:10:27.059Z",
       "bronTitel": "Snoep voor het oog: iets van licht",
       "bronLengte": 799,
       "checklist": {
@@ -531,7 +798,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "da2ca7ef3b-v1",
@@ -553,7 +821,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-12T23:58:23.701Z",
-      "gecontroleerdOp": "2026-12-12T23:58:23.701Z",
+      "gecontroleerdOp": "2026-12-13T13:10:27.059Z",
       "bronTitel": "Fusie, rechtszitting en garage in De Week van De Orkaan 🎙",
       "bronLengte": 746,
       "checklist": {
@@ -569,7 +837,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "fac9e4daa0-v1",
@@ -591,7 +860,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-12T23:58:23.701Z",
-      "gecontroleerdOp": "2026-12-12T23:58:23.701Z",
+      "gecontroleerdOp": "2026-12-13T13:10:27.059Z",
       "bronTitel": "Nieuwe bushaltes in Zaanstad: Zaaneiland krijgt busverbinding",
       "bronLengte": 2414,
       "checklist": {
@@ -607,7 +876,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "951d5e0eb6-v1",
@@ -629,7 +899,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-12T23:58:23.701Z",
-      "gecontroleerdOp": "2026-12-12T23:58:23.701Z",
+      "gecontroleerdOp": "2026-12-13T13:10:27.059Z",
       "bronTitel": "KerstBull",
       "bronLengte": 511,
       "checklist": {
@@ -645,7 +915,8 @@
         "inRegio": false
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "3eea20bc6f-v1",
@@ -667,7 +938,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-12T23:58:23.701Z",
-      "gecontroleerdOp": "2026-12-12T23:58:23.701Z",
+      "gecontroleerdOp": "2026-12-13T13:10:27.059Z",
       "bronTitel": "Repeteren voor Carols from Scratch 🎥",
       "bronLengte": 911,
       "checklist": {
@@ -683,7 +954,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "a4b72e4ca4-v1",
@@ -721,7 +993,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "31092b0dc6-v1",
@@ -759,7 +1032,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "d5c8d4654b-v1",
@@ -797,7 +1071,8 @@
         "inRegio": false
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "cc109af4b2-v1",
@@ -835,7 +1110,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "83131d61d3-v1",
@@ -873,7 +1149,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "6e73a79c17-v1",

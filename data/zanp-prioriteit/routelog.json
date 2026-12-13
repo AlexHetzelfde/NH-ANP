@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-12T23:58:23.701Z",
+  "gegenereerdOp": "2026-12-13T13:10:27.059Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 883,
-    "verhalen": 648,
-    "metMeerStukken": 103,
-    "bijgesneden": 0,
+    "stukken": 892,
+    "verhalen": 653,
+    "metMeerStukken": 106,
+    "bijgesneden": 1,
     "teGroot": 0,
-    "aiGevraagd": 20,
+    "aiGevraagd": 18,
     "aiBanden": 0,
-    "metRoute": 0,
+    "metRoute": 2,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 4
@@ -20,16 +20,22 @@
       "id": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Kruispunt_Wibautstraat_Thorbeckeweg_N516_in_Zaandam_4_maanden_dicht_wegens_werkzaamheden",
       "kop": "Kruispunt Wibautstraat/Thorbeckeweg (N516) in Zaandam 4 maanden dicht wegens werkzaamheden",
       "meting": {
-        "stukken": 15,
+        "stukken": 13,
         "media": 3,
-        "mediaStukken": 13,
+        "mediaStukken": 12,
         "echo": 0,
-        "onafhankelijk": 5,
-        "dagen": 12,
+        "onafhankelijk": 4,
+        "dagen": 11,
         "eerste": "2026-11-17T15:43:55.000Z",
-        "laatste": "2026-12-11T23:00:00.000Z"
+        "laatste": "2026-12-12T23:00:00.000Z"
       },
-      "routes": [],
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 25 dagen met stukken op 11 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
       "leden": [
         {
           "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Kruispunt_Wibautstraat_Thorbeckeweg_N516_in_Zaandam_4_maanden_dicht_wegens_werkzaamheden",
@@ -67,20 +73,6 @@
           "titel": "Fietsen door nieuwe Skoon-tunnel! (Verlengde Stellingweg dit weekend…"
         },
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/573416a1-18c7-4f14-b178-98a9d74249a6",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "type": null,
-          "titel": "Het laatste nieuws uit Zaanstad / 27 november 2026"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/weer-raak-op-kolkweg-bestuurder-gewond-naar-ziekenhuis/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-27T23:00:00.000Z",
-          "type": null,
-          "titel": "Weer raak op Kolkweg, bestuurder gewond naar ziekenhuis"
-        },
-        {
           "k": "n:https://www.deorkaan.nl/diamonds-are-not-forever-bye-bye-ddi-%f0%9f%8e%a5/",
           "bron": "DeOrkaan",
           "datum": "2026-11-29T23:00:00.000Z",
@@ -93,13 +85,6 @@
           "datum": "2026-12-01T23:00:00.000Z",
           "type": null,
           "titel": "Den Uylbrug dicht, Frankentunnel open, kruising Wibautstraat 4 maande…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/opnieuw-ongeluk-op-kolkweg-in-oostzaan/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-02T23:00:00.000Z",
-          "type": "incident",
-          "titel": "Opnieuw ongeluk op Kolkweg in Oostzaan"
         },
         {
           "k": "n:https://www.deorkaan.nl/fietspad-langs-verlengde-stellingweg-weer-open/",
@@ -135,6 +120,120 @@
           "datum": "2026-12-11T23:00:00.000Z",
           "type": null,
           "titel": "Dronevlucht over autoloze Thorbeckeweg 🎥"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/brug-weg-2/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "type": null,
+          "titel": "Brug weg… 🎥 / 📸"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/het-blauwe-pand-dichtgespijkerd/",
+      "kop": "Het Blauwe Pand dichtgespijkerd",
+      "meting": {
+        "stukken": 12,
+        "media": 2,
+        "mediaStukken": 8,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 11,
+        "eerste": "2026-11-16T23:00:00.000Z",
+        "laatste": "2026-12-12T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 26 dagen met stukken op 11 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/het-blauwe-pand-dichtgespijkerd/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-16T23:00:00.000Z",
+          "type": null,
+          "titel": "Het Blauwe Pand dichtgespijkerd"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-75cfc9",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-18T10:09:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-20-50e4a1",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-20T07:57:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-21-1011e7",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-21T09:06:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-24-326b02",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T16:45:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/gele-biggen-op-savornin-lohmanstraat/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Gele biggen op Savornin Lohmanstraat"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/vertraging-voor-peperstraat-nog-geen-aannemer-voor-parkeergarage/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Vertraging voor Peperstraat: nog geen aannemer voor parkeergarage"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/nog-geen-aannemer-voor-bouw-parkeergarage-peperstraat",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-26T13:00:00.000Z",
+          "type": null,
+          "titel": "Nog geen aannemer voor bouw parkeergarage Peperstraat"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/opening-oostzijde-bij-peperstraat-weekje-uitgesteld/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Opening Oostzijde bij Peperstraat weekje uitgesteld"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/sport/komend-voorjaar-opknapronde-voor-voetbalkooien",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-09T11:00:00.000Z",
+          "type": null,
+          "titel": "Komend voorjaar opknapronde voor voetbalkooien"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/kruising-peperstraat-oostzijde-weer-open/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-10T23:00:00.000Z",
+          "type": null,
+          "titel": "Kruising Peperstraat – Oostzijde weer open"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/creatieve-oplossing-schuin-oversteken-bij-savornin-lohmanstraat/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "type": null,
+          "titel": "Creatieve oplossing: schuin oversteken bij Savornin Lohmanstraat…"
         }
       ]
     },
@@ -621,100 +720,6 @@
           "datum": "2026-12-11T23:00:00.000Z",
           "type": null,
           "titel": "Nieuwe bushaltes in Zaanstad: Zaaneiland krijgt busverbinding"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/het-blauwe-pand-dichtgespijkerd/",
-      "kop": "Het Blauwe Pand dichtgespijkerd",
-      "meting": {
-        "stukken": 11,
-        "media": 2,
-        "mediaStukken": 7,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 10,
-        "eerste": "2026-11-16T23:00:00.000Z",
-        "laatste": "2026-12-10T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/het-blauwe-pand-dichtgespijkerd/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-16T23:00:00.000Z",
-          "type": null,
-          "titel": "Het Blauwe Pand dichtgespijkerd"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-75cfc9",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-18T10:09:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Zaandam"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-20-50e4a1",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-20T07:57:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Zaandam"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-21-1011e7",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-21T09:06:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Zaandam"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-24-326b02",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-24T16:45:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Zaandam"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/gele-biggen-op-savornin-lohmanstraat/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "type": null,
-          "titel": "Gele biggen op Savornin Lohmanstraat"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/vertraging-voor-peperstraat-nog-geen-aannemer-voor-parkeergarage/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "type": null,
-          "titel": "Vertraging voor Peperstraat: nog geen aannemer voor parkeergarage"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/nog-geen-aannemer-voor-bouw-parkeergarage-peperstraat",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-26T13:00:00.000Z",
-          "type": null,
-          "titel": "Nog geen aannemer voor bouw parkeergarage Peperstraat"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/opening-oostzijde-bij-peperstraat-weekje-uitgesteld/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Opening Oostzijde bij Peperstraat weekje uitgesteld"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/sport/komend-voorjaar-opknapronde-voor-voetbalkooien",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-09T11:00:00.000Z",
-          "type": null,
-          "titel": "Komend voorjaar opknapronde voor voetbalkooien"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/kruising-peperstraat-oostzijde-weer-open/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-10T23:00:00.000Z",
-          "type": null,
-          "titel": "Kruising Peperstraat – Oostzijde weer open"
         }
       ]
     },
@@ -1606,33 +1611,40 @@
       ]
     },
     {
-      "id": "b:https://zaanstad.nieuws.nl/112/branden-in-woning-en-drie-geparkeerde-autos-in-zaandam",
-      "kop": "Branden in woning en drie geparkeerde auto's in Zaandam",
+      "id": "n:https://www.deorkaan.nl/zaanstad-weer-voor-de-rechter-over-vergunningen-glazenwassers/",
+      "kop": "Zaanstad weer voor de rechter over vergunningen glazenwassers",
       "meting": {
-        "stukken": 2,
+        "stukken": 3,
         "media": 2,
         "mediaStukken": 2,
         "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 1,
-        "eerste": "2026-11-13T09:15:00.000Z",
-        "laatste": "2026-11-13T15:17:06.529Z"
+        "onafhankelijk": 3,
+        "dagen": 2,
+        "eerste": "2026-12-08T23:00:00.000Z",
+        "laatste": "2026-12-13T09:58:00.000Z"
       },
       "routes": [],
       "leden": [
         {
-          "k": "b:https://zaanstad.nieuws.nl/112/branden-in-woning-en-drie-geparkeerde-autos-in-zaandam",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-13T09:15:00.000Z",
-          "type": "incident",
-          "titel": "Branden in woning en drie geparkeerde auto's in Zaandam"
+          "k": "n:https://www.deorkaan.nl/zaanstad-weer-voor-de-rechter-over-vergunningen-glazenwassers/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad weer voor de rechter over vergunningen glazenwassers"
         },
         {
-          "k": "n:https://www.deorkaan.nl/drie-autos-verwoest-door-felle-brand-in-zaandam/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-13T15:17:06.529Z",
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/189d665c-a573-4275-830f-12b2b64dcb14",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-12-08T23:00:00.000Z",
           "type": null,
-          "titel": "Drie auto’s verwoest door felle brand in Zaandam"
+          "titel": "Rechterlijke toets exploitatievergunning-vestiging glazenwassers"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/aanpak-glazenwassers-nu-landelijk-op-tafel-na-zaanse-primeur",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-13T09:58:00.000Z",
+          "type": null,
+          "titel": "Aanpak glazenwassers nu landelijk op tafel na Zaanse primeur"
         }
       ]
     },
