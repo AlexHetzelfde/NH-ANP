@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-13T13:10:27.059Z",
+  "gegenereerdOp": "2026-12-14T04:58:24.891Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 892,
-    "verhalen": 653,
-    "metMeerStukken": 106,
+    "stukken": 889,
+    "verhalen": 651,
+    "metMeerStukken": 105,
     "bijgesneden": 1,
     "teGroot": 0,
-    "aiGevraagd": 18,
+    "aiGevraagd": 13,
     "aiBanden": 0,
-    "metRoute": 2,
+    "metRoute": 0,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 4
@@ -29,13 +29,7 @@
         "eerste": "2026-11-17T15:43:55.000Z",
         "laatste": "2026-12-12T23:00:00.000Z"
       },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 25 dagen met stukken op 11 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
+      "routes": [],
       "leden": [
         {
           "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Kruispunt_Wibautstraat_Thorbeckeweg_N516_in_Zaandam_4_maanden_dicht_wegens_werkzaamheden",
@@ -127,113 +121,6 @@
           "datum": "2026-12-12T23:00:00.000Z",
           "type": null,
           "titel": "Brug weg… 🎥 / 📸"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/het-blauwe-pand-dichtgespijkerd/",
-      "kop": "Het Blauwe Pand dichtgespijkerd",
-      "meting": {
-        "stukken": 12,
-        "media": 2,
-        "mediaStukken": 8,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 11,
-        "eerste": "2026-11-16T23:00:00.000Z",
-        "laatste": "2026-12-12T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 26 dagen met stukken op 11 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/het-blauwe-pand-dichtgespijkerd/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-16T23:00:00.000Z",
-          "type": null,
-          "titel": "Het Blauwe Pand dichtgespijkerd"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-75cfc9",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-18T10:09:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Zaandam"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-20-50e4a1",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-20T07:57:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Zaandam"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-21-1011e7",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-21T09:06:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Zaandam"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-24-326b02",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-24T16:45:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Zaandam"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/gele-biggen-op-savornin-lohmanstraat/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "type": null,
-          "titel": "Gele biggen op Savornin Lohmanstraat"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/vertraging-voor-peperstraat-nog-geen-aannemer-voor-parkeergarage/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "type": null,
-          "titel": "Vertraging voor Peperstraat: nog geen aannemer voor parkeergarage"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/nog-geen-aannemer-voor-bouw-parkeergarage-peperstraat",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-26T13:00:00.000Z",
-          "type": null,
-          "titel": "Nog geen aannemer voor bouw parkeergarage Peperstraat"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/opening-oostzijde-bij-peperstraat-weekje-uitgesteld/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Opening Oostzijde bij Peperstraat weekje uitgesteld"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/sport/komend-voorjaar-opknapronde-voor-voetbalkooien",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-09T11:00:00.000Z",
-          "type": null,
-          "titel": "Komend voorjaar opknapronde voor voetbalkooien"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/kruising-peperstraat-oostzijde-weer-open/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-10T23:00:00.000Z",
-          "type": null,
-          "titel": "Kruising Peperstraat – Oostzijde weer open"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/creatieve-oplossing-schuin-oversteken-bij-savornin-lohmanstraat/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-12T23:00:00.000Z",
-          "type": null,
-          "titel": "Creatieve oplossing: schuin oversteken bij Savornin Lohmanstraat…"
         }
       ]
     },
@@ -526,44 +413,6 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/albert-heijn-marktplein-wormerveer-ruim-twee-weken-dicht-winkel-wordt-40-procent-groter/",
-      "kop": "Albert Heijn Marktplein Wormerveer ruim twee weken dicht, winkel wordt 40 procent groter",
-      "meting": {
-        "stukken": 3,
-        "media": 3,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 2,
-        "eerste": "2026-11-13T23:00:00.000Z",
-        "laatste": "2026-12-08T12:37:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/albert-heijn-marktplein-wormerveer-ruim-twee-weken-dicht-winkel-wordt-40-procent-groter/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-13T23:00:00.000Z",
-          "type": null,
-          "titel": "Albert Heijn Marktplein Wormerveer ruim twee weken dicht, winkel word…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vernieuwde-en-vergrote-winkel-albert-heijn-open-in-wormerveer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-08T12:29:00.000Z",
-          "type": null,
-          "titel": "Vernieuwde en vergrote winkel Albert Heijn open in Wormerveer"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514895/albert-heijn-op-marktplein-in-wormerveer-is-weer-geopend-dit-is-er-veranderd",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-08T12:37:00.000Z",
-          "type": null,
-          "titel": "Albert Heijn op Marktplein in Wormerveer is weer geopend: dit is er v…"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/lintjes-voor-fabriek-vrijwilligers/",
       "kop": "Lintjes voor Fabriek-vrijwilligers",
       "meting": {
@@ -720,6 +569,107 @@
           "datum": "2026-12-11T23:00:00.000Z",
           "type": null,
           "titel": "Nieuwe bushaltes in Zaanstad: Zaaneiland krijgt busverbinding"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/het-blauwe-pand-dichtgespijkerd/",
+      "kop": "Het Blauwe Pand dichtgespijkerd",
+      "meting": {
+        "stukken": 12,
+        "media": 2,
+        "mediaStukken": 8,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 11,
+        "eerste": "2026-11-16T23:00:00.000Z",
+        "laatste": "2026-12-12T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/het-blauwe-pand-dichtgespijkerd/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-16T23:00:00.000Z",
+          "type": null,
+          "titel": "Het Blauwe Pand dichtgespijkerd"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-75cfc9",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-18T10:09:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-20-50e4a1",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-20T07:57:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-21-1011e7",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-21T09:06:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-24-326b02",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T16:45:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/gele-biggen-op-savornin-lohmanstraat/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Gele biggen op Savornin Lohmanstraat"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/vertraging-voor-peperstraat-nog-geen-aannemer-voor-parkeergarage/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Vertraging voor Peperstraat: nog geen aannemer voor parkeergarage"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/nog-geen-aannemer-voor-bouw-parkeergarage-peperstraat",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-26T13:00:00.000Z",
+          "type": null,
+          "titel": "Nog geen aannemer voor bouw parkeergarage Peperstraat"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/opening-oostzijde-bij-peperstraat-weekje-uitgesteld/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Opening Oostzijde bij Peperstraat weekje uitgesteld"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/sport/komend-voorjaar-opknapronde-voor-voetbalkooien",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-09T11:00:00.000Z",
+          "type": null,
+          "titel": "Komend voorjaar opknapronde voor voetbalkooien"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/kruising-peperstraat-oostzijde-weer-open/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-10T23:00:00.000Z",
+          "type": null,
+          "titel": "Kruising Peperstraat – Oostzijde weer open"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/creatieve-oplossing-schuin-oversteken-bij-savornin-lohmanstraat/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "type": null,
+          "titel": "Creatieve oplossing: schuin oversteken bij Savornin Lohmanstraat…"
         }
       ]
     },
@@ -905,6 +855,65 @@
       ]
     },
     {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/249a96a7-738c-4ec8-9b71-d4674ddb9e1c",
+      "kop": "Verzoek om spreektijd en verspreiding stukken TAETS – Zaanstad Beraad 17 november, agendapunt 5",
+      "meting": {
+        "stukken": 6,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 3,
+        "eerste": "2026-11-16T23:00:00.000Z",
+        "laatste": "2026-12-03T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/249a96a7-738c-4ec8-9b71-d4674ddb9e1c",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-16T23:00:00.000Z",
+          "type": null,
+          "titel": "Verzoek om spreektijd en verspreiding stukken TAETS – Zaanstad Beraad…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-16T23:00:00.000Z",
+          "type": null,
+          "titel": "Schriftelijke inspraak agenda-initiatief Evenementen op de Hemkade en…"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-bbd5c0",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-18T08:05:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/evenementen-op-hembrugterrein-niet-ter-discussie-",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-18T14:00:00.000Z",
+          "type": null,
+          "titel": "Evenementen op Hembrugterrein niet ter discussie; afwikkeling wel"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/cda-dz-kan-je-feesten-en-wonen-op-hembrugterrein/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Feesten én wonen op Hembrugterrein (met ‘aanvaardbare overlast’)"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaanstad-verdedigt-vergunningvrije-status-music-on-by-night/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-03T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad verdedigt vergunningvrije status Music On By Night"
+        }
+      ]
+    },
+    {
       "id": "b:https://zaanstad.nieuws.nl/gemeente/russische-buurt-wil-poller-houden-truc-voor-247-opening-busbrug",
       "kop": "Russische Buurt wil poller houden; truc voor 24/7 opening busbrug",
       "meting": {
@@ -964,54 +973,68 @@
       ]
     },
     {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09",
-      "kop": "Schriftelijke inspraak agenda-initiatief Evenementen op de Hemkade en het Hembrugterrein",
+      "id": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-ayasofia-moskee-woningsluiting-parkrijklaan/",
+      "kop": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan",
       "meting": {
-        "stukken": 5,
+        "stukken": 6,
         "media": 2,
-        "mediaStukken": 3,
+        "mediaStukken": 5,
         "echo": 0,
-        "onafhankelijk": 4,
-        "dagen": 3,
-        "eerste": "2026-11-16T23:00:00.000Z",
-        "laatste": "2026-12-03T23:00:00.000Z"
+        "onafhankelijk": 3,
+        "dagen": 5,
+        "eerste": "2026-12-06T23:00:00.000Z",
+        "laatste": "2026-12-13T15:00:00.000Z"
       },
       "routes": [],
       "leden": [
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d39bb1f7-1061-4d1c-8ee5-da7a05ef8d09",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-16T23:00:00.000Z",
+          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-ayasofia-moskee-woningsluiting-parkrijklaan/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
           "type": null,
-          "titel": "Schriftelijke inspraak agenda-initiatief Evenementen op de Hemkade en…"
+          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
         },
         {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-bbd5c0",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-18T08:05:00.000Z",
+          "k": "n:https://www.deorkaan.nl/buurt-klaagt-over-parkeeroverlast-moskee-kogerveld-denkt-mee/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-08T23:00:00.000Z",
           "type": null,
-          "titel": "Stroomstoring in Zaandam"
+          "titel": "Buurt klaagt over parkeeroverlast, moskee Kogerveld denkt mee"
         },
         {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/evenementen-op-hembrugterrein-niet-ter-discussie-",
+          "k": "a:e6273eef19",
+          "bron": "zaanstad-hoorzittingen",
+          "datum": "2026-12-10T06:46:37.324Z",
+          "type": null,
+          "titel": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3cbb4e62-724b-4b5f-a173-e47c89043066",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-10T23:58:06.292Z",
+          "type": null,
+          "titel": "Schriftelijke vragen: Artikel 51 vragen PVV Wel uitbreiden, geen extr…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/woning-assendelft-zes-maanden-op-slot-vanwege-drugs",
           "bron": "zaanstad-nieuws",
-          "datum": "2026-11-18T14:00:00.000Z",
+          "datum": "2026-12-11T15:05:00.000Z",
           "type": null,
-          "titel": "Evenementen op Hembrugterrein niet ter discussie; afwikkeling wel"
+          "titel": "Woning Assendelft zes maanden op slot vanwege drugs"
         },
         {
-          "k": "n:https://www.deorkaan.nl/cda-dz-kan-je-feesten-en-wonen-op-hembrugterrein/",
+          "k": "n:https://www.deorkaan.nl/woning-parkrijklaan-assendelft-zes-maanden-dicht-na-drugsvondst/",
           "bron": "DeOrkaan",
-          "datum": "2026-11-18T23:00:00.000Z",
-          "type": null,
-          "titel": "Feesten én wonen op Hembrugterrein (met ‘aanvaardbare overlast’)"
+          "datum": "2026-12-11T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Woning Parkrijklaan Assendelft zes maanden dicht na drugsvondst"
         },
         {
-          "k": "n:https://www.deorkaan.nl/zaanstad-verdedigt-vergunningvrije-status-music-on-by-night/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-03T23:00:00.000Z",
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/pvv-trekt-van-leer-tegen-nieuwbouw-ayasofya-moskee",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-13T15:00:00.000Z",
           "type": null,
-          "titel": "Zaanstad verdedigt vergunningvrije status Music On By Night"
+          "titel": "PVV trekt van leer tegen nieuwbouw Ayasofya-moskee"
         }
       ]
     },
@@ -1116,65 +1139,6 @@
           "datum": "2026-12-09T23:00:00.000Z",
           "type": null,
           "titel": "Megabatterij Wijdewormer: wat levert die ons eigenlijk op?"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-ayasofia-moskee-woningsluiting-parkrijklaan/",
-      "kop": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 4,
-        "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-11T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-ayasofia-moskee-woningsluiting-parkrijklaan/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/buurt-klaagt-over-parkeeroverlast-moskee-kogerveld-denkt-mee/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-08T23:00:00.000Z",
-          "type": null,
-          "titel": "Buurt klaagt over parkeeroverlast, moskee Kogerveld denkt mee"
-        },
-        {
-          "k": "a:e6273eef19",
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-12-10T06:46:37.324Z",
-          "type": null,
-          "titel": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de…"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3cbb4e62-724b-4b5f-a173-e47c89043066",
-          "bron": "zaanstad-schriftelijke-vragen",
-          "datum": "2026-12-10T23:58:06.292Z",
-          "type": null,
-          "titel": "Schriftelijke vragen: Artikel 51 vragen PVV Wel uitbreiden, geen extr…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/woning-assendelft-zes-maanden-op-slot-vanwege-drugs",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-11T15:05:00.000Z",
-          "type": null,
-          "titel": "Woning Assendelft zes maanden op slot vanwege drugs"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/woning-parkrijklaan-assendelft-zes-maanden-dicht-na-drugsvondst/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
-          "type": "incident",
-          "titel": "Woning Parkrijklaan Assendelft zes maanden dicht na drugsvondst"
         }
       ]
     },
@@ -1339,7 +1303,7 @@
           "k": "n:https://www.deorkaan.nl/brand-in-appartement-boven-obs-de-eendragt-in-wormer/",
           "bron": "DeOrkaan",
           "datum": "2026-11-29T23:00:00.000Z",
-          "type": "incident",
+          "type": null,
           "titel": "Brand in appartement boven OBS De Eendragt in Wormer"
         }
       ]
@@ -1553,7 +1517,7 @@
           "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-dood-ana-maria-fataal-ongeval-kleine-tocht/",
           "bron": "DeOrkaan",
           "datum": "2026-11-29T23:00:00.000Z",
-          "type": "incident",
+          "type": null,
           "titel": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht"
         },
         {
@@ -1569,44 +1533,6 @@
           "datum": "2026-12-04T13:36:00.000Z",
           "type": null,
           "titel": "Eisen tegen drie betrokkenen bij moord in Zaandam bekend"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/zaanstad-trekt-noodzaak-hoogspanningsproject-in-twijfel-voor-wie-is-al-die-stroom-nodig/",
-      "kop": "Zaanstad trekt noodzaak hoogspanningsproject in twijfel: voor wie is al die stroom nodig?",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-12-01T23:00:00.000Z",
-        "laatste": "2026-12-06T14:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/zaanstad-trekt-noodzaak-hoogspanningsproject-in-twijfel-voor-wie-is-al-die-stroom-nodig/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-01T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad trekt noodzaak hoogspanningsproject in twijfel: voor wie is…"
-        },
-        {
-          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_vraagt_om_zorgvuldige_inpassing_nieuwe_hoogspanningsverbinding_Noord_Holland_Noord",
-          "bron": "nh-actueel",
-          "datum": "2026-12-03T16:04:37.000Z",
-          "type": null,
-          "titel": "Provincie vraagt om zorgvuldige inpassing nieuwe hoogspanningsverbind…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/zaanstad-fel-tegen-trace-380-kv-verbinding-nh-milder-van-toon",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-06T14:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad fel tegen tracé 380 kV-verbinding; NH milder van toon"
         }
       ]
     },
@@ -1678,6 +1604,68 @@
           "titel": "Zaandamse zeiler (62) levenloos gevonden op Duits eiland"
         }
       ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/dit-komt-aan-de-czarinastraat-voormalige-fondue-fondue-bouwmarathon/",
+      "kop": "Dit komt aan de Czarinastraat (voormalige Fondue & Fondue) #bouwmarathon",
+      "meting": {
+        "stukken": 2,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 2,
+        "eerste": "2026-11-17T23:00:00.000Z",
+        "laatste": "2026-12-09T15:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/dit-komt-aan-de-czarinastraat-voormalige-fondue-fondue-bouwmarathon/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Dit komt aan de Czarinastraat (voormalige Fondue & Fondue) #bouwmarat…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/geen-vergunning-voor-verbouwing-al-gesloopte-voormalige-coffeeshop",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-09T15:00:00.000Z",
+          "type": null,
+          "titel": "Geen vergunning voor verbouwing al gesloopte voormalige coffeeshop"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/westzaan-weer-sint-dorp/",
+      "kop": "Westzaan weer Sint-dorp 🎥",
+      "meting": {
+        "stukken": 2,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 2,
+        "eerste": "2026-11-17T23:00:00.000Z",
+        "laatste": "2026-11-18T09:10:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/westzaan-weer-sint-dorp/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Westzaan weer Sint-dorp 🎥"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512870/van-banketletters-tot-cadeautasjes-sinterklaasmuseum-in-westzaan-toont-inpakpapier-door-de-jaren-heen",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-18T09:10:00.000Z",
+          "type": null,
+          "titel": "Van banketletters tot cadeautasjes: Sinterklaasmuseum in Westzaan too…"
+        }
+      ]
     }
   ],
   "aiVeto": {},
@@ -1744,10 +1732,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-11-30": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
     "2026-12-01": {
       "nieuwRood": [],
       "zonderDoel": []
@@ -1809,6 +1793,10 @@
       "zonderDoel": []
     },
     "2026-12-13": {
+      "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2026-12-14": {
       "nieuwRood": [],
       "zonderDoel": []
     }
