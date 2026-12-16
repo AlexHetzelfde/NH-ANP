@@ -1,17 +1,17 @@
 {
-  "gegenereerdOp": "2026-12-15T16:41:07.638Z",
+  "gegenereerdOp": "2026-12-16T07:58:12.187Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 952,
-    "verhalen": 712,
-    "metMeerStukken": 109,
+    "stukken": 956,
+    "verhalen": 715,
+    "metMeerStukken": 110,
     "bijgesneden": 2,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
     "metRoute": 4,
-    "nieuwRood": 1,
+    "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 5
   },
@@ -365,14 +365,14 @@
       "id": "n:https://www.deorkaan.nl/schiphol-poller-en-zaanse-schans-in-de-week-van-de-orkaan/",
       "kop": "Schiphol, poller en Zaanse Schans in de Week van De Orkaan 🎧",
       "meting": {
-        "stukken": 10,
+        "stukken": 11,
         "media": 3,
-        "mediaStukken": 7,
+        "mediaStukken": 8,
         "echo": 1,
         "onafhankelijk": 5,
-        "dagen": 6,
+        "dagen": 7,
         "eerste": "2026-11-27T23:00:00.000Z",
-        "laatste": "2026-12-10T08:00:00.000Z"
+        "laatste": "2026-12-14T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -445,6 +445,13 @@
           "datum": "2026-12-10T08:00:00.000Z",
           "type": null,
           "titel": "Fluxus heet vanaf 2027 Cultuurbedrijf Zaanstad, met drie nieuwe labels"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/merel-kingma-nieuwe-d66-wethouder/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-14T23:00:00.000Z",
+          "type": null,
+          "titel": "Merel Kingma nieuwe D66-wethouder"
         }
       ]
     },
@@ -1733,10 +1740,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-12-02": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
     "2026-12-03": {
       "nieuwRood": [],
       "zonderDoel": []
@@ -1811,6 +1814,10 @@
           "verhaal": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/620cdfc3-9c82-4018-ab03-3129661ef80f"
         }
       ],
+      "zonderDoel": []
+    },
+    "2026-12-16": {
+      "nieuwRood": [],
       "zonderDoel": []
     }
   }
