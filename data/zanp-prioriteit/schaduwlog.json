@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-16T07:58:12.187Z",
+  "gegenereerdOp": "2026-12-16T18:51:01.827Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,42 +10,42 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 3,
-      "lokaal": 3,
-      "opgehaald": 0,
+      "werklijst": 25,
+      "lokaal": 23,
+      "opgehaald": 2,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 1,
-    "vergeten": 0,
-    "tekstenOpgeruimd": 1,
+    "bewijsNieuw": 9,
+    "vergeten": 8,
+    "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 737,
-    "bewijsStukken": 252,
-    "kandidaten": 28,
-    "metAnker": 28,
+    "stukken": 756,
+    "bewijsStukken": 259,
+    "kandidaten": 41,
+    "metAnker": 41,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
-      "boven": 1,
+      "boven": 0,
       "wacht": 0,
       "onderdrukt": 0,
       "veto": 0,
-      "nieuwRood": 1,
+      "nieuwRood": 0,
       "noodrem": false
     },
     "rood": 10,
     "verhalen": {
-      "stukken": 956,
-      "verhalen": 715,
-      "metMeerStukken": 110,
+      "stukken": 982,
+      "verhalen": 731,
+      "metMeerStukken": 113,
       "bijgesneden": 2,
       "teGroot": 0,
       "aiGevraagd": 24,
       "aiBanden": 0,
-      "metRoute": 4,
+      "metRoute": 8,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 5
@@ -56,12 +56,12 @@
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Ge_Frankentunnel_in_Zaandam_geopend_betere_doorstroom_op_de_Thorbeckeweg_N516",
       "soort": "nieuws",
       "kop": "Gé Frankentunnel in Zaandam geopend: betere doorstroom op de Thorbeckeweg (N516)",
-      "S": 0.53,
-      "Sa": 0.53,
+      "S": 0.52,
+      "Sa": 0.52,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.67,
-      "Kp": 0.45,
+      "K": 0.66,
+      "Kp": 0.44,
       "n": 6,
       "dagen": 6,
       "bronnen": 2,
@@ -69,8 +69,8 @@
         "frankentunnel",
         "thorbeckeweg",
         "dorstrom",
-        "beter",
         "geopend",
+        "beter",
         "avant",
         "verkersdruk",
         "n516",
@@ -117,11 +117,55 @@
       ]
     },
     {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/24f7b349-9a74-4509-be8c-017a669fa78e",
+      "soort": "nieuws",
+      "kop": "Kadernota 2028 Recreatieschap Twiske-Waterland ter kennisname aan raden en staten",
+      "S": 0.44,
+      "Sa": 0.44,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.7,
+      "Kp": 0.54,
+      "n": 3,
+      "dagen": 3,
+      "bronnen": 2,
+      "ankers": [
+        "recreatieschap",
+        "twisk",
+        "kadernota",
+        "waterland",
+        "raden"
+      ],
+      "bewijs": [
+        {
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-11-23T16:00:54.475Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Schriftelijke vragen: Artikel 51-vragen POV inzake Opname Jagersveld in de Gemeenschappelijke Regeling (GR) Twiske-Waterland (TW-WL)"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Bestuursmededeling raden en Staten nav vergadering Algemeen Bestuur recreatieschap Twiske-Waterland"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "c": 0.93,
+          "plek": "kop",
+          "titel": "Verzoek tot behandeling zienswijze kadernota Recreatieschap Alkmaarder- en Uitgeestermeer 2028"
+        }
+      ]
+    },
+    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f7aa0447-81ca-491e-b6d6-018fed315d6f",
       "soort": "nieuws",
       "kop": "Brandbrief aan gemeenteraad: 'Behoud de bomen aan de Rondweg Westerkoog'",
-      "S": 0.43,
-      "Sa": 0.43,
+      "S": 0.41,
+      "Sa": 0.41,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 1,
@@ -158,12 +202,12 @@
       "key": "a:e6273eef19",
       "soort": "agenda",
       "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
-      "S": 0.28,
-      "Sa": 0.28,
+      "S": 0.27,
+      "Sa": 0.27,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.44,
-      "Kp": 0.16,
+      "Kp": 0.15,
       "n": 2,
       "dagen": 2,
       "bronnen": 1,
@@ -192,11 +236,11 @@
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Omgevingsvisie_vastgesteld",
       "soort": "nieuws",
       "kop": "Omgevingsvisie vastgesteld",
-      "S": 0.26,
-      "Sa": 0.26,
+      "S": 0.25,
+      "Sa": 0.25,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.37,
+      "K": 0.36,
       "Kp": 0,
       "n": 1,
       "dagen": 1,
@@ -215,14 +259,74 @@
       ]
     },
     {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/2dc9d0a5-c84a-4aeb-9cf8-d2c5aafa1c4b",
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/1eb7ce7c-261d-487c-8a88-7654912c4fdb",
       "soort": "nieuws",
-      "kop": "Omgevingsvergunning Peperstraat fase 2 bouw 216 woningen met commerciële ruimten en horeca",
+      "kop": "nieuwsbrief / december 2026 / nummer 04",
       "S": 0.25,
       "Sa": 0.25,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.68,
+      "K": 0.08,
+      "Kp": 0.08,
+      "n": 5,
+      "dagen": 4,
+      "bronnen": 2,
+      "ankers": [
+        "erfgoed",
+        "culturel",
+        "steunpunt",
+        "moinord",
+        "afzender",
+        "advie",
+        "mailchi"
+      ],
+      "bewijs": [
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-18T23:00:00.000Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Nog 1 week tot De Corner VrijMiBo...Meld je snel aan!"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Aanmelding voor dé Zaanse Nieuwjaarsbijeenkomst geopend!"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Platform31 Nieuwsbrief | 10 december 2026"
+        },
+        {
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Nieuwsbrief 15 - De laatste ronde!"
+        },
+        {
+          "bron": "nh-actueel",
+          "datum": "2026-12-14T09:58:20.000Z",
+          "c": 0.27,
+          "plek": "tekst",
+          "titel": "38 rijksmonumenten ontvangen subsidie voor restauratie"
+        }
+      ]
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/2dc9d0a5-c84a-4aeb-9cf8-d2c5aafa1c4b",
+      "soort": "nieuws",
+      "kop": "Omgevingsvergunning Peperstraat fase 2 bouw 216 woningen met commerciële ruimten en horeca",
+      "S": 0.24,
+      "Sa": 0.24,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.67,
       "Kp": 0.31,
       "n": 2,
       "dagen": 2,
@@ -258,8 +362,8 @@
       "Sa": 0.2,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.5,
-      "Kp": 0.34,
+      "K": 0.49,
+      "Kp": 0.33,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -284,8 +388,8 @@
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
       "soort": "nieuws",
       "kop": "38 rijksmonumenten ontvangen subsidie voor restauratie",
-      "S": 0.2,
-      "Sa": 0.2,
+      "S": 0.19,
+      "Sa": 0.19,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.17,
@@ -314,8 +418,8 @@
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_reserveert_2_9_miljoen_voor_betaalbare_woningbouw_en_duurzame_bereikbaarheid_Schagen_Oost",
       "soort": "nieuws",
       "kop": "Provincie reserveert € 2,9 miljoen voor betaalbare woningbouw en duurzame bereikbaarheid Schagen Oost",
-      "S": 0.17,
-      "Sa": 0.17,
+      "S": 0.16,
+      "Sa": 0.16,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.81,
@@ -349,7 +453,7 @@
       "Sa": 0.13,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.48,
+      "K": 0.47,
       "Kp": 0.29,
       "n": 2,
       "dagen": 2,
@@ -424,44 +528,6 @@
       ]
     },
     {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/1eb7ce7c-261d-487c-8a88-7654912c4fdb",
-      "soort": "nieuws",
-      "kop": "nieuwsbrief / december 2026 / nummer 04",
-      "S": 0.1,
-      "Sa": 0.1,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.08,
-      "Kp": 0.08,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 1,
-      "ankers": [
-        "erfgoed",
-        "culturel",
-        "steunpunt",
-        "moinord",
-        "advie",
-        "mailchi"
-      ],
-      "bewijs": [
-        {
-          "bron": "nh-actueel",
-          "datum": "2026-11-16T16:16:53.000Z",
-          "c": 0.68,
-          "plek": "intro",
-          "titel": "Nieuwe archeologische kroniek bundelt kennis uit de bodem"
-        },
-        {
-          "bron": "nh-actueel",
-          "datum": "2026-12-14T09:58:20.000Z",
-          "c": 0.27,
-          "plek": "tekst",
-          "titel": "38 rijksmonumenten ontvangen subsidie voor restauratie"
-        }
-      ]
-    },
-    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/54262c3a-a087-466e-adec-96817445dc60",
       "soort": "nieuws",
       "kop": "Schriftelijke vragen: Artikel 51 vragen PVV Wel uitbreiden, geen extra parkeerplaatsen",
@@ -469,8 +535,8 @@
       "Sa": 0.06,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.29,
-      "Kp": 0.19,
+      "K": 0.28,
+      "Kp": 0.18,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -489,6 +555,33 @@
       ]
     },
     {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-16-7ca80e",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Oostzaan",
+      "S": 0.04,
+      "Sa": 0.04,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.65,
+      "Kp": 0.51,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "grashof",
+        "lisweg"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-11-22T23:00:00.000Z",
+          "c": 0.63,
+          "plek": "intro",
+          "titel": "Groetjes uit de Villa – deel 6: Huub (‘Ik ben mijn hoofd kwijt’)"
+        }
+      ]
+    },
+    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/ef9e33c6-6d1f-4afc-8dbb-b2d1e6331d13",
       "soort": "nieuws",
       "kop": "Inkoop Wmo maatwerk 2028",
@@ -496,8 +589,8 @@
       "Sa": 0.02,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.07,
-      "Kp": 0.04,
+      "K": 0.06,
+      "Kp": 0.03,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -532,8 +625,8 @@
       "ankers": [
         "delegatiebesluit",
         "radsvergadering",
-        "algeme",
         "anbiedingsbrief",
+        "algeme",
         "vaststel",
         "sprektijd",
         "participatiewet",
@@ -570,8 +663,7 @@
         "kostenpost",
         "motor",
         "cultur",
-        "westzijd",
-        "bullekerk"
+        "westzijd"
       ],
       "bewijs": []
     },
@@ -591,15 +683,15 @@
       "ankers": [
         "radsvergadering",
         "commissiegriffier",
-        "berad_radzal",
         "vragenur",
+        "berad_radzal",
         "fysiek",
         "radsinformatiesystem",
         "agendapunt",
         "fractie",
         "insprak",
-        "vorzitter",
-        "veld"
+        "veld",
+        "vorzitter"
       ],
       "bewijs": []
     },
@@ -667,6 +759,252 @@
       "bewijs": []
     },
     {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Miljoen_euro_voor_coaching_agrariers",
+      "soort": "nieuws",
+      "kop": "Miljoen euro voor coaching agrariërs",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.15,
+      "Kp": 0.15,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "coaching",
+        "agrarier",
+        "landbouwportal",
+        "anouk",
+        "miljo",
+        "bedrijfsadvie",
+        "begeleiding",
+        "geinteresserd",
+        "tiend"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Onderzoek_geen_totaalverbod_op_gewasbeschermingsmiddelen_in_onderzochte_gebieden",
+      "soort": "nieuws",
+      "kop": "Onderzoek: geen totaalverbod op gewasbeschermingsmiddelen in onderzochte gebieden",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "totalverbod",
+        "gewasbeschermingsmiddel",
+        "kaderrichtlijn",
+        "kennemerland",
+        "onderzocht",
+        "natura",
+        "toegelat",
+        "grondwaterbeschermingsgebied"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Meer_onderzoek_nodig_voor_vervanging_Bernhardbrug",
+      "soort": "nieuws",
+      "kop": "Meer onderzoek nodig voor vervanging Bernhardbrug",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.32,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "bernhardbrug",
+        "vervanging",
+        "bernhardlan",
+        "nieuwportslan"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Campagne_voor_juist_rijgedrag_mini_auto",
+      "soort": "nieuws",
+      "kop": "Campagne voor juist rijgedrag mini-auto",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.64,
+      "Kp": 0.45,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "rijgedrag",
+        "campagn",
+        "mini",
+        "brommobiel",
+        "populairder",
+        "verwarring",
+        "juist",
+        "vervoermiddel",
+        "nogmal"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Bram_Koning_schrijft_en_componeert_het_Noord_Hollandlied",
+      "soort": "nieuws",
+      "kop": "Bram Koning schrijft en componeert het Noord-Hollandlied",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.15,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "hollandlied",
+        "koning",
+        "componert",
+        "bram",
+        "producer"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/d1531700-6ee7-408c-8da1-ad183993148f",
+      "soort": "nieuws",
+      "kop": "Nieuwe onafhankelijke website over het 380 kV-station Assendelft en de lijn naar Middenmeer",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.51,
+      "Kp": 0.23,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "middenmer",
+        "onafhankelijk"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/6fa4500f-7c39-4abd-b857-e59952080dea",
+      "soort": "nieuws",
+      "kop": "SAENZ nieuwsbrief - december 2026",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.23,
+      "Kp": 0.23,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "saenz",
+        "sustainability",
+        "innovation",
+        "sustainabl"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/12a99870-2380-4d5d-8db8-ba6a24e7b5cd",
+      "soort": "nieuws",
+      "kop": "Editie 110 - 'MRA Raads- en Statenleden Bericht' (maandelijks) - 15 december 2026",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "mandelijk",
+        "statenled",
+        "editi"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/bd7b5b5c-1ce9-44d4-9043-c379d4b2f608",
+      "soort": "nieuws",
+      "kop": "Brieven l Begrotingswijziging 2027 en Kaderbrief 2028",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.15,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "begrotingswijziging",
+        "kaderbrief",
+        "briev"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/7873b9b8-3ba0-4b11-b395-2a696f5b6b77",
+      "soort": "nieuws",
+      "kop": "Verzoek tot behandeling zienswijze kadernota Recreatieschap Alkmaarder- en Uitgeestermeer 2028",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.73,
+      "Kp": 0.57,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "alkmarder",
+        "uitgestermer",
+        "kadernota",
+        "recreatieschap",
+        "u20260824"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/b54ccbc9-61cb-4370-8d32-894ff0a69791",
+      "soort": "nieuws",
+      "kop": "Nachtverbinding Amstelveen en ov tijdens jaarwisseling 2026",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.29,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "nachtverbinding",
+        "amstelve",
+        "heuer",
+        "koningsveld",
+        "nachtnet",
+        "yousef",
+        "yaron"
+      ],
+      "bewijs": []
+    },
+    {
       "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Gewijzigde_Omgevingsverordening_Noord_Holland_geldt_vanaf_1_januari",
       "soort": "nieuws",
       "kop": "Gewijzigde Omgevingsverordening Noord-Holland geldt vanaf 1 januari",
@@ -707,8 +1045,7 @@
         "uitvoeringskader",
         "investeringskader",
         "risicomanagement",
-        "verdel",
-        "stat"
+        "verdel"
       ],
       "bewijs": []
     },
@@ -811,8 +1148,8 @@
       "dagen": 0,
       "bronnen": 0,
       "ankers": [
-        "vorkeursvariant",
         "variantenstudi",
+        "vorkeursvariant",
         "antwordbrief",
         "vorgenom",
         "reactiebrief",
@@ -842,30 +1179,10 @@
         "q0muwcdqz",
         "bxozu4b6ia",
         "psjc2iqaig",
+        "afzender",
         "jager",
         "advie",
         "email"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/ac52bc62-cf20-4e62-93c3-7c2157b9aca0",
-      "soort": "nieuws",
-      "kop": "nachtvluchten en coalitie-akkoord",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.1,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "nachtvlucht",
-        "factshet",
-        "definiti",
-        "coaliti"
       ],
       "bewijs": []
     }
@@ -3430,6 +3747,14 @@
         "n": 6,
         "bronnen": 2
       },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/24f7b349-9a74-4509-be8c-017a669fa78e": {
+        "kop": "Kadernota 2028 Recreatieschap Twiske-Waterland ter kennisname aan raden en staten",
+        "S": 0.44,
+        "route": "aanhoudend",
+        "K": 0.7,
+        "n": 3,
+        "bronnen": 2
+      },
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f7aa0447-81ca-491e-b6d6-018fed315d6f": {
         "kop": "Brandbrief aan gemeenteraad: 'Behoud de bomen aan de Rondweg Westerkoog'",
         "S": 0.43,
@@ -3461,6 +3786,14 @@
         "K": 0.68,
         "n": 2,
         "bronnen": 1
+      },
+      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/1eb7ce7c-261d-487c-8a88-7654912c4fdb": {
+        "kop": "nieuwsbrief / december 2026 / nummer 04",
+        "S": 0.25,
+        "route": "aanhoudend",
+        "K": 0.08,
+        "n": 5,
+        "bronnen": 2
       },
       "a:346de8eb3b": {
         "kop": "Geweigerde omgevingsvergunning O2025048257 aanleggen van een in- of uitrit Raaigras 88 Assendelt",
@@ -3502,19 +3835,19 @@
         "n": 3,
         "bronnen": 2
       },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/1eb7ce7c-261d-487c-8a88-7654912c4fdb": {
-        "kop": "nieuwsbrief / december 2026 / nummer 04",
-        "S": 0.1,
-        "route": "aanhoudend",
-        "K": 0.08,
-        "n": 2,
-        "bronnen": 1
-      },
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/54262c3a-a087-466e-adec-96817445dc60": {
         "kop": "Schriftelijke vragen: Artikel 51 vragen PVV Wel uitbreiden, geen extra parkeerplaatsen",
         "S": 0.06,
         "route": "aanhoudend",
         "K": 0.29,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-16-7ca80e": {
+        "kop": "Stroomstoring in Oostzaan",
+        "S": 0.04,
+        "route": "aanhoudend",
+        "K": 0.65,
         "n": 1,
         "bronnen": 1
       },
@@ -3603,22 +3936,6 @@
         "S": 0,
         "route": "geen",
         "K": 0.29,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/17e0dfe3-831c-4565-8d28-79fa4d3a751a": {
-        "kop": "Stedelijke aanpak explosief geweld",
-        "S": 0,
-        "route": "geen",
-        "K": 0.71,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/aa5d849a-048c-4746-b771-eada5691cd15": {
-        "kop": "Bestuurlijke reactie op Jaarbeschouwing 2025 Ombudsman Metropool Amsterdam - Klachtbehandeling 3.0",
-        "S": 0,
-        "route": "geen",
-        "K": 0.36,
         "n": 0,
         "bronnen": 0
       }
