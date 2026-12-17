@@ -1,21 +1,79 @@
 {
-  "gegenereerdOp": "2026-12-17T14:14:30.427Z",
+  "gegenereerdOp": "2026-12-17T19:40:08.754Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 982,
-    "verhalen": 747,
-    "metMeerStukken": 116,
+    "stukken": 992,
+    "verhalen": 756,
+    "metMeerStukken": 118,
     "bijgesneden": 3,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 3,
+    "metRoute": 4,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 5
   },
   "verhalen": [
+    {
+      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
+      "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
+      "meting": {
+        "stukken": 5,
+        "media": 3,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 5,
+        "dagen": 4,
+        "eerste": "2026-11-30T23:00:00.000Z",
+        "laatste": "2026-12-16T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 16 dagen met stukken op 4 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidi…"
+        },
+        {
+          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
+          "bron": "nh-actueel",
+          "datum": "2026-12-01T09:46:33.000Z",
+          "type": null,
+          "titel": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvan…"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514208/noord-holland-komt-plekken-tekort-voor-opvang-asielzoekers",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-01T14:35:00.000Z",
+          "type": null,
+          "titel": "Noord-Holland komt plekken tekort voor opvang asielzoekers"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/nog-vijf-procent-opvangplekken-asielzoekers-te-gaan-in-nh",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-03T14:30:00.000Z",
+          "type": null,
+          "titel": "Nog vijf procent opvangplekken asielzoekers te gaan in NH"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/spreidingswet-zaanstreek-hoeft-geen-extra-asielopvangplaatsen-te-regelen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-16T23:00:00.000Z",
+          "type": null,
+          "titel": "Spreidingswet: Zaanstreek hoeft geen extra asielopvangplaatsen te reg…"
+        }
+      ]
+    },
     {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f3618e7b-a471-457c-bf28-97e387fb3800",
       "kop": "Kennisgeving wethouder Sahin: Vertrek programmadirecteuren Pact Zaandam Oost",
@@ -191,27 +249,20 @@
       ]
     },
     {
-      "id": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Kruispunt_Wibautstraat_Thorbeckeweg_N516_in_Zaandam_4_maanden_dicht_wegens_werkzaamheden",
-      "kop": "Kruispunt Wibautstraat/Thorbeckeweg (N516) in Zaandam 4 maanden dicht wegens werkzaamheden",
+      "id": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
+      "kop": "Verlengde Stellingweg dicht in het weekend; fietstunnel open",
       "meting": {
-        "stukken": 11,
+        "stukken": 10,
         "media": 3,
         "mediaStukken": 10,
         "echo": 0,
-        "onafhankelijk": 4,
-        "dagen": 10,
-        "eerste": "2026-11-17T15:43:55.000Z",
+        "onafhankelijk": 3,
+        "dagen": 9,
+        "eerste": "2026-11-23T14:00:00.000Z",
         "laatste": "2026-12-11T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
-        {
-          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Kruispunt_Wibautstraat_Thorbeckeweg_N516_in_Zaandam_4_maanden_dicht_wegens_werkzaamheden",
-          "bron": "nh-actueel",
-          "datum": "2026-11-17T15:43:55.000Z",
-          "type": null,
-          "titel": "Kruispunt Wibautstraat/Thorbeckeweg (N516) in Zaandam 4 maanden dicht…"
-        },
         {
           "k": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
           "bron": "zaanstad-nieuws",
@@ -1114,51 +1165,6 @@
       ]
     },
     {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
-      "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
-      "meting": {
-        "stukken": 4,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 4,
-        "dagen": 3,
-        "eerste": "2026-11-30T23:00:00.000Z",
-        "laatste": "2026-12-03T14:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-11-30T23:00:00.000Z",
-          "type": null,
-          "titel": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidi…"
-        },
-        {
-          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Noord_Hollandse_gemeenten_bieden_samen_95_procent_van_gevraagde_opvangplekken_voor_de_spreidingswet_aan",
-          "bron": "nh-actueel",
-          "datum": "2026-12-01T09:46:33.000Z",
-          "type": null,
-          "titel": "Noord-Hollandse gemeenten bieden samen 95 procent van gevraagde opvan…"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514208/noord-holland-komt-plekken-tekort-voor-opvang-asielzoekers",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-01T14:35:00.000Z",
-          "type": null,
-          "titel": "Noord-Holland komt plekken tekort voor opvang asielzoekers"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/actueel/nog-vijf-procent-opvangplekken-asielzoekers-te-gaan-in-nh",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-03T14:30:00.000Z",
-          "type": null,
-          "titel": "Nog vijf procent opvangplekken asielzoekers te gaan in NH"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-11-18-75cfc9",
       "kop": "Stroomstoring in Zaandam",
       "meting": {
@@ -1501,40 +1507,40 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/zaanstad-weer-voor-de-rechter-over-vergunningen-glazenwassers/",
-      "kop": "Zaanstad weer voor de rechter over vergunningen glazenwassers",
+      "id": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
+      "kop": "38 rijksmonumenten ontvangen subsidie voor restauratie",
       "meting": {
         "stukken": 3,
         "media": 2,
         "mediaStukken": 2,
         "echo": 0,
         "onafhankelijk": 3,
-        "dagen": 2,
-        "eerste": "2026-12-08T23:00:00.000Z",
-        "laatste": "2026-12-13T09:58:00.000Z"
+        "dagen": 1,
+        "eerste": "2026-12-14T09:58:20.000Z",
+        "laatste": "2026-12-14T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
         {
-          "k": "n:https://www.deorkaan.nl/zaanstad-weer-voor-de-rechter-over-vergunningen-glazenwassers/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-08T23:00:00.000Z",
+          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
+          "bron": "nh-actueel",
+          "datum": "2026-12-14T09:58:20.000Z",
           "type": null,
-          "titel": "Zaanstad weer voor de rechter over vergunningen glazenwassers"
+          "titel": "38 rijksmonumenten ontvangen subsidie voor restauratie"
         },
         {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/189d665c-a573-4275-830f-12b2b64dcb14",
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-12-08T23:00:00.000Z",
-          "type": null,
-          "titel": "Rechterlijke toets exploitatievergunning-vestiging glazenwassers"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/aanpak-glazenwassers-nu-landelijk-op-tafel-na-zaanse-primeur",
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/geld-voor-restauratie-drie-kerken-en-raadhuis-zaandijk",
           "bron": "zaanstad-nieuws",
-          "datum": "2026-12-13T09:58:00.000Z",
+          "datum": "2026-12-14T11:00:00.000Z",
           "type": null,
-          "titel": "Aanpak glazenwassers nu landelijk op tafel na Zaanse primeur"
+          "titel": "Geld voor restauratie drie kerken en Raadhuis Zaandijk"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/half-miljoen-euro-voor-restauratie-voormalig-raadhuis-zaandijk/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-14T23:00:00.000Z",
+          "type": null,
+          "titel": "Half miljoen euro voor restauratie voormalig raadhuis Zaandijk"
         }
       ]
     }

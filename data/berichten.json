@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-17T14:14:30.427Z",
+  "gegenereerdOp": "2026-12-17T19:40:08.754Z",
   "promptVersie": "2026-11-22-batch-tekst6000-kop-soort-tag-checklist-agendapunten",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,112 @@
   ],
   "berichten": [
     {
+      "id": "41226e9c74-v2",
+      "groepId": "41226e9c74",
+      "versie": 2,
+      "url": "https://www.deorkaan.nl/een-kerstboom-met-een-verleden-en-een-toekomst/",
+      "kop": "Bomen over boom: een kerstboom met een verleden (en een toekomst)",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-17T19:40:08.754Z",
+      "heeftTijd": true,
+      "woorden": 712,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-17T19:40:08.754Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
+      "bronTitel": "Bomen over boom: een kerstboom met een verleden (en een toekomst)",
+      "bronLengte": 4027,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "0b6f548469-v1",
+      "groepId": "0b6f548469",
+      "versie": 1,
+      "url": "https://www.stroomstoringkaart.nl/storing/2026/zuidoostbeemster-2026-12-17-655d12",
+      "kop": "Stroomstoring in Zuidoostbeemster",
+      "tekst": null,
+      "rubriek": "112",
+      "tagBron": "bron",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-17T17:07:00.000Z",
+      "heeftTijd": true,
+      "woorden": 44,
+      "afgekapt": false,
+      "bronId": "stroomstoringkaart",
+      "bronNaam": "Stroomstoringkaart: stroomstoringen Zaanstreek-Waterland",
+      "ai": false,
+      "controle": "geen-ai",
+      "eerstGezienOp": "2026-12-17T19:40:08.754Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
+      "bronTitel": "Stroomstoring in Zuidoostbeemster",
+      "bronLengte": 321,
+      "rood": {
+        "sinds": "2026-12-17T19:40:08.754Z",
+        "score": 1,
+        "route": "regel",
+        "reden": "Stroomstoring in Zaanstreek-Waterland",
+        "label": "stroomstoring"
+      }
+    },
+    {
+      "id": "48a69f6cf2-v1",
+      "groepId": "48a69f6cf2",
+      "versie": 1,
+      "url": "https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2026:17336&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken",
+      "kop": "ECLI:NL:RBNHO:2026:17336 Rechtbank Noord-Holland, 11-12-2026, HAA 25/5089",
+      "tekst": null,
+      "rubriek": "REC",
+      "tagBron": "trefwoord",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-12-17T13:17:15.000Z",
+      "heeftTijd": true,
+      "woorden": 905,
+      "afgekapt": true,
+      "bronId": "rechtspraak-noord-holland",
+      "bronNaam": "Rechtspraak — Rechtbank Noord-Holland",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-17T19:40:08.754Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
+      "bronTitel": "ECLI:NL:RBNHO:2026:17336 Rechtbank Noord-Holland, 11-12-2026, HAA 25/5089",
+      "bronLengte": 5997,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon"
+    },
+    {
       "id": "d8fca4b5c9-v1",
       "groepId": "d8fca4b5c9",
       "versie": 1,
@@ -461,7 +567,8 @@
         "route": "regel",
         "reden": "Stroomstoring in Zaanstreek-Waterland",
         "label": "stroomstoring"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "407c28d5a1-v1",
@@ -483,7 +590,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-17T14:14:30.427Z",
-      "gecontroleerdOp": "2026-12-17T14:14:30.427Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
       "bronTitel": "Definitieve geluidproductieplafonds provinciale wegen Noord-Holland vastgesteld",
       "bronLengte": 2717,
       "checklist": {
@@ -498,7 +605,197 @@
         "banen": null,
         "inRegio": false
       },
+      "checklistBron": "patroon",
+      "tagVersie": 2
+    },
+    {
+      "id": "3a3ba9ced6-v1",
+      "groepId": "3a3ba9ced6",
+      "versie": 1,
+      "url": "https://www.rekenkamer.amsterdam.nl/nieuws/we-gaan-onderzoek-doen-naar-het-aardgasvrij-maken-van-bestaande-woningen/",
+      "kop": "We gaan onderzoek doen naar het aardgasvrij maken van bestaande woningen",
+      "tekst": null,
+      "rubriek": "WON",
+      "tagBron": "trefwoord",
+      "herkomst": "officieel",
+      "prio": 4,
+      "tijd": "2026-12-17T09:00:50.000Z",
+      "heeftTijd": true,
+      "woorden": 165,
+      "afgekapt": false,
+      "bronId": "rekenkamer-amsterdam-zaanstad",
+      "bronNaam": "Rekenkamer Amsterdam-Zaanstad — Nieuws",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-17T19:40:08.754Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
+      "bronTitel": "We gaan onderzoek doen naar het aardgasvrij maken van bestaande woningen",
+      "bronLengte": 1061,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
       "checklistBron": "patroon"
+    },
+    {
+      "id": "66fcce716f-v1",
+      "groepId": "66fcce716f",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/rechter-geeft-lets-taste-gelijk-zaanse-vergunningplicht-ter-discussie/",
+      "kop": "Rechter geeft Let’s Taste gelijk: Zaanse vergunningplicht ter discussie",
+      "tekst": null,
+      "rubriek": "REC",
+      "tagBron": "trefwoord",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-16T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 692,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-17T19:40:08.754Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
+      "bronTitel": "Rechter geeft Let’s Taste gelijk: Zaanse vergunningplicht ter discussie",
+      "bronLengte": 4467,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": true,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": true,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 2062,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "3f624406b6-v1",
+      "groepId": "3f624406b6",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/bromfietsster-zwaargewond-door-roodrijder-in-westzaan-automobiliste-krijgt-taakstraf/",
+      "kop": "Bromfietsster zwaargewond door roodrijder in Westzaan: automobiliste krijgt taakstraf",
+      "tekst": null,
+      "rubriek": "REC",
+      "tagBron": "trefwoord",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-16T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 368,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-17T19:40:08.754Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
+      "bronTitel": "Bromfietsster zwaargewond door roodrijder in Westzaan: automobiliste krijgt taakstraf",
+      "bronLengte": 2259,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": true,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "fa077df3e4-v1",
+      "groepId": "fa077df3e4",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/spreidingswet-zaanstreek-hoeft-geen-extra-asielopvangplaatsen-te-regelen/",
+      "kop": "Spreidingswet: Zaanstreek hoeft geen extra asielopvangplaatsen te regelen",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-16T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 686,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-17T19:40:08.754Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
+      "bronTitel": "Spreidingswet: Zaanstreek hoeft geen extra asielopvangplaatsen te regelen",
+      "bronLengte": 4757,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": 550,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
+      "id": "638e904e3c-v1",
+      "groepId": "638e904e3c",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/vertraging-en-tekort-van-e-33-miljoen-dreigen-voor-project-guisweg/",
+      "kop": "Vertraging en tekort van € 33 miljoen dreigen voor project Guisweg",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-16T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 403,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-17T19:40:08.754Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
+      "bronTitel": "Vertraging en tekort van € 33 miljoen dreigen voor project Guisweg",
+      "bronLengte": 2669,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": 210000000,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
     },
     {
       "id": "2218c59387-v1",
@@ -520,7 +817,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-17T14:14:30.427Z",
-      "gecontroleerdOp": "2026-12-17T14:14:30.427Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
       "bronTitel": "Streekdichter Frans Reichardt: Woorden voor gemis 🎥",
       "bronLengte": 1323,
       "checklist": {
@@ -536,7 +833,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "41226e9c74-v1",
@@ -574,7 +872,8 @@
         "inRegio": false
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "3092a76be7-v1",
@@ -596,7 +895,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-17T14:14:30.427Z",
-      "gecontroleerdOp": "2026-12-17T14:14:30.427Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
       "bronTitel": "Zaanse Olifantenpaadjes XXXV: Prins Clausbrug, Wormer (ook een korte)",
       "bronLengte": 1490,
       "checklist": {
@@ -612,7 +911,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "5e57230103-v1",
@@ -634,7 +934,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-17T14:14:30.427Z",
-      "gecontroleerdOp": "2026-12-17T14:14:30.427Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
       "bronTitel": "De Orkaan in 2 minuten: 17 december 🎧",
       "bronLengte": 328,
       "checklist": {
@@ -650,7 +950,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "e4f046090a-v1",
@@ -672,7 +973,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-17T14:14:30.427Z",
-      "gecontroleerdOp": "2026-12-17T14:14:30.427Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
       "bronTitel": "Zaantheater wordt ZAANtheater (en kreeg brasserie)",
       "bronLengte": 1524,
       "checklist": {
@@ -688,7 +989,8 @@
         "inRegio": false
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "f975114ea2-v1",
@@ -710,7 +1012,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-17T14:14:30.427Z",
-      "gecontroleerdOp": "2026-12-17T14:14:30.427Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
       "bronTitel": "De 38e Zaanse fakkeloptocht tegen discriminatie",
       "bronLengte": 2078,
       "checklist": {
@@ -726,7 +1028,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "7ac645e394-v1",
@@ -748,7 +1051,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-17T14:14:30.427Z",
-      "gecontroleerdOp": "2026-12-17T14:14:30.427Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
       "bronTitel": "Waarheen: kerstconcerten, -stallen, -voorstellingen en nog veel meer kerst 🎅🔔",
       "bronLengte": 5993,
       "checklist": {
@@ -764,7 +1067,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "8625a4382a-v1",
@@ -786,7 +1090,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-17T07:05:53.605Z",
-      "gecontroleerdOp": "2026-12-17T14:14:30.427Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
       "bronTitel": "Financieel op eigen benen? Zaanse mannen en vrouwen nog niet gelijk",
       "bronLengte": 4799,
       "checklist": {
@@ -825,7 +1129,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-17T14:14:30.427Z",
-      "gecontroleerdOp": "2026-12-17T14:14:30.427Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
       "bronTitel": "Procesupdate Programma Natuurherstel en stikstofvermindering",
       "bronLengte": 3647,
       "checklist": {
@@ -840,7 +1144,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "498f5213a5-v1",
@@ -894,7 +1199,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-16T18:51:01.827Z",
-      "gecontroleerdOp": "2026-12-17T14:14:30.427Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
       "bronTitel": "Miljoen euro voor coaching agrariërs",
       "bronLengte": 1834,
       "checklist": {
@@ -932,7 +1237,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-16T18:51:01.827Z",
-      "gecontroleerdOp": "2026-12-17T14:14:30.427Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
       "bronTitel": "Onderzoek: geen totaalverbod op gewasbeschermingsmiddelen in onderzochte gebieden",
       "bronLengte": 2181,
       "checklist": {
@@ -970,7 +1275,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-16T18:51:01.827Z",
-      "gecontroleerdOp": "2026-12-17T14:14:30.427Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
       "bronTitel": "Meer onderzoek nodig voor vervanging Bernhardbrug",
       "bronLengte": 2875,
       "checklist": {
@@ -1008,7 +1313,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-16T18:51:01.827Z",
-      "gecontroleerdOp": "2026-12-17T14:14:30.427Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
       "bronTitel": "Campagne voor juist rijgedrag mini-auto",
       "bronLengte": 4032,
       "checklist": {
@@ -1046,7 +1351,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-16T18:51:01.827Z",
-      "gecontroleerdOp": "2026-12-17T14:14:30.427Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
       "bronTitel": "Bram Koning schrijft en componeert het Noord-Hollandlied",
       "bronLengte": 2635,
       "checklist": {
@@ -1095,6 +1400,80 @@
         "label": "stroomstoring"
       },
       "tagVersie": 2
+    },
+    {
+      "id": "ae4a7aa051-v1",
+      "groepId": "ae4a7aa051",
+      "versie": 1,
+      "url": "https://www.rekenkamer.amsterdam.nl/nieuws/het-onderzoek-bestuurlijk-stelsel-is-openbaar/",
+      "kop": "Het onderzoek Bestuurlijk stelsel is openbaar",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "bron",
+      "herkomst": "officieel",
+      "prio": 4,
+      "tijd": "2026-12-15T23:02:33.000Z",
+      "heeftTijd": true,
+      "woorden": 90,
+      "afgekapt": false,
+      "bronId": "rekenkamer-amsterdam-zaanstad",
+      "bronNaam": "Rekenkamer Amsterdam-Zaanstad — Nieuws",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-17T19:40:08.754Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
+      "bronTitel": "Het onderzoek Bestuurlijk stelsel is openbaar",
+      "bronLengte": 629,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "patroon"
+    },
+    {
+      "id": "d46f0735d6-v1",
+      "groepId": "d46f0735d6",
+      "versie": 1,
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-585738.html",
+      "kop": "Melding gesloten bodemenergiesysteem - Rozeboom 74, Koog aan de Zaan",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "bron",
+      "herkomst": "officieel",
+      "prio": 4,
+      "tijd": "2026-12-15T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 66,
+      "afgekapt": false,
+      "bronId": "bekendmakingen",
+      "bronNaam": "Officiële bekendmakingen — Zaanstad",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-17T19:40:08.754Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
+      "bronTitel": "Melding gesloten bodemenergiesysteem - Rozeboom 74, Koog aan de Zaan",
+      "bronLengte": 484,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon"
     },
     {
       "id": "1240144e73-v1",
@@ -1329,14 +1708,7 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "tagVersie": 2,
-      "alertKandidaat": {
-        "niveau": "oranje",
-        "categorie": "economie",
-        "reden": "bedrag van 1.4 miljoen euro (officiële bron)",
-        "aangemaaktOp": "2026-12-16T18:51:01.827Z",
-        "tot": "2026-12-17T18:51:01.827Z"
-      }
+      "tagVersie": 2
     },
     {
       "id": "a6fadbccd2-v1",
@@ -1868,7 +2240,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-16T18:51:01.827Z",
-      "gecontroleerdOp": "2026-12-17T14:14:30.427Z",
+      "gecontroleerdOp": "2026-12-17T19:40:08.754Z",
       "bronTitel": "Nachtverbinding Amstelveen en ov tijdens jaarwisseling 2026",
       "bronLengte": 7487,
       "checklist": {
@@ -11827,82 +12199,6 @@
       },
       "checklistBron": "patroon",
       "alleenAgenda": true,
-      "tagVersie": 2
-    },
-    {
-      "id": "8a407de28a-v1",
-      "groepId": "8a407de28a",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Vergunningsaanvraag_voorbereidende_werkzaamheden_Brug_Krommenie",
-      "kop": "Vergunningsaanvraag voorbereidende werkzaamheden Brug Krommenie",
-      "tekst": null,
-      "rubriek": "VER",
-      "tagBron": "trefwoord",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-12-03T17:39:21.000Z",
-      "heeftTijd": true,
-      "woorden": 386,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-12-04T16:53:02.324Z",
-      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
-      "bronTitel": "Vergunningsaanvraag voorbereidende werkzaamheden Brug Krommenie",
-      "bronLengte": 2652,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
-      "tagVersie": 2
-    },
-    {
-      "id": "aa09696db6-v1",
-      "groepId": "aa09696db6",
-      "versie": 1,
-      "url": "https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_vraagt_om_zorgvuldige_inpassing_nieuwe_hoogspanningsverbinding_Noord_Holland_Noord",
-      "kop": "Provincie vraagt om zorgvuldige inpassing nieuwe hoogspanningsverbinding Noord-Holland Noord",
-      "tekst": null,
-      "rubriek": "PRV",
-      "tagBron": "trefwoord",
-      "herkomst": "officieel",
-      "prio": 3,
-      "tijd": "2026-12-03T16:04:37.000Z",
-      "heeftTijd": true,
-      "woorden": 565,
-      "afgekapt": false,
-      "bronId": "nh-actueel",
-      "bronNaam": "Provincie Noord-Holland — Actueel",
-      "ai": false,
-      "controle": "ai-fout",
-      "eerstGezienOp": "2026-12-04T07:46:06.012Z",
-      "gecontroleerdOp": "2026-12-04T16:53:02.324Z",
-      "bronTitel": "Provincie vraagt om zorgvuldige inpassing nieuwe hoogspanningsverbinding Noord-Holland Noord",
-      "bronLengte": 3809,
-      "checklist": {
-        "gevaar": false,
-        "evacuatieOfNlAlert": false,
-        "gewondenOfDoden": false,
-        "bestuurlijkeCrisis": false,
-        "besluitMetGrootGevolg": false,
-        "tijdkritisch": false,
-        "betrokkenen": null,
-        "geldbedragEuro": null,
-        "banen": null,
-        "inRegio": true
-      },
-      "checklistBron": "patroon",
       "tagVersie": 2
     }
   ]
