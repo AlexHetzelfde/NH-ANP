@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-17T19:40:08.754Z",
+  "gegenereerdOp": "2026-12-17T23:31:40.251Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 992,
-    "verhalen": 756,
-    "metMeerStukken": 118,
-    "bijgesneden": 3,
+    "stukken": 986,
+    "verhalen": 732,
+    "metMeerStukken": 123,
+    "bijgesneden": 2,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 4,
+    "metRoute": 3,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 5
@@ -27,12 +27,12 @@
         "onafhankelijk": 5,
         "dagen": 4,
         "eerste": "2026-11-30T23:00:00.000Z",
-        "laatste": "2026-12-16T23:00:00.000Z"
+        "laatste": "2026-12-17T23:31:40.251Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 16 dagen met stukken op 4 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 17 dagen met stukken op 4 dagen en een nieuw stuk",
           "doel": null
         }
       ],
@@ -68,9 +68,9 @@
         {
           "k": "n:https://www.deorkaan.nl/spreidingswet-zaanstreek-hoeft-geen-extra-asielopvangplaatsen-te-regelen/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-16T23:00:00.000Z",
+          "datum": "2026-12-17T23:31:40.251Z",
           "type": null,
-          "titel": "Spreidingswet: Zaanstreek hoeft geen extra asielopvangplaatsen te reg…"
+          "titel": "Spreidingswet: geen extra Zaanse opvangplaatsen"
         }
       ]
     },
@@ -205,46 +205,89 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/waarheen-kerst-special-december-2026/",
-      "kop": "Waarheen ‘Kerst Special’: December 2026",
+      "id": "b:https://www.rodi.nl/zaanstad/nieuws/512921/het-plein-is-van-ons-studenten-van-hva-organiseren-voetbalmiddag-in-poelenburg-zaandam",
+      "kop": "‘Het Plein Is Van Ons’: Studenten van HvA organiseren voetbalmiddag in Poelenburg Zaandam",
       "meting": {
-        "stukken": 3,
-        "media": 1,
-        "mediaStukken": 3,
+        "stukken": 10,
+        "media": 3,
+        "mediaStukken": 8,
         "echo": 0,
-        "onafhankelijk": 1,
-        "dagen": 3,
-        "eerste": "2026-12-05T23:00:00.000Z",
-        "laatste": "2026-12-16T23:00:00.000Z"
+        "onafhankelijk": 4,
+        "dagen": 7,
+        "eerste": "2026-11-18T10:50:00.000Z",
+        "laatste": "2026-12-15T23:00:00.000Z"
       },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 11 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
+      "routes": [],
       "leden": [
         {
-          "k": "n:https://www.deorkaan.nl/waarheen-kerst-special-december-2026/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-05T23:00:00.000Z",
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512921/het-plein-is-van-ons-studenten-van-hva-organiseren-voetbalmiddag-in-poelenburg-zaandam",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-18T10:50:00.000Z",
           "type": null,
-          "titel": "Waarheen ‘Kerst Special’: December 2026"
+          "titel": "‘Het Plein Is Van Ons’: Studenten van HvA organiseren voetbalmiddag i…"
         },
         {
-          "k": "n:https://www.deorkaan.nl/waarheen-%f0%9f%8e%84kerst-in-de-zaanstreek-%f0%9f%8e%84/",
+          "k": "n:https://www.deorkaan.nl/streep-door-gta-vi-en-weer-de-pleintjes-op-wij-zetten-de-eerste-stap/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Streep door GTA VI en weer de pleintjes op: “Wij zetten de eerste sta…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/help-juf-rubia-is-haar-benen-kwijt-brommer-gestolen-in-westerkoog/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Help! Juf Rubia is haar ‘benen’ kwijt: brommer gestolen in Westerkoog"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/pact-bijna-helft-controles-interventieteam-gericht-op-glazenwassers/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "Pact: bijna helft controles Interventieteam gericht op glazenwassers"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-03-a56292",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-03T08:43:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-07-d52942",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-07T11:54:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Zaandam"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/juridische-strijd-over-vergunningen-voor-glazenwassers-nadert-ontknoping/",
           "bron": "DeOrkaan",
           "datum": "2026-12-09T23:00:00.000Z",
           "type": null,
-          "titel": "Waarheen: 🎄kerst in de Zaanstreek 🎄"
+          "titel": "Juridische strijd over vergunningen voor glazenwassers nadert ontknop…"
         },
         {
-          "k": "n:https://www.deorkaan.nl/waarheen-kerstconcerten-kerststallen-kerstvoorstellingen-en-nog-veel-meer-kerst/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-16T23:00:00.000Z",
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/anouk-hoogendijk-met-cadeaus-op-bezoek-bij-inloophuis-de-bron",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-15T16:30:00.000Z",
           "type": null,
-          "titel": "Waarheen: kerstconcerten, -stallen, -voorstellingen en nog veel meer…"
+          "titel": "Anouk Hoogendijk met cadeaus op bezoek bij inloophuis De Bron"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/rechter-fluit-zaanstad-terug-na-controle-interventieteam-zaandam-oost-op-glazenwasser/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "type": null,
+          "titel": "Rechter fluit Zaanstad terug na controle Interventieteam Zaandam-Oost…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/staatsloterij-geluksbus-rijdt-langs-bij-inloophuis-de-bron-in-poelenburg/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-15T23:00:00.000Z",
+          "type": null,
+          "titel": "Staatsloterij Geluksbus rijdt langs bij inloophuis De Bron in Poelenb…"
         }
       ]
     },
@@ -336,124 +379,6 @@
       ]
     },
     {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/620cdfc3-9c82-4018-ab03-3129661ef80f",
-      "kop": "Aanvragen omgevingsvergunning voor het kappen van bomen voor project POOORT Zaandam Oost",
-      "meting": {
-        "stukken": 6,
-        "media": 3,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 5,
-        "dagen": 4,
-        "eerste": "2026-11-17T23:00:00.000Z",
-        "laatste": "2026-12-15T10:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/620cdfc3-9c82-4018-ab03-3129661ef80f",
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-11-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Aanvragen omgevingsvergunning voor het kappen van bomen voor project…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/meer-bomen-dan-wenselijk-gekapt-voor-bouw-poort-zaandam-oost",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-19T12:00:00.000Z",
-          "type": null,
-          "titel": "Meer bomen dan wenselijk gekapt voor bouw Poort Zaandam Oost"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515505/omgevingsvergunning-verleend-voor-kappen-78-bomen-op-rondweg-westerkoog",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-14T10:51:00.000Z",
-          "type": null,
-          "titel": "Omgevingsvergunning verleend voor kappen 78 bomen op rondweg Westerko…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/kapvergunning-voor-78-bomen-in-westerkoog-meer-verkeer-minder-bomen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-14T23:00:00.000Z",
-          "type": null,
-          "titel": "Kapvergunning voor 78 bomen in Westerkoog: meer verkeer, minder bomen?"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f7aa0447-81ca-491e-b6d6-018fed315d6f",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-14T23:00:00.000Z",
-          "type": null,
-          "titel": "Brandbrief aan gemeenteraad: 'Behoud de bomen aan de Rondweg Westerko…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/brandbrief-westerkogers-over-kap-78-volwassen-bomen",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-15T10:30:00.000Z",
-          "type": null,
-          "titel": "Brandbrief Westerkogers over kap 78 volwassen bomen"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/vakbonden-kondigen-stakingen-aan-in-streekvervoer/",
-      "kop": "Vakbonden kondigen stakingen aan in streekvervoer",
-      "meting": {
-        "stukken": 6,
-        "media": 3,
-        "mediaStukken": 6,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 5,
-        "eerste": "2026-11-17T23:00:00.000Z",
-        "laatste": "2026-12-01T12:27:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/vakbonden-kondigen-stakingen-aan-in-streekvervoer/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Vakbonden kondigen stakingen aan in streekvervoer"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512999/reizigers-opgelet-streekvervoer-ligt-maandag-en-dinsdag-opnieuw-plat-door-staking",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-18T15:17:00.000Z",
-          "type": null,
-          "titel": "Reizigers opgelet: streekvervoer ligt maandag en dinsdag opnieuw plat…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/ov-staking-in-de-zaanstreek-lang-wachten-op-de-bus/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-22T23:00:00.000Z",
-          "type": null,
-          "titel": "OV-staking in de Zaanstreek: lang wachten op de bus"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/twee-dagen-staking-bij-streekvervoer/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-22T23:00:00.000Z",
-          "type": null,
-          "titel": "Twee dagen staking bij streekvervoer"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/busstakingen-donderdag-en-vrijdag-van-de-baan/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-30T23:00:00.000Z",
-          "type": null,
-          "titel": "Busstakingen donderdag en vrijdag van de baan"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/cao-akkoord-streekvervoer-stakingen-van-de-baan",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-01T12:27:00.000Z",
-          "type": null,
-          "titel": "CAO-akkoord streekvervoer: stakingen van de baan"
-        }
-      ]
-    },
-    {
       "id": "b:https://www.rodi.nl/zaanstad/nieuws/512983/appartementen-vervangen-kunstgalerie-unknown-zaandam-viert-afscheid-met-feest",
       "kop": "Appartementen vervangen kunstgalerie UNKnowN: Zaandam viert afscheid met feest",
       "meting": {
@@ -502,6 +427,110 @@
           "datum": "2026-12-02T23:00:00.000Z",
           "type": null,
           "titel": "Ramen ingegooid bij galerie UNKnowN in Zaandam"
+        }
+      ]
+    },
+    {
+      "id": "b:https://www.rodi.nl/zaanstad/nieuws/512999/reizigers-opgelet-streekvervoer-ligt-maandag-en-dinsdag-opnieuw-plat-door-staking",
+      "kop": "Reizigers opgelet: streekvervoer ligt maandag en dinsdag opnieuw plat door staking",
+      "meting": {
+        "stukken": 5,
+        "media": 3,
+        "mediaStukken": 5,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 4,
+        "eerste": "2026-11-18T15:17:00.000Z",
+        "laatste": "2026-12-01T12:27:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/512999/reizigers-opgelet-streekvervoer-ligt-maandag-en-dinsdag-opnieuw-plat-door-staking",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-18T15:17:00.000Z",
+          "type": null,
+          "titel": "Reizigers opgelet: streekvervoer ligt maandag en dinsdag opnieuw plat…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/ov-staking-in-de-zaanstreek-lang-wachten-op-de-bus/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-22T23:00:00.000Z",
+          "type": null,
+          "titel": "OV-staking in de Zaanstreek: lang wachten op de bus"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/twee-dagen-staking-bij-streekvervoer/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-22T23:00:00.000Z",
+          "type": null,
+          "titel": "Twee dagen staking bij streekvervoer"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/busstakingen-donderdag-en-vrijdag-van-de-baan/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Busstakingen donderdag en vrijdag van de baan"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/cao-akkoord-streekvervoer-stakingen-van-de-baan",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-01T12:27:00.000Z",
+          "type": null,
+          "titel": "CAO-akkoord streekvervoer: stakingen van de baan"
+        }
+      ]
+    },
+    {
+      "id": "b:https://zaanstad.nieuws.nl/gemeente/meer-bomen-dan-wenselijk-gekapt-voor-bouw-poort-zaandam-oost",
+      "kop": "Meer bomen dan wenselijk gekapt voor bouw Poort Zaandam Oost",
+      "meting": {
+        "stukken": 5,
+        "media": 3,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 3,
+        "eerste": "2026-11-19T12:00:00.000Z",
+        "laatste": "2026-12-15T10:30:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/meer-bomen-dan-wenselijk-gekapt-voor-bouw-poort-zaandam-oost",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-19T12:00:00.000Z",
+          "type": null,
+          "titel": "Meer bomen dan wenselijk gekapt voor bouw Poort Zaandam Oost"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515505/omgevingsvergunning-verleend-voor-kappen-78-bomen-op-rondweg-westerkoog",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-14T10:51:00.000Z",
+          "type": null,
+          "titel": "Omgevingsvergunning verleend voor kappen 78 bomen op rondweg Westerko…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/kapvergunning-voor-78-bomen-in-westerkoog-meer-verkeer-minder-bomen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-14T23:00:00.000Z",
+          "type": null,
+          "titel": "Kapvergunning voor 78 bomen in Westerkoog: meer verkeer, minder bomen?"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/f7aa0447-81ca-491e-b6d6-018fed315d6f",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-14T23:00:00.000Z",
+          "type": null,
+          "titel": "Brandbrief aan gemeenteraad: 'Behoud de bomen aan de Rondweg Westerko…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/brandbrief-westerkogers-over-kap-78-volwassen-bomen",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-15T10:30:00.000Z",
+          "type": null,
+          "titel": "Brandbrief Westerkogers over kap 78 volwassen bomen"
         }
       ]
     },
@@ -762,6 +791,13 @@
           "datum": "2026-12-01T23:00:00.000Z",
           "type": null,
           "titel": "Beloofd is beloofd: Zaanstad negeert participatieverordening en bij p…"
+        },
+        {
+          "k": "a:9142c633f6",
+          "bron": "wetenregelgeving",
+          "datum": "2026-12-11T14:53:13.451Z",
+          "type": null,
+          "titel": "Verordening vermakelijkhedenretributie Zaanse Schans 2026"
         }
       ]
     },
@@ -1241,6 +1277,44 @@
       ]
     },
     {
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
+      "kop": "Stroomstoring in Wormer",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-24T12:00:45.965Z",
+        "laatste": "2026-11-29T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T12:00:45.965Z",
+          "type": null,
+          "titel": "Stroomstoring in Wormer"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/regionale-stroomstoring-trof-ruim-27000-aansluitingen",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-26T15:16:00.000Z",
+          "type": null,
+          "titel": "Regionale stroomstoring trof ruim 27.000 aansluitingen"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/brand-in-appartement-boven-obs-de-eendragt-in-wormer/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Brand in appartement boven OBS De Eendragt in Wormer"
+        }
+      ]
+    },
+    {
       "id": "b:https://zaanstad.nieuws.nl/actueel/ouders-verongelukte-finn-21-laten-hem-voortleven-in-boek",
       "kop": "Ouders verongelukte Finn (21) laten hem voortleven in boek",
       "meting": {
@@ -1431,44 +1505,6 @@
       ]
     },
     {
-      "id": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
-      "kop": "Vraagtekens bij schimmige regels camperplaats Wormerveer",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-29T14:00:00.000Z",
-        "laatste": "2026-12-15T14:36:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-29T14:00:00.000Z",
-          "type": null,
-          "titel": "Vraagtekens bij schimmige regels camperplaats Wormerveer"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/handhaving-vindt-camperplaats-wormerveer-maar-waar-moeten-de-bewoners-heen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-05T23:00:00.000Z",
-          "type": null,
-          "titel": "Handhaving bij Camperplaats Wormerveer, maar waar moeten bewoners hee…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/zeven-fracties-willen-af-van-camperplaats-in-wormerveer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-15T14:36:00.000Z",
-          "type": null,
-          "titel": "Zeven fracties willen af van camperplaats in Wormerveer"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-dood-ana-maria-fataal-ongeval-kleine-tocht/",
       "kop": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht",
       "meting": {
@@ -1609,10 +1645,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-12-04": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
     "2026-12-05": {
       "nieuwRood": [],
       "zonderDoel": []
@@ -1686,6 +1718,10 @@
       "zonderDoel": []
     },
     "2026-12-17": {
+      "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2026-12-18": {
       "nieuwRood": [],
       "zonderDoel": []
     }
