@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-18T05:03:04.869Z",
+  "gegenereerdOp": "2026-12-18T11:10:05.370Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,20 +10,20 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
-      "opgehaald": 0,
+      "werklijst": 11,
+      "lokaal": 10,
+      "opgehaald": 1,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 0,
-    "vergeten": 2,
+    "bewijsNieuw": 5,
+    "vergeten": 8,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 746,
-    "bewijsStukken": 269,
-    "kandidaten": 41,
-    "metAnker": 41,
+    "stukken": 751,
+    "bewijsStukken": 272,
+    "kandidaten": 43,
+    "metAnker": 43,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
@@ -38,9 +38,9 @@
     },
     "rood": 10,
     "verhalen": {
-      "stukken": 984,
-      "verhalen": 731,
-      "metMeerStukken": 122,
+      "stukken": 992,
+      "verhalen": 746,
+      "metMeerStukken": 120,
       "bijgesneden": 2,
       "teGroot": 0,
       "aiGevraagd": 24,
@@ -60,8 +60,8 @@
       "Sa": 0.4,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.67,
-      "Kp": 0.51,
+      "K": 0.66,
+      "Kp": 0.5,
       "n": 3,
       "dagen": 3,
       "bronnen": 2,
@@ -69,8 +69,8 @@
         "recreatieschap",
         "twisk",
         "kadernota",
-        "waterland",
-        "raden"
+        "raden",
+        "waterland"
       ],
       "bewijs": [
         {
@@ -100,8 +100,8 @@
       "key": "a:e6273eef19",
       "soort": "agenda",
       "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
-      "S": 0.24,
-      "Sa": 0.24,
+      "S": 0.23,
+      "Sa": 0.23,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.41,
@@ -173,11 +173,64 @@
       ]
     },
     {
+      "key": "a:4a549daec2",
+      "soort": "agenda",
+      "kop": "Kerstreces",
+      "S": 0.22,
+      "Sa": 0.22,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.15,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "kerstrece"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-17T23:00:00.000Z",
+          "c": 0.99,
+          "plek": "kop",
+          "titel": "Zaanstad met kerstreces (met stijl!)"
+        }
+      ]
+    },
+    {
+      "key": "a:255f9af56a",
+      "soort": "agenda",
+      "kop": "Reces: Kerstreces tot en met 3 januari 2027",
+      "S": 0.2,
+      "Sa": 0.2,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.14,
+      "Kp": 0,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "kerstrece",
+        "rece"
+      ],
+      "bewijs": [
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-17T23:00:00.000Z",
+          "c": 0.88,
+          "plek": "kop",
+          "titel": "Zaanstad met kerstreces (met stijl!)"
+        }
+      ]
+    },
+    {
       "key": "a:965dfce8d6",
       "soort": "agenda",
       "kop": "Subsidieregeling doorstroming 55-plussers Zaanstreek-Waterland 2027",
-      "S": 0.16,
-      "Sa": 0.16,
+      "S": 0.15,
+      "Sa": 0.15,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.27,
@@ -188,8 +241,8 @@
       "ankers": [
         "plusser",
         "cvdr771694",
-        "waterland",
         "dorstroming",
+        "waterland",
         "verhuiz",
         "senior",
         "gelijkvloers"
@@ -205,11 +258,47 @@
       ]
     },
     {
+      "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb",
+      "soort": "nieuws",
+      "kop": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
+      "S": 0.15,
+      "Sa": 0.15,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.78,
+      "Kp": 0.43,
+      "n": 1,
+      "dagen": 1,
+      "bronnen": 1,
+      "ankers": [
+        "rituitval",
+        "verdeling",
+        "buslijn",
+        "inzicht",
+        "input",
+        "vragensteller",
+        "moeskop",
+        "toeristenbus",
+        "volendam",
+        "beantwording",
+        "radsvrag"
+      ],
+      "bewijs": [
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-12-07T23:00:00.000Z",
+          "c": 1,
+          "plek": "kop",
+          "titel": "Prioritering EBS van buslijnen tijdens stakingen"
+        }
+      ]
+    },
+    {
       "key": "a:9142c633f6",
       "soort": "agenda",
       "kop": "Verordening vermakelijkhedenretributie Zaanse Schans 2026",
-      "S": 0.13,
-      "Sa": 0.13,
+      "S": 0.12,
+      "Sa": 0.12,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.63,
@@ -243,11 +332,11 @@
       "key": "a:418afbce63",
       "soort": "agenda",
       "kop": "Legesverordening Zaanstad 2026",
-      "S": 0.1,
-      "Sa": 0.1,
+      "S": 0.09,
+      "Sa": 0.09,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.91,
+      "K": 0.9,
       "Kp": 0.56,
       "n": 1,
       "dagen": 1,
@@ -305,48 +394,6 @@
       ]
     },
     {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/middenbeemster-2026-12-16-369e85",
-      "soort": "nieuws",
-      "kop": "Stroomstoring in Middenbeemster",
-      "S": 0.08,
-      "Sa": 0.08,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.71,
-      "Kp": 0.56,
-      "n": 3,
-      "dagen": 2,
-      "bronnen": 2,
-      "ankers": [
-        "middenbemster",
-        "hemsterhuisweg",
-        "westerhem"
-      ],
-      "bewijs": [
-        {
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-26T11:44:00.000Z",
-          "c": 0.9,
-          "plek": "kop",
-          "titel": "Stroomstoring in De Rijp, Den Ilp, Jisp, Middenbeemster, Oost-Graftdijk, Oostknollendam, Purmerland, Spijkerboor, Starnmeer, Westbeemster, W"
-        },
-        {
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-26T11:44:00.000Z",
-          "c": 0.9,
-          "plek": "kop",
-          "titel": "Stroomstoring in Amsterdam, Beets, Broek in Waterland, De Rijp, Den Ilp, Ilpendam, Jisp, Landsmeer, Middenbeemster, Monnickendam, Noordbeems"
-        },
-        {
-          "bron": "nh-actueel",
-          "datum": "2026-11-24T13:12:03.000Z",
-          "c": 0.89,
-          "plek": "kop",
-          "titel": "Werkzaamheden aan viaduct N244 bij Middenbeemster starten in augustus"
-        }
-      ]
-    },
-    {
       "key": "a:6f5157d149",
       "soort": "agenda",
       "kop": "Verordening begraafrechten Zaanstad 2026",
@@ -396,14 +443,14 @@
         {
           "bron": "stroomstoringkaart",
           "datum": "2026-11-26T11:44:00.000Z",
-          "c": 1,
+          "c": 0.99,
           "plek": "kop",
           "titel": "Stroomstoring in De Rijp, Den Ilp, Jisp, Middenbeemster, Oost-Graftdijk, Oostknollendam, Purmerland, Spijkerboor, Starnmeer, Westbeemster, W"
         },
         {
           "bron": "stroomstoringkaart",
           "datum": "2026-11-26T11:44:00.000Z",
-          "c": 1,
+          "c": 0.99,
           "plek": "kop",
           "titel": "Stroomstoring in Amsterdam, Beets, Broek in Waterland, De Rijp, Den Ilp, Ilpendam, Jisp, Landsmeer, Middenbeemster, Monnickendam, Noordbeems"
         }
@@ -445,7 +492,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.65,
-      "Kp": 0.51,
+      "Kp": 0.5,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -574,25 +621,6 @@
       "bewijs": []
     },
     {
-      "key": "a:255f9af56a",
-      "soort": "agenda",
-      "kop": "Reces: Kerstreces tot en met 3 januari 2027",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kerstrece",
-        "rece"
-      ],
-      "bewijs": []
-    },
-    {
       "key": "a:d5aff1ed85",
       "soort": "agenda",
       "kop": "Zaanstad Trophy",
@@ -607,24 +635,6 @@
       "bronnen": 0,
       "ankers": [
         "trophy"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "a:4a549daec2",
-      "soort": "agenda",
-      "kop": "Kerstreces",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "kerstrece"
       ],
       "bewijs": []
     },
@@ -725,6 +735,47 @@
       "ankers": [
         "toeristenbelasting",
         "cvdr727834"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/purmerend-2026-12-18-e52f42",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Purmerend",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.56,
+      "Kp": 0.44,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "bamboepad",
+        "gangeslan",
+        "rotanstrat",
+        "waierpalmstrat"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/purmerend-2026-12-18-6bfdcd",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Purmerend",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.56,
+      "Kp": 0.44,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "klutpad",
+        "scholeksterhof",
+        "gruttostrat"
       ],
       "bewijs": []
     },
@@ -1035,48 +1086,6 @@
         "mandelijk",
         "statenled",
         "editi"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/bd7b5b5c-1ce9-44d4-9043-c379d4b2f608",
-      "soort": "nieuws",
-      "kop": "Brieven l Begrotingswijziging 2027 en Kaderbrief 2028",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.15,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "begrotingswijziging",
-        "kaderbrief",
-        "briev"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/7873b9b8-3ba0-4b11-b395-2a696f5b6b77",
-      "soort": "nieuws",
-      "kop": "Verzoek tot behandeling zienswijze kadernota Recreatieschap Alkmaarder- en Uitgeestermeer 2028",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.73,
-      "Kp": 0.57,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "alkmarder",
-        "uitgestermer",
-        "kadernota",
-        "recreatieschap",
-        "u20260824"
       ],
       "bewijs": []
     }
@@ -3657,11 +3666,35 @@
         "n": 3,
         "bronnen": 2
       },
+      "a:4a549daec2": {
+        "kop": "Kerstreces",
+        "S": 0.22,
+        "route": "aanhoudend",
+        "K": 0.15,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:255f9af56a": {
+        "kop": "Reces: Kerstreces tot en met 3 januari 2027",
+        "S": 0.2,
+        "route": "aanhoudend",
+        "K": 0.14,
+        "n": 1,
+        "bronnen": 1
+      },
       "a:965dfce8d6": {
         "kop": "Subsidieregeling doorstroming 55-plussers Zaanstreek-Waterland 2027",
         "S": 0.16,
         "route": "aanhoudend",
         "K": 0.27,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb": {
+        "kop": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
+        "S": 0.15,
+        "route": "aanhoudend",
+        "K": 0.78,
         "n": 1,
         "bronnen": 1
       },
@@ -3761,24 +3794,8 @@
         "n": 0,
         "bronnen": 0
       },
-      "a:255f9af56a": {
-        "kop": "Reces: Kerstreces tot en met 3 januari 2027",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
       "a:d5aff1ed85": {
         "kop": "Zaanstad Trophy",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:4a549daec2": {
-        "kop": "Kerstreces",
         "S": 0,
         "route": "geen",
         "K": 0,
@@ -3822,14 +3839,6 @@
         "S": 0,
         "route": "geen",
         "K": 0.65,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://deeplink.rechtspraak.nl/uitspraak?id=ECLI:NL:RBNHO:2026:17336&pk_campaign=rss&pk_medium=rss&pk_keyword=uitspraken": {
-        "kop": "ECLI:NL:RBNHO:2026:17336 Rechtbank Noord-Holland, 11-12-2026, HAA 25/5089",
-        "S": 0,
-        "route": "geen",
-        "K": 0.35,
         "n": 0,
         "bronnen": 0
       }
