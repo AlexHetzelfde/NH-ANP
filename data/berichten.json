@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-18T17:38:46.277Z",
+  "gegenereerdOp": "2026-12-18T21:50:59.909Z",
   "promptVersie": "2026-11-22-batch-tekst6000-kop-soort-tag-checklist-agendapunten",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -433,6 +433,67 @@
   ],
   "berichten": [
     {
+      "id": "9547271520-v1",
+      "groepId": "9547271520",
+      "versie": 1,
+      "url": "https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/8cf79ec4-58e0-4892-b4ea-4138c44d5b1f",
+      "kop": "Motie aangenomen: Vreemd Onderzoek naar de inzet en financiering van SUS-teams in het Zaanse uitgaansgebied",
+      "tekst": null,
+      "rubriek": "GEM",
+      "tagBron": "bron",
+      "herkomst": "officieel",
+      "prio": 3,
+      "tijd": "2026-12-18T21:51:01.354Z",
+      "heeftTijd": true,
+      "woorden": 145,
+      "afgekapt": false,
+      "bronId": "zaanstad-moties",
+      "bronNaam": "Gemeente Zaanstad: moties en stemmingen (iBabs)",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-18T21:50:59.909Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
+      "bronTitel": "Motie aangenomen: Vreemd Onderzoek naar de inzet en financiering van SUS-teams in het Zaanse uitgaansgebied",
+      "bronLengte": 972,
+      "stemming": {
+        "uitslag": "aangenomen",
+        "voorPct": 76,
+        "tegenPct": 24,
+        "fractiesVoor": [
+          "CDA  (1)",
+          "D66 (2)",
+          "DENK (2)",
+          "Lokaal Zaans (8)",
+          "POV (4)",
+          "PRO (6)",
+          "PVV (3)",
+          "VVD (3)"
+        ],
+        "fractiesTegen": [
+          "Democratisch Zaanstad (2)",
+          "Forum voor Democratie (3)",
+          "Partij voor de Dieren (1)",
+          "ROSA (2)",
+          "SP (1)"
+        ],
+        "indiener": "Cornelisse, Natasja",
+        "fracties": [
+          "PVV"
+        ],
+        "medeondertekenaars": [],
+        "vergaderdatum": "2026-12-17",
+        "vergadering": "Raadsvergadering 2026",
+        "agendapunt": "7.4. 26M104 Motie Vreemd Onderzoek naar de inzet en financiering van SUS-teams in het Zaanse uitgaansgebied",
+        "type": "Motie",
+        "code": "26M104"
+      },
+      "strekking": {
+        "tekst": "Verzoekt het college: 1. een onderzoek uit te voeren naar de mogelijkheden om SUS-teams in te zetten in het Zaanse uitgaansgebied, waarbij nadrukkelijk wordt gekeken naar de ervaringen en werkwijzen van andere gemeenten; 2. in overleg te treden met het ministerie van OCW en de programmabeheerder Veilige Steden (Movisie) om duidelijkheid te verkrijgen over de subsidiemogelijkheden voor de inzet van SUS-teams, waaronder de inzet van particuliere beveiligers, binnen de programmaperiode 2027-2030; 3.",
+        "aanleiding": "Constaterende dat: • De gemeente Zaanstad deelneemt aan het landelijke programma Veilige Steden;",
+        "bron": "dictum"
+      }
+    },
+    {
       "id": "c0b0ada08a-v1",
       "groepId": "c0b0ada08a",
       "versie": 1,
@@ -498,7 +559,8 @@
         "tekst": "verzoekt het college: 1. een haalbaarheidsonderzoek te laten doen naar een circulair ambachtscentrum in Zaanstad, te beginnen met een netwerkvariant op basis van bestaande voorzieningen; 2. daarin de bestaande voorzieningen en initiatieven in kaart te brengen, en te onderzoeken hoe HVC, kringloop, Repair Cafés, onderwijs en sociale werkgelegenheid kunnen samenwerken; 3. te onderzoeken hoe omliggende gemeenten dit aanpakken, of samenwerking met hen mogelijk is, en gebruik te maken van de ondersteuning door Rijkswaterstaat; 4.",
         "aanleiding": "constaterende dat: – het Grondstoffenplan vooral inzet op beter scheiden en recyclen, en de R-ladder noemt als afwegingskader waarin voorkomen en hergebruiken vóór recyclen gaan (plan, p. 56);",
         "bron": "dictum"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "189bf4b6df-v1",
@@ -571,7 +633,8 @@
         "tekst": "draagt het college op: 1. zich maximaal in te zetten voor het belang en het toekomstperspectief van de Zaanse agrariërs in Polder Westzaan; 2. zich bij provincie en hoogheemraadschap in te zetten voor het scenario van de agrariërs en tegen verbrakking van de hele polder, en als dat scenario na toetsing tekortschiet, voor het scenario met de minste schade voor de agrariërs; 3. Gedeputeerde Staten en het hoogheemraadschap uiterlijk 1 februari 2027 en vóór het GS-procesbesluit over dit standpunt te informeren, met afschrift aan de raad, en het hoogheemraadschap te melden dat de verbrakkingspassage in de zienswijze niet het standpunt van Zaanstad weergeeft; 4.",
         "aanleiding": "constaterende dat: • de agrariërs in Polder Westzaan een eigen verbrakkingsscenario hebben voorgelegd, dat naast dat van het hoogheemraadschap wordt getoetst;",
         "bron": "dictum"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "407862d3c6-v1",
@@ -639,7 +702,8 @@
         "tekst": "Verzoekt het college van burgemeester en wethouders: • Om bij de uitwerking van de recyclekeuze tevens een scenario uit te laten werken waarbij een hogere korting wordt toegepast, die jaarlijks naar rato met de afvalstoffenheffing meestijgt. Namens: ROSA - Mariska Schuttevaer SP - Anna de Groot PvdD - Marijn Pieterson PRO - David van Marlen",
         "aanleiding": "Constaterende dat: • De afvalstoffenheffing in Zaanstad in 2026 € 362,95 per jaar, per huishouden bedroeg.",
         "bron": "dictum"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "dcbd5ea96a-v1",
@@ -700,7 +764,8 @@
         "tekst": "Verzoekt het college: • beide inzamelscenario’s voor gemeente brede nascheiding nader uit te werken, inclusief gefaseerde invoering op natuurlijke vervangingsmomenten; • per scenario de kosten, vergoedingen en (des)investeringen op korte en lange termijn af te zetten tegen behoud van bronscheiding bij laagbouw; • de effecten op restafval, recycling en afvalstoffenheffing zoveel mogelijk te kwantificeren en gebruiksgemak mee te wegen; • de uitwerking binnen bestaande middelen te verrichten of vooraf een voorstel met dekking aan de raad voor te leggen; • de resultaten uiterlijk in het derde kwartaal van 2027 aan de raad voor te leggen. Namens, PVV Zaanstad - Natasja Cornelisse",
         "aanleiding": "Constaterende dat: • bij hoogbouw wordt overgegaan op nascheiding van plastic, blik en drankverpakkingen (PBD);",
         "bron": "dictum"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "3fd9b0d71b-v1",
@@ -764,7 +829,8 @@
         "tekst": "Verzoekt het college: • alsnog uitvoering te geven aan de motie uit 2023; • verschillende mogelijkheden voor differentiatie uit te werken; • daarbij expliciet inzichtelijk te maken hoe hogere lasten voor gezinnen kunnen worden voorkomen; • de raad uiterlijk bij de begroting 2028 een voorstel voor te leggen. Namens, PVV Zaanstad - Natasja Cornelisse POV - Jaap Keijser",
         "aanleiding": "Constaterende dat: • De raad in juni 2023 een motie over differentiatie van de afvalstoffenheffing heeft aangenomen;",
         "bron": "dictum"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "80e30fb69c-v1",
@@ -828,7 +894,8 @@
         "tekst": "Verzoekt het college: 1. In samenwerking met HVC de mogelijkheden voor een pilot met een mobiele milieustraat in verschillende Zaanse wijken en dorpen te onderzoeken, waarbij de ervaringen van andere gemeenten worden betrokken; 2. De verwachte effecten op afvalscheiding en afvaloverlast, de uitvoeringskosten en de financiële dekking inzichtelijk te maken, uitgaande van een eenmalig maximumbudget van € 25.000 voor de pilot.",
         "aanleiding": "Constaterende dat: • Het coalitieakkoord 2026–2030 ‘De kracht van de Zaan’ inzet op een schone, hele en veilige openbare ruimte, gebiedsgericht maatwerk en beheersing van de afvalkosten voor inwoners, met kostendekkende heffingen als uitgangspunt;",
         "bron": "dictum"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "9c7a459724-v1",
@@ -896,7 +963,8 @@
         "tekst": "Verzoekt het college van burgemeester en wethouders: • Een financiële beloning, die samenhangt met het meedoen met de recycle-keuze, ook mogelijk te maken voor de Zaanse huishoudens die vrijstelling krijgen van afvalstoffenheffing. Namens: ROSA - Mariska Schuttevaer SP - Anna de Groot PvdD - Marijn Pieterson PRO - David van Marlen",
         "aanleiding": "Constaterende dat: • Binnen Zaanstad 4629 huishoudens in 2025 vrijstelling kregen van de betaling van afvalstoffenheffing. • Deze huishoudens, conform de plannen van het college, 10 procent van de afvalstoffenheffing zelf moeten gaan betalen.",
         "bron": "dictum"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "0f224f81b5-v1",
@@ -970,7 +1038,8 @@
         "tekst": "Verzoekt het college: • De camperplaats aan de Wandelweg in Wormerveer vóór 1 april 2027 op te heffen en daartoe alle noodzakelijke stappen te zetten en besluiten te nemen; • De vrijkomende ruimte tijdelijk bij het achterliggende parkeerterrein te betrekken en deze mee te nemen bij de ontwikkeling van het gasfabriekterrein.",
         "aanleiding": "Constaterende dat: • In 2014 vijf parkeerplaatsen aan de Wandelweg in Wormerveer zijn aangewezen voor recreatief camperverblijf;",
         "bron": "dictum"
-      }
+      },
+      "tagVersie": 2
     },
     {
       "id": "013b355f20-v1",
@@ -992,7 +1061,7 @@
       "ai": false,
       "controle": "geen-ai",
       "eerstGezienOp": "2026-12-18T11:10:05.370Z",
-      "gecontroleerdOp": "2026-12-18T17:38:46.277Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
       "bronTitel": "Stroomstoring in Purmerend",
       "bronLengte": 369,
       "rood": {
@@ -1076,6 +1145,44 @@
       "tagVersie": 2
     },
     {
+      "id": "1e8c59281d-v1",
+      "groepId": "1e8c59281d",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/debuut-van-ibrahimovic-jr-laat-voorlopig-op-zich-wachten-%e2%9a%bd%ef%b8%8f/",
+      "kop": "Debuut van Ibrahimović jr. laat voorlopig op zich wachten ⚽️",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-17T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 257,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-18T21:50:59.909Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
+      "bronTitel": "Debuut van Ibrahimović jr. laat voorlopig op zich wachten ⚽️",
+      "bronLengte": 1564,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": false
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
       "id": "413a5da420-v1",
       "groepId": "413a5da420",
       "versie": 1,
@@ -1110,7 +1217,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "40b4ccf7e5-v1",
@@ -1132,7 +1240,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T17:38:46.277Z",
-      "gecontroleerdOp": "2026-12-18T17:38:46.277Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
       "bronTitel": "Pact-soap krijgt staartje: Şahin belooft stukken na botsing over uitvoerbaarheid",
       "bronLengte": 2928,
       "checklist": {
@@ -1148,7 +1256,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "5d3fce9ef6-v1",
@@ -1170,7 +1279,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T17:38:46.277Z",
-      "gecontroleerdOp": "2026-12-18T17:38:46.277Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
       "bronTitel": "Zaanse raad wil sussen met SUS-teams",
       "bronLengte": 2771,
       "checklist": {
@@ -1186,7 +1295,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "4c1969434c-v1",
@@ -1208,7 +1318,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T17:38:46.277Z",
-      "gecontroleerdOp": "2026-12-18T17:38:46.277Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
       "bronTitel": "Volleybal: Compaen leeft toe naar bekerkraker op centercourt 🎙",
       "bronLengte": 3557,
       "checklist": {
@@ -1224,7 +1334,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "09da2597d5-v1",
@@ -1246,7 +1357,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T17:38:46.277Z",
-      "gecontroleerdOp": "2026-12-18T17:38:46.277Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
       "bronTitel": "Woningsluiting Parkrijklaan: rechter vindt drugsopslag voldoende aannemelijk",
       "bronLengte": 3651,
       "checklist": {
@@ -1262,7 +1373,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "25a7fe60a7-v1",
@@ -1284,7 +1396,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T17:38:46.277Z",
-      "gecontroleerdOp": "2026-12-18T17:38:46.277Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
       "bronTitel": "14-jarige aangehouden na vondst explosieve partij in Zaandam",
       "bronLengte": 2161,
       "checklist": {
@@ -1300,7 +1412,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "54af7e58ba-v1",
@@ -1322,7 +1435,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T17:38:46.277Z",
-      "gecontroleerdOp": "2026-12-18T17:38:46.277Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
       "bronTitel": "De Orkaan in 2 minuten: 18 december 🎧",
       "bronLengte": 380,
       "checklist": {
@@ -1338,7 +1451,8 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
-      "alleenAgenda": true
+      "alleenAgenda": true,
+      "tagVersie": 2
     },
     {
       "id": "ab61c5f124-v1",
@@ -1360,7 +1474,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T11:10:05.370Z",
-      "gecontroleerdOp": "2026-12-18T17:38:46.277Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
       "bronTitel": "Herinrichting Damgebied voor onbepaalde tijd uitgesteld",
       "bronLengte": 2198,
       "checklist": {
@@ -1399,7 +1513,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T11:10:05.370Z",
-      "gecontroleerdOp": "2026-12-18T17:38:46.277Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
       "bronTitel": "Martin Rep: En zachtjes begon het te sneeuwen",
       "bronLengte": 5998,
       "checklist": {
@@ -1438,7 +1552,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T11:10:05.370Z",
-      "gecontroleerdOp": "2026-12-18T17:38:46.277Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
       "bronTitel": "Zaanstad met kerstreces (met stijl!)",
       "bronLengte": 1599,
       "checklist": {
@@ -1477,7 +1591,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T11:10:05.370Z",
-      "gecontroleerdOp": "2026-12-18T17:38:46.277Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
       "bronTitel": "Borden, paaltjes en waarschuwingen tegen sluipverkeer Zuiddijk",
       "bronLengte": 2185,
       "checklist": {
@@ -1516,7 +1630,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T11:10:05.370Z",
-      "gecontroleerdOp": "2026-12-18T17:38:46.277Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
       "bronTitel": "Waarheen: Adventivent, Winter Kerstcircus, bandjes in De Groote Weiver 🎙",
       "bronLengte": 1289,
       "checklist": {
@@ -1633,7 +1747,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T11:10:05.370Z",
-      "gecontroleerdOp": "2026-12-18T17:38:46.277Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
       "bronTitel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
       "bronLengte": 14999,
       "checklist": {
@@ -1812,7 +1926,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-17T14:14:30.427Z",
-      "gecontroleerdOp": "2026-12-18T17:38:46.277Z",
+      "gecontroleerdOp": "2026-12-18T21:50:59.909Z",
       "bronTitel": "Definitieve geluidproductieplafonds provinciale wegen Noord-Holland vastgesteld",
       "bronLengte": 2717,
       "checklist": {
@@ -1903,7 +2017,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "ad4c57b1a7-v1",
@@ -1941,6 +2056,7 @@
         "inRegio": true
       },
       "checklistBron": "patroon",
+      "tagVersie": 2,
       "alertKandidaat": {
         "niveau": "oranje",
         "categorie": "economie",
@@ -1984,7 +2100,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "bf4b2f916d-v1",
@@ -2021,7 +2138,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "fa462db14d-v1",
@@ -2058,7 +2176,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "bd21b3f2f3-v1",
@@ -2095,7 +2214,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "475629263b-v1",
@@ -2132,7 +2252,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "da1748377e-v1",
@@ -2169,7 +2290,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "9c892a88e0-v1",
@@ -2206,7 +2328,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "464907402f-v1",
@@ -2243,7 +2366,8 @@
         "banen": null,
         "inRegio": false
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "901c89f5df-v1",
@@ -2280,7 +2404,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "2f1e229fcd-v1",
@@ -2317,7 +2442,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "b3619d9f0f-v1",
@@ -2354,7 +2480,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "ae31912cb8-v1",
@@ -2391,7 +2518,8 @@
         "banen": null,
         "inRegio": true
       },
-      "checklistBron": "patroon"
+      "checklistBron": "patroon",
+      "tagVersie": 2
     },
     {
       "id": "d710c845f7-v1",
