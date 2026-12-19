@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-19T01:10:32.309Z",
+  "gegenereerdOp": "2026-12-19T07:45:02.627Z",
   "promptVersie": "2026-11-22-batch-tekst6000-kop-soort-tag-checklist-agendapunten",
   "alertModus": "log",
   "prioSchaal": "1 = urgent, 2 = belangrijk, 3 = regulier, 4 = routine. De AI geeft nooit prio 1.",
@@ -432,6 +432,44 @@
     }
   ],
   "berichten": [
+    {
+      "id": "7d30575b5c-v1",
+      "groepId": "7d30575b5c",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/bomen-over-boom-kerstboompje-voor-het-leven-en-daar-voorbij/",
+      "kop": "Bomen over boom: kerstboompje voor het leven en daar voorbij…",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-18T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 759,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-19T07:45:02.627Z",
+      "gecontroleerdOp": "2026-12-19T07:45:02.627Z",
+      "bronTitel": "Bomen over boom: kerstboompje voor het leven en daar voorbij…",
+      "bronLengte": 4406,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": false,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
     {
       "id": "9547271520-v1",
       "groepId": "9547271520",
@@ -1146,6 +1184,44 @@
       "tagVersie": 2
     },
     {
+      "id": "322364bacd-v1",
+      "groepId": "322364bacd",
+      "versie": 1,
+      "url": "https://www.deorkaan.nl/scooterbestuurder-laat-gewonde-bezorger-achter-in-wormerveer/",
+      "kop": "Scooterbestuurder laat gewonde bezorger achter in Wormerveer",
+      "tekst": null,
+      "rubriek": "ALG",
+      "tagBron": "geen",
+      "herkomst": "signaal",
+      "prio": 3,
+      "tijd": "2026-12-17T23:00:00.000Z",
+      "heeftTijd": false,
+      "woorden": 139,
+      "afgekapt": false,
+      "bronId": "DeOrkaan",
+      "bronNaam": "De Orkaan",
+      "ai": false,
+      "controle": "ai-fout",
+      "eerstGezienOp": "2026-12-19T07:45:02.627Z",
+      "gecontroleerdOp": "2026-12-19T07:45:02.627Z",
+      "bronTitel": "Scooterbestuurder laat gewonde bezorger achter in Wormerveer",
+      "bronLengte": 912,
+      "checklist": {
+        "gevaar": false,
+        "evacuatieOfNlAlert": false,
+        "gewondenOfDoden": true,
+        "bestuurlijkeCrisis": false,
+        "besluitMetGrootGevolg": false,
+        "tijdkritisch": false,
+        "betrokkenen": null,
+        "geldbedragEuro": null,
+        "banen": null,
+        "inRegio": true
+      },
+      "checklistBron": "patroon",
+      "alleenAgenda": true
+    },
+    {
       "id": "1e8c59281d-v1",
       "groepId": "1e8c59281d",
       "versie": 1,
@@ -1165,7 +1241,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T21:50:59.909Z",
-      "gecontroleerdOp": "2026-12-19T01:10:32.309Z",
+      "gecontroleerdOp": "2026-12-19T07:45:02.627Z",
       "bronTitel": "Debuut van Ibrahimović jr. laat voorlopig op zich wachten ⚽️",
       "bronLengte": 1564,
       "checklist": {
@@ -1242,7 +1318,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T17:38:46.277Z",
-      "gecontroleerdOp": "2026-12-19T01:10:32.309Z",
+      "gecontroleerdOp": "2026-12-19T07:45:02.627Z",
       "bronTitel": "Pact-soap krijgt staartje: Şahin belooft stukken na botsing over uitvoerbaarheid",
       "bronLengte": 2928,
       "checklist": {
@@ -1281,7 +1357,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T17:38:46.277Z",
-      "gecontroleerdOp": "2026-12-19T01:10:32.309Z",
+      "gecontroleerdOp": "2026-12-19T07:45:02.627Z",
       "bronTitel": "Zaanse raad wil sussen met SUS-teams",
       "bronLengte": 2771,
       "checklist": {
@@ -1320,7 +1396,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T17:38:46.277Z",
-      "gecontroleerdOp": "2026-12-19T01:10:32.309Z",
+      "gecontroleerdOp": "2026-12-19T07:45:02.627Z",
       "bronTitel": "Volleybal: Compaen leeft toe naar bekerkraker op centercourt 🎙",
       "bronLengte": 3557,
       "checklist": {
@@ -1359,7 +1435,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T17:38:46.277Z",
-      "gecontroleerdOp": "2026-12-19T01:10:32.309Z",
+      "gecontroleerdOp": "2026-12-19T07:45:02.627Z",
       "bronTitel": "Woningsluiting Parkrijklaan: rechter vindt drugsopslag voldoende aannemelijk",
       "bronLengte": 3651,
       "checklist": {
@@ -1398,7 +1474,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T17:38:46.277Z",
-      "gecontroleerdOp": "2026-12-19T01:10:32.309Z",
+      "gecontroleerdOp": "2026-12-19T07:45:02.627Z",
       "bronTitel": "14-jarige aangehouden na vondst explosieve partij in Zaandam",
       "bronLengte": 2161,
       "checklist": {
@@ -1437,7 +1513,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T17:38:46.277Z",
-      "gecontroleerdOp": "2026-12-19T01:10:32.309Z",
+      "gecontroleerdOp": "2026-12-19T07:45:02.627Z",
       "bronTitel": "De Orkaan in 2 minuten: 18 december 🎧",
       "bronLengte": 380,
       "checklist": {
@@ -1476,7 +1552,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T11:10:05.370Z",
-      "gecontroleerdOp": "2026-12-19T01:10:32.309Z",
+      "gecontroleerdOp": "2026-12-19T07:45:02.627Z",
       "bronTitel": "Herinrichting Damgebied voor onbepaalde tijd uitgesteld",
       "bronLengte": 2198,
       "checklist": {
@@ -1515,7 +1591,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T11:10:05.370Z",
-      "gecontroleerdOp": "2026-12-19T01:10:32.309Z",
+      "gecontroleerdOp": "2026-12-19T07:45:02.627Z",
       "bronTitel": "Martin Rep: En zachtjes begon het te sneeuwen",
       "bronLengte": 5998,
       "checklist": {
@@ -1593,7 +1669,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T11:10:05.370Z",
-      "gecontroleerdOp": "2026-12-19T01:10:32.309Z",
+      "gecontroleerdOp": "2026-12-19T07:45:02.627Z",
       "bronTitel": "Borden, paaltjes en waarschuwingen tegen sluipverkeer Zuiddijk",
       "bronLengte": 2185,
       "checklist": {
@@ -1749,7 +1825,7 @@
       "ai": false,
       "controle": "ai-fout",
       "eerstGezienOp": "2026-12-18T11:10:05.370Z",
-      "gecontroleerdOp": "2026-12-19T01:10:32.309Z",
+      "gecontroleerdOp": "2026-12-19T07:45:02.627Z",
       "bronTitel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
       "bronLengte": 14999,
       "checklist": {
