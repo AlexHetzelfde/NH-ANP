@@ -1,72 +1,21 @@
 {
-  "gegenereerdOp": "2026-12-19T14:00:47.303Z",
+  "gegenereerdOp": "2026-12-19T18:15:47.666Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 987,
-    "verhalen": 743,
-    "metMeerStukken": 121,
+    "stukken": 988,
+    "verhalen": 741,
+    "metMeerStukken": 124,
     "bijgesneden": 2,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 3,
+    "metRoute": 2,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 5
   },
   "verhalen": [
-    {
-      "id": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
-      "kop": "Vraagtekens bij schimmige regels camperplaats Wormerveer",
-      "meting": {
-        "stukken": 4,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 4,
-        "eerste": "2026-11-29T14:00:00.000Z",
-        "laatste": "2026-12-18T17:39:01.083Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 19 dagen met stukken op 4 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-29T14:00:00.000Z",
-          "type": null,
-          "titel": "Vraagtekens bij schimmige regels camperplaats Wormerveer"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/handhaving-vindt-camperplaats-wormerveer-maar-waar-moeten-de-bewoners-heen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-05T23:00:00.000Z",
-          "type": null,
-          "titel": "Handhaving bij Camperplaats Wormerveer, maar waar moeten bewoners hee…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/zeven-fracties-willen-af-van-camperplaats-in-wormerveer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-15T14:36:00.000Z",
-          "type": null,
-          "titel": "Zeven fracties willen af van camperplaats in Wormerveer"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/98f4083d-2a25-43e6-a5ad-dd2916a5654a",
-          "bron": "zaanstad-moties",
-          "datum": "2026-12-18T17:39:01.083Z",
-          "type": null,
-          "titel": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer"
-        }
-      ]
-    },
     {
       "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547896.html",
       "kop": "Aanwijzingsbesluit verblijfsontzegging omgeving De Tref te Zaandam",
@@ -1155,6 +1104,51 @@
           "datum": "2026-12-02T23:00:00.000Z",
           "type": null,
           "titel": "Beroep op het toestaan van nachtvluchten in het Luchthavenverkeersbes…"
+        }
+      ]
+    },
+    {
+      "id": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
+      "kop": "Vraagtekens bij schimmige regels camperplaats Wormerveer",
+      "meting": {
+        "stukken": 4,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 4,
+        "eerste": "2026-11-29T14:00:00.000Z",
+        "laatste": "2026-12-18T17:39:01.083Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-29T14:00:00.000Z",
+          "type": null,
+          "titel": "Vraagtekens bij schimmige regels camperplaats Wormerveer"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/handhaving-vindt-camperplaats-wormerveer-maar-waar-moeten-de-bewoners-heen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-05T23:00:00.000Z",
+          "type": null,
+          "titel": "Handhaving bij Camperplaats Wormerveer, maar waar moeten bewoners hee…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/zeven-fracties-willen-af-van-camperplaats-in-wormerveer",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-15T14:36:00.000Z",
+          "type": null,
+          "titel": "Zeven fracties willen af van camperplaats in Wormerveer"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/98f4083d-2a25-43e6-a5ad-dd2916a5654a",
+          "bron": "zaanstad-moties",
+          "datum": "2026-12-18T17:39:01.083Z",
+          "type": null,
+          "titel": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer"
         }
       ]
     },
