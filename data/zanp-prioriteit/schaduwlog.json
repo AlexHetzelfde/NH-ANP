@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-20T06:05:33.404Z",
+  "gegenereerdOp": "2026-12-20T11:59:44.571Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,27 +10,27 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 0,
-      "lokaal": 0,
-      "opgehaald": 0,
+      "werklijst": 7,
+      "lokaal": 6,
+      "opgehaald": 1,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 0,
-    "vergeten": 0,
+    "bewijsNieuw": 2,
+    "vergeten": 12,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
-    "stukken": 736,
-    "bewijsStukken": 270,
-    "kandidaten": 46,
-    "metAnker": 46,
+    "stukken": 732,
+    "bewijsStukken": 271,
+    "kandidaten": 44,
+    "metAnker": 44,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
-      "boven": 0,
-      "wacht": 0,
+      "boven": 1,
+      "wacht": 1,
       "onderdrukt": 0,
       "veto": 0,
       "nieuwRood": 0,
@@ -38,14 +38,14 @@
     },
     "rood": 7,
     "verhalen": {
-      "stukken": 974,
-      "verhalen": 730,
-      "metMeerStukken": 124,
+      "stukken": 971,
+      "verhalen": 726,
+      "metMeerStukken": 122,
       "bijgesneden": 2,
       "teGroot": 0,
       "aiGevraagd": 24,
       "aiBanden": 0,
-      "metRoute": 0,
+      "metRoute": 3,
       "nieuwRood": 0,
       "zonderDoel": 0,
       "routeRood": 5
@@ -53,15 +53,70 @@
   },
   "top": [
     {
+      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-20-d034e0",
+      "soort": "nieuws",
+      "kop": "Stroomstoring in Volendam",
+      "S": 0.56,
+      "Sa": 0.56,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 1,
+      "Kp": 0.72,
+      "n": 5,
+      "dagen": 5,
+      "bronnen": 3,
+      "ankers": [
+        "volendam",
+        "haven"
+      ],
+      "bewijs": [
+        {
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-12-17T23:00:00.000Z",
+          "c": 0.68,
+          "plek": "intro",
+          "titel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen"
+        },
+        {
+          "bron": "nh-actueel",
+          "datum": "2026-12-03T10:25:47.000Z",
+          "c": 0.62,
+          "plek": "intro",
+          "titel": "Toekomstbeeld Economie: richting voor een sterk en weerbaar Noord-Holland"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "c": 0.62,
+          "plek": "intro",
+          "titel": "Julie van ’t Veer en Stephanie Onclin nemen werk van opgestapte wethouder Groenewoud over"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-03T23:00:00.000Z",
+          "c": 0.62,
+          "plek": "intro",
+          "titel": "Handhaver mishandeld door scooterrijder in Zaandam"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-14T23:00:00.000Z",
+          "c": 0.6,
+          "plek": "intro",
+          "titel": "Terrein RS Watersport verkocht, plannen voor 24 recreatieverblijven lopen vast"
+        }
+      ]
+    },
+    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a85b158a-0df2-4f27-a867-3053f3aa65c6",
       "soort": "nieuws",
       "kop": "Brandbrief Westerkoog: verzoek om opschorting uitvoering verleende kapvergunning 78 bomen (O2026057899) en integrale heroverweging Rondweg & Busbrug De Binding.",
-      "S": 0.41,
-      "Sa": 0.41,
+      "S": 0.4,
+      "Sa": 0.4,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.93,
-      "Kp": 0.54,
+      "K": 0.92,
+      "Kp": 0.53,
       "n": 2,
       "dagen": 1,
       "bronnen": 2,
@@ -104,7 +159,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.66,
-      "Kp": 0.4,
+      "Kp": 0.39,
       "n": 3,
       "dagen": 3,
       "bronnen": 1,
@@ -180,7 +235,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.28,
-      "Kp": 0.14,
+      "Kp": 0.13,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -203,12 +258,12 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/8cf79ec4-58e0-4892-b4ea-4138c44d5b1f",
       "soort": "nieuws",
       "kop": "Motie aangenomen: Vreemd Onderzoek naar de inzet en financiering van SUS-teams in het Zaanse uitgaansgebied",
-      "S": 0.2,
-      "Sa": 0.2,
+      "S": 0.19,
+      "Sa": 0.19,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.33,
-      "Kp": 0.18,
+      "Kp": 0.17,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -238,7 +293,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.58,
-      "Kp": 0.23,
+      "Kp": 0.22,
       "n": 3,
       "dagen": 3,
       "bronnen": 2,
@@ -301,11 +356,11 @@
       "key": "a:255f9af56a",
       "soort": "agenda",
       "kop": "Reces: Kerstreces tot en met 3 januari 2027",
-      "S": 0.18,
-      "Sa": 0.18,
+      "S": 0.17,
+      "Sa": 0.17,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.14,
+      "K": 0.13,
       "Kp": 0,
       "n": 1,
       "dagen": 1,
@@ -328,8 +383,8 @@
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/38e32761-8c3f-4314-96b7-49cb805629a7",
       "soort": "nieuws",
       "kop": "Motie verworpen: Grondstoffenplan – Hogere beloning recycle-keuze",
-      "S": 0.17,
-      "Sa": 0.17,
+      "S": 0.16,
+      "Sa": 0.16,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.3,
@@ -438,8 +493,8 @@
       "ankers": [
         "afvalstoffenheffing",
         "erlijk",
-        "cornelis",
         "natasja",
+        "cornelis",
         "26m110",
         "differentiati"
       ],
@@ -462,7 +517,7 @@
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.26,
-      "Kp": 0.12,
+      "Kp": 0.11,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -486,42 +541,6 @@
       ]
     },
     {
-      "key": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb",
-      "soort": "nieuws",
-      "kop": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen",
-      "S": 0.13,
-      "Sa": 0.13,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.77,
-      "Kp": 0.43,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "rituitval",
-        "buslijn",
-        "verdeling",
-        "input",
-        "inzicht",
-        "moeskop",
-        "vragensteller",
-        "volendam",
-        "toeristenbus",
-        "beantwording",
-        "landsmer"
-      ],
-      "bewijs": [
-        {
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-12-07T23:00:00.000Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Prioritering EBS van buslijnen tijdens stakingen"
-        }
-      ]
-    },
-    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/98f4083d-2a25-43e6-a5ad-dd2916a5654a",
       "soort": "nieuws",
       "kop": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer",
@@ -529,7 +548,7 @@
       "Sa": 0.11,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.65,
+      "K": 0.64,
       "Kp": 0.39,
       "n": 1,
       "dagen": 1,
@@ -904,8 +923,8 @@
       "ankers": [
         "gementebred",
         "nascheiding",
-        "cornelis",
         "natasja",
+        "cornelis",
         "26m109",
         "hogbouw",
         "drankverpakking",
@@ -932,47 +951,6 @@
         "26m108",
         "gebiedsgericht",
         "behersing"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/purmerend-2026-12-18-e52f42",
-      "soort": "nieuws",
-      "kop": "Stroomstoring in Purmerend",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.56,
-      "Kp": 0.44,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "bamboepad",
-        "gangeslan",
-        "rotanstrat",
-        "waierpalmstrat"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://www.stroomstoringkaart.nl/storing/2026/purmerend-2026-12-18-6bfdcd",
-      "soort": "nieuws",
-      "kop": "Stroomstoring in Purmerend",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.56,
-      "Kp": 0.44,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "klutpad",
-        "scholeksterhof",
-        "gruttostrat"
       ],
       "bewijs": []
     },
@@ -1119,6 +1097,54 @@
         "anleiding",
         "rekenkamer",
         "start"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/24879dd9-b3cc-45a1-9026-7255ff0dc1e3",
+      "soort": "nieuws",
+      "kop": "Vervoersbedrijf Noot",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.43,
+      "Kp": 0.43,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "vervoersbedrijf",
+        "opvolgingsvlag",
+        "vlagstatus",
+        "goedemiddag"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/6b88baf0-3901-45ea-8cb3-196f43d66dfc",
+      "soort": "nieuws",
+      "kop": "Vooruitblik HVC",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.85,
+      "Kp": 0.57,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "voruitblik",
+        "afval",
+        "lelystad",
+        "warmt",
+        "energi",
+        "conceptnotul",
+        "context",
+        "afvanginstallati",
+        "contextanalys",
+        "zuiveringsslib"
       ],
       "bewijs": []
     }
@@ -3675,6 +3701,14 @@
       }
     },
     "2026-12-20": {
+      "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-20-d034e0": {
+        "kop": "Stroomstoring in Volendam",
+        "S": 0.56,
+        "route": "aanhoudend",
+        "K": 1,
+        "n": 5,
+        "bronnen": 3
+      },
       "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a85b158a-0df2-4f27-a867-3053f3aa65c6": {
         "kop": "Brandbrief Westerkoog: verzoek om opschorting uitvoering verleende kapvergunning 78 bomen (O2026057899) en integrale heroverweging Rondweg & Busbrug De Binding.",
         "S": 0.41,
@@ -3864,14 +3898,6 @@
         "S": 0,
         "route": "geen",
         "K": 0.15,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:872563344e": {
-        "kop": "Verordening op het beheer en het gebruik van de gemeentelijke begraafplaatsen gemeente Zaanstad 2023",
-        "S": 0,
-        "route": "geen",
-        "K": 0.9,
         "n": 0,
         "bronnen": 0
       }

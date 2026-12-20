@@ -1,21 +1,195 @@
 {
-  "gegenereerdOp": "2026-12-20T06:05:33.404Z",
+  "gegenereerdOp": "2026-12-20T11:59:44.571Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 974,
-    "verhalen": 730,
-    "metMeerStukken": 124,
+    "stukken": 971,
+    "verhalen": 726,
+    "metMeerStukken": 122,
     "bijgesneden": 2,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 0,
+    "metRoute": 3,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 5
   },
   "verhalen": [
+    {
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-11-24-0a723a",
+      "kop": "Stroomstoring in Landsmeer",
+      "meting": {
+        "stukken": 6,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 6,
+        "eerste": "2026-11-24T11:00:55.107Z",
+        "laatste": "2026-12-20T04:46:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 26 dagen met stukken op 6 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-11-24-0a723a",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T11:00:55.107Z",
+          "type": null,
+          "titel": "Stroomstoring in Landsmeer"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/identiteit-en-voorzieningen-centraal-in-verder-overleg-oostzaan-purmerend/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Identiteit en voorzieningen centraal in verder overleg Oostzaan – Pur…"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515893/verkocht-dit-is-de-nieuwe-eigenaar-van-restaurant-de-krokodil-in-krommenie",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-16T15:16:00.000Z",
+          "type": null,
+          "titel": "Verkocht! Dit is de nieuwe eigenaar van restaurant De Krokodil in Kro…"
+        },
+        {
+          "k": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb",
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-12-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516084/top-10-bekend-hier-haal-je-de-beste-oliebollen-van-noord-holland",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-18T09:00:00.000Z",
+          "type": null,
+          "titel": "Top 10 bekend: hier haal je dé Beste Oliebollen van Noord-Holland"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-20-d034e0",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-20T04:46:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Volendam"
+        }
+      ]
+    },
+    {
+      "id": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
+      "kop": "Vraagtekens bij schimmige regels camperplaats Wormerveer",
+      "meting": {
+        "stukken": 5,
+        "media": 2,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 5,
+        "eerste": "2026-11-29T14:00:00.000Z",
+        "laatste": "2026-12-20T11:28:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 21 dagen met stukken op 5 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-29T14:00:00.000Z",
+          "type": null,
+          "titel": "Vraagtekens bij schimmige regels camperplaats Wormerveer"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/handhaving-vindt-camperplaats-wormerveer-maar-waar-moeten-de-bewoners-heen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-05T23:00:00.000Z",
+          "type": null,
+          "titel": "Handhaving bij Camperplaats Wormerveer, maar waar moeten bewoners hee…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/zeven-fracties-willen-af-van-camperplaats-in-wormerveer",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-15T14:36:00.000Z",
+          "type": null,
+          "titel": "Zeven fracties willen af van camperplaats in Wormerveer"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/98f4083d-2a25-43e6-a5ad-dd2916a5654a",
+          "bron": "zaanstad-moties",
+          "datum": "2026-12-18T17:39:01.083Z",
+          "type": null,
+          "titel": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/toerisme-speelt-geen-rol-bij-besluit-opheffing-camperplaats",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-20T11:28:00.000Z",
+          "type": null,
+          "titel": "Toerisme speelt geen rol bij besluit opheffing camperplaats"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/fototijdreis-militaireweg-krommenie/",
+      "kop": "Fototijdreis: Militaireweg Krommenie",
+      "meting": {
+        "stukken": 4,
+        "media": 1,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 1,
+        "dagen": 4,
+        "eerste": "2026-11-21T23:00:00.000Z",
+        "laatste": "2026-12-19T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 28 dagen met stukken op 4 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/fototijdreis-militaireweg-krommenie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-21T23:00:00.000Z",
+          "type": null,
+          "titel": "Fototijdreis: Militaireweg Krommenie"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fototijdreis-zuiderkerk-zaandam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-28T23:00:00.000Z",
+          "type": null,
+          "titel": "Fototijdreis: Zuiderkerk Zaandam"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fototijdreis-tolstoistraat-zaandam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-05T23:00:00.000Z",
+          "type": null,
+          "titel": "Fototijdreis: Tolstoistraat Zaandam"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fototijdreis-gorterspad-zaandijk/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-19T23:00:00.000Z",
+          "type": null,
+          "titel": "Fototijdreis: Gorterspad, Zaandijk"
+        }
+      ]
+    },
     {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
       "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
@@ -923,51 +1097,6 @@
       ]
     },
     {
-      "id": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
-      "kop": "Vraagtekens bij schimmige regels camperplaats Wormerveer",
-      "meting": {
-        "stukken": 4,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 4,
-        "eerste": "2026-11-29T14:00:00.000Z",
-        "laatste": "2026-12-18T17:39:01.083Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-29T14:00:00.000Z",
-          "type": null,
-          "titel": "Vraagtekens bij schimmige regels camperplaats Wormerveer"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/handhaving-vindt-camperplaats-wormerveer-maar-waar-moeten-de-bewoners-heen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-05T23:00:00.000Z",
-          "type": null,
-          "titel": "Handhaving bij Camperplaats Wormerveer, maar waar moeten bewoners hee…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/zeven-fracties-willen-af-van-camperplaats-in-wormerveer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-15T14:36:00.000Z",
-          "type": null,
-          "titel": "Zeven fracties willen af van camperplaats in Wormerveer"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/98f4083d-2a25-43e6-a5ad-dd2916a5654a",
-          "bron": "zaanstad-moties",
-          "datum": "2026-12-18T17:39:01.083Z",
-          "type": null,
-          "titel": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer"
-        }
-      ]
-    },
-    {
       "id": "b:https://www.rodi.nl/zaanstad/nieuws/513196/avondwandeling-rondom-station-zaandijk-zaanse-schans-vraagt-aandacht-voor-geweld-tegen-vrouwen-en-onveilige-plekken",
       "kop": "Avondwandeling rondom Station Zaandijk Zaanse Schans vraagt aandacht voor geweld tegen vrouwen en onveilige plekken",
       "meting": {
@@ -1040,44 +1169,6 @@
           "datum": "2026-12-18T11:30:00.000Z",
           "type": null,
           "titel": "Etalage leegstaande winkel tijdelijk visitekaartje Zaanbocht"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
-      "kop": "Stroomstoring in Wormer",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-24T12:00:45.965Z",
-        "laatste": "2026-11-29T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-24T12:00:45.965Z",
-          "type": null,
-          "titel": "Stroomstoring in Wormer"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/actueel/regionale-stroomstoring-trof-ruim-27000-aansluitingen",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-26T15:16:00.000Z",
-          "type": null,
-          "titel": "Regionale stroomstoring trof ruim 27.000 aansluitingen"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/brand-in-appartement-boven-obs-de-eendragt-in-wormer/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Brand in appartement boven OBS De Eendragt in Wormer"
         }
       ]
     },
@@ -1458,44 +1549,6 @@
           "datum": "2026-12-15T16:41:23.423Z",
           "type": null,
           "titel": "Schriftelijke vragen: Artikel 51 vragen CDA - DZ kaartverkoop en veil…"
-        }
-      ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/515264/vishandel-plat-in-zaandam-krijgt-zeven-maanden-extra-we-blijven-positief",
-      "kop": "Vishandel Plat in Zaandam krijgt zeven maanden extra: ‘We blijven positief’",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-12-10T16:00:00.000Z",
-        "laatste": "2026-12-18T10:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515264/vishandel-plat-in-zaandam-krijgt-zeven-maanden-extra-we-blijven-positief",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-10T16:00:00.000Z",
-          "type": null,
-          "titel": "Vishandel Plat in Zaandam krijgt zeven maanden extra: ‘We blijven pos…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vishandel-plat-voorlopig-veilig-op-huidige-plek-op-zuiderhout",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-12T12:00:00.000Z",
-          "type": null,
-          "titel": "Vishandel Plat voorlopig veilig op huidige plek op Zuiderhout"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vergunning-verleend-voor-vernieuwing-viskiosk-in-assendelft",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-18T10:30:00.000Z",
-          "type": null,
-          "titel": "Vergunning verleend voor vernieuwing viskiosk in Assendelft"
         }
       ]
     }
