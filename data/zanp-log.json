@@ -1,251 +1,7 @@
 {
-  "gegenereerdOp": "2026-12-20T17:11:00.634Z",
+  "gegenereerdOp": "2026-12-20T21:27:34.390Z",
   "uitleg": "Per run per onderdeel: tellers (optellend), waarden (meting van die run), voorbeelden en regels. De laatste 24 runs hebben voorbeelden en regels; 'dagen' telt de tellers per dag op.",
   "runs": [
-    {
-      "tijd": "2026-11-26T08:00:47.393Z",
-      "duurMs": 28777,
-      "onderdelen": {
-        "spelling": {
-          "tellers": {
-            "gecontroleerd": 1,
-            "ok": 1
-          },
-          "waarden": {}
-        },
-        "ai": {
-          "tellers": {},
-          "waarden": {
-            "modellenBeschikbaar": [
-              "gemini-2.5-flash",
-              "gemini-2.5-flash-lite",
-              "gemini-2.5-pro",
-              "gemini-3-flash-preview",
-              "gemini-3.1-flash-lite",
-              "gemini-3.1-flash-lite-preview",
-              "gemini-3.1-pro-preview",
-              "gemini-3.1-pro-preview-customtools",
-              "gemini-3.5-flash",
-              "gemini-3.5-flash-lite",
-              "gemini-3.6-flash",
-              "gemini-3.7-flash",
-              "gemini-3.8-flash",
-              "gemini-flash-latest",
-              "gemini-flash-lite-latest",
-              "gemini-pro-latest",
-              "nano-banana-pro-preview"
-            ],
-            "perModelVandaag": {
-              "gemini-flash-lite-latest": 3,
-              "gemini-3.1-flash-lite": 0,
-              "gemini-2.5-flash-lite": 0,
-              "gemini-flash-latest": 0,
-              "gemini-3.6-flash": 0
-            }
-          }
-        },
-        "bronnen": {
-          "tellers": {
-            "gescrapet": 9,
-            "fout": 0,
-            "leegZonderFout": 4
-          },
-          "waarden": {
-            "leegZonderFoutLijst": [
-              "vervoerregio-overzichten",
-              "zaanstad-moties",
-              "zaanstad-schriftelijke-vragen",
-              "zaanstad-camera"
-            ]
-          }
-        },
-        "tekst": {
-          "tellers": {
-            "aangeboden": 3,
-            "geschreven": 3,
-            "teOudOvergeslagen": 0,
-            "leegOvergeslagen": 0,
-            "rommelRegelsWeg": 2,
-            "alineasHerleid": 2,
-            "titelHerhalingWeg": 1,
-            "methode-lijst": 1,
-            "methode-run": 2,
-            "oudeBestandenOvergezet": 0,
-            "dagbestandenVerwijderd": 0,
-            "bytesVerwijderd": 0
-          },
-          "waarden": {
-            "oudsteDagbestand": "2026-11-12",
-            "dekkingPct": 100,
-            "berichtenZonderTekst": 0,
-            "dekkingPerBron": {
-              "stroomstoringkaart": {
-                "berichten": 53,
-                "metTekst": 53,
-                "pct": 100,
-                "gemTekens": 314
-              },
-              "DeOrkaan": {
-                "berichten": 129,
-                "metTekst": 129,
-                "pct": 100,
-                "gemTekens": 2558
-              },
-              "nh-actueel": {
-                "berichten": 31,
-                "metTekst": 31,
-                "pct": 100,
-                "gemTekens": 2817
-              },
-              "omgevingsdienstnoordzeekanaal": {
-                "berichten": 2,
-                "metTekst": 2,
-                "pct": 100,
-                "gemTekens": 1836
-              },
-              "ibabs-collegeberichten": {
-                "berichten": 13,
-                "metTekst": 13,
-                "pct": 100,
-                "gemTekens": 6179
-              },
-              "ibabs-ingekomen-stukken": {
-                "berichten": 16,
-                "metTekst": 16,
-                "pct": 100,
-                "gemTekens": 5890
-              },
-              "bekendmakingen": {
-                "berichten": 21,
-                "metTekst": 21,
-                "pct": 100,
-                "gemTekens": 6257
-              },
-              "vervoerregio-overzichten": {
-                "berichten": 5,
-                "metTekst": 5,
-                "pct": 100,
-                "gemTekens": 6250
-              },
-              "zaanstad-schriftelijke-vragen": {
-                "berichten": 5,
-                "metTekst": 5,
-                "pct": 100,
-                "gemTekens": 8437
-              },
-              "zaanstad-moties": {
-                "berichten": 21,
-                "metTekst": 21,
-                "pct": 100,
-                "gemTekens": 1070
-              }
-            }
-          }
-        },
-        "jubileum": {
-          "tellers": {
-            "nieuwsRood": 0,
-            "agendaRood": 0,
-            "uitgesloten": 0,
-            "alRoodDoorPrioriteit": 0
-          },
-          "waarden": {}
-        },
-        "bronRood": {
-          "tellers": {
-            "rood": 1,
-            "alRood": 56
-          },
-          "waarden": {}
-        },
-        "samengesteld": {
-          "tellers": {},
-          "waarden": {
-            "modus": "schaduw",
-            "stats": {
-              "stukken": 71,
-              "groepen": 2,
-              "nieuw": 0,
-              "bijgewerkt": 0,
-              "ongewijzigd": 0,
-              "afgewezenEerder": 0,
-              "aiGevraagd": 0,
-              "aiNee": 0,
-              "afgekeurd": 0,
-              "uitgesteld": 2,
-              "geenAI": 0
-            }
-          }
-        },
-        "besluitenlijst": {
-          "tellers": {},
-          "waarden": {
-            "modus": "schaduw",
-            "stats": {
-              "vergaderingen": 3,
-              "gecontroleerd": 0,
-              "besluitenlijstGevonden": 0,
-              "aiGevraagd": 0,
-              "alineasAI": 0,
-              "alineasCode": 0,
-              "afgekeurd": 0,
-              "klaar": 0,
-              "fouten": 0
-            }
-          }
-        },
-        "verslag": {
-          "tellers": {},
-          "waarden": {
-            "modus": "schaduw",
-            "stats": {
-              "vergaderingen": 3,
-              "gecontroleerd": 0,
-              "verslagGevonden": 0,
-              "aiGevraagd": 0,
-              "onderwerpen": 0,
-              "berichten": 0,
-              "overgeslagen": 0,
-              "afgekeurd": 0,
-              "klaar": 0,
-              "fouten": 0
-            }
-          }
-        },
-        "dossiers": {
-          "tellers": {
-            "stubsNieuw": 2,
-            "stubsVerlopen": 0,
-            "aiControles": 0,
-            "aiJa": 0,
-            "aiNee": 0,
-            "aiFout": 0,
-            "nieuweDossiers": 0,
-            "itemsToegevoegd": 0,
-            "dossiersVerlopen": 0
-          },
-          "waarden": {
-            "kandidatenDezeRun": [],
-            "stubsTotaal": 440,
-            "verhalen": 407,
-            "kandidaten": 0,
-            "dossiersActief": 0,
-            "modus": "log",
-            "dossiers": []
-          }
-        },
-        "run": {
-          "tellers": {},
-          "waarden": {
-            "berichten": 311,
-            "agendaItems": 122,
-            "aiVerzoeken": 3,
-            "geminiDagGebruikt": "3/80",
-            "duurSeconden": 29
-          }
-        }
-      }
-    },
     {
       "tijd": "2026-11-26T09:00:48.470Z",
       "duurMs": 59883,
@@ -11641,11 +11397,7 @@
       "onderdelen": {
         "spelling": {
           "tellers": {},
-          "waarden": {},
-          "voorbeelden": [],
-          "regels": [
-            "Nederlands woordenboek geladen."
-          ]
+          "waarden": {}
         },
         "bronnen": {
           "tellers": {
@@ -11661,9 +11413,7 @@
               "zaanstad-camera",
               "stroomstoringkaart"
             ]
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "ai": {
           "tellers": {
@@ -11679,76 +11429,7 @@
               "gemini-3-flash-preview": 0,
               "gemini-3-flash": 0
             }
-          },
-          "voorbeelden": [
-            {
-              "bron": "DeOrkaan",
-              "kop": "Creatieve oplossing: schuin oversteken bij Savornin Lohmanstraat…",
-              "modus": "analyse",
-              "categorie": "http-401",
-              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
-              "status": 401
-            },
-            {
-              "bron": "DeOrkaan",
-              "kop": "Brug weg… 🎥 / 📸",
-              "modus": "analyse",
-              "categorie": "http-401",
-              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
-              "status": 401
-            },
-            {
-              "bron": "DeOrkaan",
-              "kop": "Sluiproute Zuiddijk snel ontdekt door automobilisten – update",
-              "modus": "analyse",
-              "categorie": "http-401",
-              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
-              "status": 401
-            },
-            {
-              "bron": "DeOrkaan",
-              "kop": "Opnieuw ongeluk op Kolkweg: automobilist rijdt verkeerslicht omver",
-              "modus": "analyse",
-              "categorie": "http-401",
-              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
-              "status": 401
-            },
-            {
-              "bron": "DeOrkaan",
-              "kop": "Van pindakaas tot açaí: Karam experimenteert erop los bij Shake It Up",
-              "modus": "analyse",
-              "categorie": "http-401",
-              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
-              "status": 401
-            },
-            {
-              "bron": "DeOrkaan",
-              "kop": "Waarheen: Queer Art-expositie, Nathalia Milstein, Wereldlichtjesdag 🎙",
-              "modus": "analyse",
-              "categorie": "http-401",
-              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
-              "status": 401
-            },
-            {
-              "bron": "DeOrkaan",
-              "kop": "Sporting Krommenie nog altijd koploper na héérlijke clash met Fortuna Wormerveer ⚽️🎙",
-              "modus": "analyse",
-              "categorie": "http-401",
-              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
-              "status": 401
-            },
-            {
-              "bron": "DeOrkaan",
-              "kop": "Snoep voor het oog: iets van licht",
-              "modus": "analyse",
-              "categorie": "http-401",
-              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
-              "status": 401
-            }
-          ],
-          "regels": [
-            "12x http-401: HTTP 401: API key not valid. Please pass a valid API key. (bronnen: DeOrkaan)"
-          ]
+          }
         },
         "tekst": {
           "tellers": {
@@ -11843,24 +11524,7 @@
                 "gemTekens": 1057
               }
             }
-          },
-          "voorbeelden": [
-            {
-              "bron": "DeOrkaan",
-              "methode": "run",
-              "kop": "Creatieve oplossing: schuin oversteken bij Savornin Lohmanstraat…",
-              "tekensVoor": 1000,
-              "tekensNa": 1002,
-              "alineas": 3,
-              "rommelRegelsWeg": 0,
-              "alineasHerleid": true,
-              "begin": "Het zal wel een tijdelijke oplossing zijn, maar helemaal jofel ziet het toch niet uit. Wie vanaf de Savornin Lohmanstraat in Zaandam richting Oostzijde wil, moet van rechts naar links de straat schuin oversteken. In de O",
-              "eind": "to’s nu ook gebruik kunnen maken van deze route. Door Piet Bakker, foto’s: Rens Kamminga (boven) en Adri Kuiper (onder)."
-            }
-          ],
-          "regels": [
-            "Dekking volledige tekst: 306/307 berichten (100%). Laagst: zaanstad-camera 1/2 (50%)."
-          ]
+          }
         },
         "jubileum": {
           "tellers": {
@@ -11869,18 +11533,14 @@
             "uitgesloten": 0,
             "alRoodDoorPrioriteit": 0
           },
-          "waarden": {},
-          "voorbeelden": [],
-          "regels": []
+          "waarden": {}
         },
         "bronRood": {
           "tellers": {
             "rood": 0,
             "alRood": 24
           },
-          "waarden": {},
-          "voorbeelden": [],
-          "regels": []
+          "waarden": {}
         },
         "samengesteld": {
           "tellers": {},
@@ -11899,9 +11559,7 @@
               "uitgesteld": 4,
               "geenAI": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "besluitenlijst": {
           "tellers": {},
@@ -11918,9 +11576,7 @@
               "klaar": 0,
               "fouten": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "verslag": {
           "tellers": {},
@@ -11938,9 +11594,7 @@
               "klaar": 0,
               "fouten": 0
             }
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         },
         "dossiers": {
           "tellers": {
@@ -11973,13 +11627,7 @@
             "dossiers": [
               "Zaanse Schans (9)"
             ]
-          },
-          "voorbeelden": [],
-          "regels": [
-            "AI-controle van \"vragen\" mislukte (volgende run opnieuw): HTTP 401: API key not valid. Please pass a valid API key.",
-            "AI-controle van \"schriftelijk\" mislukte (volgende run opnieuw): HTTP 401: API key not valid. Please pass a valid API key.",
-            "AI-controle van \"begroting\" mislukte (volgende run opnieuw): HTTP 401: API key not valid. Please pass a valid API key."
-          ]
+          }
         },
         "run": {
           "tellers": {},
@@ -11989,9 +11637,7 @@
             "aiVerzoeken": 0,
             "geminiDagGebruikt": "0/80",
             "duurSeconden": 49
-          },
-          "voorbeelden": [],
-          "regels": []
+          }
         }
       }
     },
@@ -20715,6 +20361,377 @@
           "regels": []
         }
       }
+    },
+    {
+      "tijd": "2026-12-20T21:27:34.390Z",
+      "duurMs": 87988,
+      "onderdelen": {
+        "spelling": {
+          "tellers": {},
+          "waarden": {},
+          "voorbeelden": [],
+          "regels": [
+            "Nederlands woordenboek geladen."
+          ]
+        },
+        "bronnen": {
+          "tellers": {
+            "gescrapet": 9,
+            "fout": 1,
+            "leegZonderFout": 5,
+            "timeOut": 1
+          },
+          "waarden": {
+            "leegZonderFoutLijst": [
+              "vervoerregio-overzichten",
+              "zaanstad-moties",
+              "zaanstad-schriftelijke-vragen",
+              "zaanstad-camera",
+              "stroomstoringkaart"
+            ]
+          },
+          "voorbeelden": [
+            {
+              "bron": "nh-cultuur",
+              "bericht": "time-out na 45.0s bij nh-cultuur",
+              "duurSec": 45,
+              "opeenvolgendFout": 1
+            }
+          ],
+          "regels": [
+            "[nh-cultuur] scrapen mislukt na 45s (1x achter elkaar): time-out na 45.0s bij nh-cultuur"
+          ]
+        },
+        "ai": {
+          "tellers": {
+            "fout-http-401": 12
+          },
+          "waarden": {
+            "perModelVandaag": {
+              "gemini-flash-lite-latest": 0,
+              "gemini-3.1-flash-lite": 0,
+              "gemini-2.5-flash-lite": 0,
+              "gemini-flash-latest": 0,
+              "gemini-3.6-flash": 0,
+              "gemini-3-flash-preview": 0,
+              "gemini-3-flash": 0
+            }
+          },
+          "voorbeelden": [
+            {
+              "bron": "DeOrkaan",
+              "kop": "Eerste Herrie van Hier festival in de Kade",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "Decemberhuisjes kijken #2: Hendrik Andriessenstraat in Zaandijk",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "Zaanse Olifantenpaadjes XXXVI: Hoogaarslaan, Zaandam",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "Bomen over boom: de laatste kerstboom van V&D Zaandam",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "‘Uniek moment’: klokkengieten op De Burcht!",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "Fototijdreis: Gorterspad, Zaandijk",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "Boom optuigen voor Save the Children",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            },
+            {
+              "bron": "DeOrkaan",
+              "kop": "Waarheen: Piggelmee, Het Zwanenmeer, roeien 🎙",
+              "modus": "analyse",
+              "categorie": "http-401",
+              "reden": "HTTP 401: API key not valid. Please pass a valid API key.",
+              "status": 401
+            }
+          ],
+          "regels": [
+            "12x http-401: HTTP 401: API key not valid. Please pass a valid API key. (bronnen: DeOrkaan)"
+          ]
+        },
+        "tekst": {
+          "tellers": {
+            "aangeboden": 2,
+            "geschreven": 2,
+            "teOudOvergeslagen": 0,
+            "leegOvergeslagen": 0,
+            "rommelRegelsWeg": 0,
+            "alineasHerleid": 1,
+            "titelHerhalingWeg": 0,
+            "methode-run": 2,
+            "oudeBestandenOvergezet": 0,
+            "dagbestandenVerwijderd": 0,
+            "bytesVerwijderd": 0
+          },
+          "waarden": {
+            "oudsteDagbestand": "2026-12-06",
+            "dekkingPct": 100,
+            "berichtenZonderTekst": 0,
+            "dekkingPerBron": {
+              "stroomstoringkaart": {
+                "berichten": 21,
+                "metTekst": 21,
+                "pct": 100,
+                "gemTekens": 318
+              },
+              "DeOrkaan": {
+                "berichten": 181,
+                "metTekst": 181,
+                "pct": 100,
+                "gemTekens": 2891
+              },
+              "zaanstad-moties": {
+                "berichten": 9,
+                "metTekst": 9,
+                "pct": 100,
+                "gemTekens": 973
+              },
+              "bekendmakingen": {
+                "berichten": 26,
+                "metTekst": 26,
+                "pct": 100,
+                "gemTekens": 4089
+              },
+              "ibabs-ingekomen-stukken": {
+                "berichten": 35,
+                "metTekst": 35,
+                "pct": 100,
+                "gemTekens": 3972
+              },
+              "vervoerregio-overzichten": {
+                "berichten": 5,
+                "metTekst": 5,
+                "pct": 100,
+                "gemTekens": 6570
+              },
+              "rechtspraak-noord-holland": {
+                "berichten": 1,
+                "metTekst": 1,
+                "pct": 100,
+                "gemTekens": 6008
+              },
+              "nh-actueel": {
+                "berichten": 24,
+                "metTekst": 24,
+                "pct": 100,
+                "gemTekens": 2576
+              },
+              "rekenkamer-amsterdam-zaanstad": {
+                "berichten": 3,
+                "metTekst": 3,
+                "pct": 100,
+                "gemTekens": 807
+              },
+              "ibabs-collegeberichten": {
+                "berichten": 18,
+                "metTekst": 18,
+                "pct": 100,
+                "gemTekens": 7627
+              },
+              "zaanstad-schriftelijke-vragen": {
+                "berichten": 4,
+                "metTekst": 4,
+                "pct": 100,
+                "gemTekens": 5859
+              },
+              "omgevingsdienstnoordzeekanaal": {
+                "berichten": 2,
+                "metTekst": 2,
+                "pct": 100,
+                "gemTekens": 3620
+              }
+            }
+          },
+          "voorbeelden": [
+            {
+              "bron": "DeOrkaan",
+              "methode": "run",
+              "kop": "Eerste Herrie van Hier festival in de Kade",
+              "tekensVoor": 1297,
+              "tekensNa": 1299,
+              "alineas": 3,
+              "rommelRegelsWeg": 0,
+              "alineasHerleid": true,
+              "begin": "Opgezet door de Zaanse band Rabauw, vond het eerste Herrie van Hier-festival gisteravond – 19 december – plaats in Poppodium De Kade in Zaandam. De herrie werd geproduceerd door muzikanten uit de buurt (en soms iets verd",
+              "eind": "gen werk en covers, allemaal in het Nederlands. Door Marijn Kerkhoven op basis van de optredens en aankondiging De Kade."
+            }
+          ],
+          "regels": [
+            "Dekking volledige tekst: 329/329 berichten (100%)."
+          ]
+        },
+        "jubileum": {
+          "tellers": {
+            "nieuwsRood": 0,
+            "agendaRood": 0,
+            "uitgesloten": 0,
+            "alRoodDoorPrioriteit": 0
+          },
+          "waarden": {},
+          "voorbeelden": [],
+          "regels": []
+        },
+        "bronRood": {
+          "tellers": {
+            "rood": 0,
+            "alRood": 21
+          },
+          "waarden": {},
+          "voorbeelden": [],
+          "regels": []
+        },
+        "samengesteld": {
+          "tellers": {},
+          "waarden": {
+            "modus": "schaduw",
+            "stats": {
+              "stukken": 90,
+              "groepen": 3,
+              "nieuw": 0,
+              "bijgewerkt": 0,
+              "ongewijzigd": 0,
+              "afgewezenEerder": 0,
+              "aiGevraagd": 0,
+              "aiNee": 0,
+              "afgekeurd": 0,
+              "uitgesteld": 3,
+              "geenAI": 0
+            }
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "besluitenlijst": {
+          "tellers": {},
+          "waarden": {
+            "modus": "schaduw",
+            "stats": {
+              "vergaderingen": 3,
+              "gecontroleerd": 1,
+              "besluitenlijstGevonden": 0,
+              "aiGevraagd": 0,
+              "alineasAI": 0,
+              "alineasCode": 0,
+              "afgekeurd": 0,
+              "klaar": 0,
+              "fouten": 0
+            },
+            "fout-00b47192": "HTTP 403 voor https://zaanstad.bestuurlijkeinformatie.nl/Agenda/Index/00b47192-c923-41a5-9d23-82b5e62be223"
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "verslag": {
+          "tellers": {},
+          "waarden": {
+            "modus": "schaduw",
+            "stats": {
+              "vergaderingen": 5,
+              "gecontroleerd": 2,
+              "verslagGevonden": 0,
+              "aiGevraagd": 0,
+              "onderwerpen": 0,
+              "berichten": 0,
+              "overgeslagen": 0,
+              "afgekeurd": 0,
+              "klaar": 0,
+              "fouten": 0
+            },
+            "fout-00b47192": "HTTP 403 voor https://zaanstad.bestuurlijkeinformatie.nl/Agenda/Index/00b47192-c923-41a5-9d23-82b5e62be223"
+          },
+          "voorbeelden": [],
+          "regels": []
+        },
+        "dossiers": {
+          "tellers": {
+            "stubsNieuw": 0,
+            "stubsVerlopen": 0,
+            "aiControles": 3,
+            "aiJa": 0,
+            "aiNee": 0,
+            "aiFout": 3,
+            "nieuweDossiers": 0,
+            "itemsToegevoegd": 0,
+            "dossiersVerlopen": 0
+          },
+          "waarden": {
+            "kandidatenDezeRun": [
+              "vragen (20)",
+              "schriftelijk (15)",
+              "onderzoek (12)",
+              "wethouder (11)",
+              "woning (10)",
+              "begroting (10)",
+              "miljo (9)",
+              "extra (9)"
+            ],
+            "stubsTotaal": 659,
+            "verhalen": 616,
+            "kandidaten": 29,
+            "dossiersActief": 1,
+            "modus": "log",
+            "dossiers": [
+              "Zaanse Schans (9)"
+            ]
+          },
+          "voorbeelden": [],
+          "regels": [
+            "AI-controle van \"vragen\" mislukte (volgende run opnieuw): HTTP 401: API key not valid. Please pass a valid API key.",
+            "AI-controle van \"schriftelijk\" mislukte (volgende run opnieuw): HTTP 401: API key not valid. Please pass a valid API key.",
+            "AI-controle van \"onderzoek\" mislukte (volgende run opnieuw): HTTP 401: API key not valid. Please pass a valid API key."
+          ]
+        },
+        "run": {
+          "tellers": {},
+          "waarden": {
+            "berichten": 333,
+            "agendaItems": 26,
+            "aiVerzoeken": 0,
+            "geminiDagGebruikt": "0/80",
+            "duurSeconden": 88
+          },
+          "voorbeelden": [],
+          "regels": []
+        }
+      }
     }
   ],
   "dagen": {
@@ -21418,30 +21435,31 @@
       }
     },
     "2026-12-20": {
-      "runs": 4,
+      "runs": 5,
       "tellers": {
         "spelling": {},
         "bronnen": {
-          "gescrapet": 46,
-          "fout": 2,
-          "leegZonderFout": 18
+          "gescrapet": 55,
+          "fout": 3,
+          "leegZonderFout": 23,
+          "timeOut": 1
         },
         "ai": {
-          "fout-http-401": 48
+          "fout-http-401": 60
         },
         "tekst": {
-          "aangeboden": 10,
-          "geschreven": 10,
+          "aangeboden": 12,
+          "geschreven": 12,
           "teOudOvergeslagen": 0,
           "leegOvergeslagen": 0,
           "rommelRegelsWeg": 0,
-          "alineasHerleid": 7,
+          "alineasHerleid": 8,
           "titelHerhalingWeg": 2,
           "methode-lijst": 2,
           "oudeBestandenOvergezet": 0,
           "dagbestandenVerwijderd": 1,
           "bytesVerwijderd": 27883,
-          "methode-run": 7,
+          "methode-run": 9,
           "methode-artikel": 1
         },
         "jubileum": {
@@ -21452,7 +21470,7 @@
         },
         "bronRood": {
           "rood": 2,
-          "alRood": 80
+          "alRood": 101
         },
         "samengesteld": {},
         "besluitenlijst": {},
@@ -21460,10 +21478,10 @@
         "dossiers": {
           "stubsNieuw": 2,
           "stubsVerlopen": 0,
-          "aiControles": 12,
+          "aiControles": 15,
           "aiJa": 0,
           "aiNee": 0,
-          "aiFout": 12,
+          "aiFout": 15,
           "nieuweDossiers": 0,
           "itemsToegevoegd": 0,
           "dossiersVerlopen": 0
