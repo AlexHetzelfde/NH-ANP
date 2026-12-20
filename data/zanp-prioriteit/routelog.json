@@ -1,10 +1,10 @@
 {
-  "gegenereerdOp": "2026-12-20T11:59:44.571Z",
+  "gegenereerdOp": "2026-12-20T17:11:00.634Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 971,
-    "verhalen": 726,
+    "stukken": 969,
+    "verhalen": 725,
     "metMeerStukken": 122,
     "bijgesneden": 2,
     "teGroot": 0,
@@ -374,6 +374,44 @@
           "datum": "2026-12-10T08:00:00.000Z",
           "type": null,
           "titel": "Fluxus heet vanaf 2027 Cultuurbedrijf Zaanstad, met drie nieuwe labels"
+        }
+      ]
+    },
+    {
+      "id": "b:https://www.rodi.nl/zaanstad/nieuws/515969/twee-nieuwe-carillonklokken-worden-live-gegoten-op-de-burcht-in-zaandam",
+      "kop": "Twee nieuwe carillonklokken worden live gegoten op De Burcht in Zaandam",
+      "meting": {
+        "stukken": 3,
+        "media": 3,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 2,
+        "eerste": "2026-12-17T09:13:00.000Z",
+        "laatste": "2026-12-19T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515969/twee-nieuwe-carillonklokken-worden-live-gegoten-op-de-burcht-in-zaandam",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-17T09:13:00.000Z",
+          "type": null,
+          "titel": "Twee nieuwe carillonklokken worden live gegoten op De Burcht in Zaand…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/meester-klokkengieter-live-aan-het-werk-op-de-burcht",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-19T10:53:00.000Z",
+          "type": null,
+          "titel": "Meester klokkengieter live aan het werk op de Burcht"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/uniek-moment-klokkengieten-op-de-burcht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-19T23:00:00.000Z",
+          "type": null,
+          "titel": "‘Uniek moment’: klokkengieten op De Burcht!"
         }
       ]
     },
@@ -903,58 +941,6 @@
       ]
     },
     {
-      "id": "b:https://zaanstad.nieuws.nl/actueel/aanknopingspunten-voor-fusie-wormerland-en-purmerend",
-      "kop": "'Aanknopingspunten' voor fusie Wormerland en Purmerend",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 5,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-20T12:06:00.000Z",
-        "laatste": "2026-11-28T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/actueel/aanknopingspunten-voor-fusie-wormerland-en-purmerend",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-20T12:06:00.000Z",
-          "type": null,
-          "titel": "'Aanknopingspunten' voor fusie Wormerland en Purmerend"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/oostzaan-wil-verder-praten-met-purmerend/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Oostzaan wil verder praten met Purmerend"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/wormerland-en-oostzaan-nemen-stap-richting-purmerend/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Wormerland en Oostzaan zetten stap richting Purmerend"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/drie-oostzaanse-wethouders-bij-radio-9/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-23T14:00:56.794Z",
-          "type": null,
-          "titel": "Drie Oostzaanse wethouders bij Radio 9 📻"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/bestuurlijke-fusie-oostzaan-cda-tekent-niet-zomaar-bij-het-kruisje/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-28T23:00:00.000Z",
-          "type": null,
-          "titel": "Bestuurlijke fusie Oostzaan; CDA tekent niet zomaar bij het kruisje"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-23-b29a46",
       "kop": "Stroomstoring in Krommenie",
       "meting": {
@@ -1093,44 +1079,6 @@
           "datum": "2026-12-02T23:00:00.000Z",
           "type": null,
           "titel": "Beroep op het toestaan van nachtvluchten in het Luchthavenverkeersbes…"
-        }
-      ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/513196/avondwandeling-rondom-station-zaandijk-zaanse-schans-vraagt-aandacht-voor-geweld-tegen-vrouwen-en-onveilige-plekken",
-      "kop": "Avondwandeling rondom Station Zaandijk Zaanse Schans vraagt aandacht voor geweld tegen vrouwen en onveilige plekken",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-20T12:45:00.000Z",
-        "laatste": "2026-11-25T09:55:23.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513196/avondwandeling-rondom-station-zaandijk-zaanse-schans-vraagt-aandacht-voor-geweld-tegen-vrouwen-en-onveilige-plekken",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-20T12:45:00.000Z",
-          "type": null,
-          "titel": "Avondwandeling rondom Station Zaandijk Zaanse Schans vraagt aandacht…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/wandelen-om-vrouwonveiligheid-te-laten-zien-%f0%9f%8e%a7/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-23T23:00:00.000Z",
-          "type": null,
-          "titel": "Wandelen om vrouwonveiligheid te laten zien 🎧"
-        },
-        {
-          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/November_2026/Provinciehuis_kleurt_oranje_voor_Orange_the_World",
-          "bron": "nh-actueel",
-          "datum": "2026-11-25T09:55:23.000Z",
-          "type": null,
-          "titel": "Provinciehuis kleurt oranje voor Orange the World"
         }
       ]
     },
@@ -1549,6 +1497,44 @@
           "datum": "2026-12-15T16:41:23.423Z",
           "type": null,
           "titel": "Schriftelijke vragen: Artikel 51 vragen CDA - DZ kaartverkoop en veil…"
+        }
+      ]
+    },
+    {
+      "id": "b:https://www.rodi.nl/zaanstad/nieuws/515264/vishandel-plat-in-zaandam-krijgt-zeven-maanden-extra-we-blijven-positief",
+      "kop": "Vishandel Plat in Zaandam krijgt zeven maanden extra: ‘We blijven positief’",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-12-10T16:00:00.000Z",
+        "laatste": "2026-12-18T10:30:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515264/vishandel-plat-in-zaandam-krijgt-zeven-maanden-extra-we-blijven-positief",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-10T16:00:00.000Z",
+          "type": null,
+          "titel": "Vishandel Plat in Zaandam krijgt zeven maanden extra: ‘We blijven pos…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vishandel-plat-voorlopig-veilig-op-huidige-plek-op-zuiderhout",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-12T12:00:00.000Z",
+          "type": null,
+          "titel": "Vishandel Plat voorlopig veilig op huidige plek op Zuiderhout"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vergunning-verleend-voor-vernieuwing-viskiosk-in-assendelft",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-18T10:30:00.000Z",
+          "type": null,
+          "titel": "Vergunning verleend voor vernieuwing viskiosk in Assendelft"
         }
       ]
     }
