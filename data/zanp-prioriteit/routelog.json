@@ -1,109 +1,21 @@
 {
-  "gegenereerdOp": "2026-12-19T22:00:00.124Z",
+  "gegenereerdOp": "2026-12-20T00:45:54.988Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 989,
-    "verhalen": 742,
+    "stukken": 974,
+    "verhalen": 730,
     "metMeerStukken": 124,
     "bijgesneden": 2,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 2,
+    "metRoute": 0,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 5
   },
   "verhalen": [
-    {
-      "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547896.html",
-      "kop": "Aanwijzingsbesluit verblijfsontzegging omgeving De Tref te Zaandam",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-24T23:00:00.000Z",
-        "laatste": "2026-12-18T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 24 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547896.html",
-          "bron": "bekendmakingen",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "type": null,
-          "titel": "Aanwijzingsbesluit verblijfsontzegging omgeving De Tref te Zaandam"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515905/zaanstad-neemt-extra-maatregelen-tijdens-eerste-jaarwisseling-met-vuurwerkverbod-dit-gaat-er-gebeuren",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-16T15:53:00.000Z",
-          "type": null,
-          "titel": "Zaanstad neemt extra maatregelen tijdens eerste jaarwisseling met vuu…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/vuurwerkverbod-verblijfsontzeggingen-preventie-boetes-extra-licht-en-cameratoezicht/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-18T23:00:00.000Z",
-          "type": null,
-          "titel": "Vuurwerkverbod: verblijfsontzeggingen, preventie, boetes, extra licht…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
-      "kop": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-27T23:00:00.000Z",
-        "laatste": "2026-12-18T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 21 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-27T23:00:00.000Z",
-          "type": null,
-          "titel": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amste…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/roltrappen-station-zaandam-preventief-uit-vanwege-veiligheid",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-28T12:28:00.000Z",
-          "type": null,
-          "titel": "Roltrappen station Zaandam preventief uit vanwege veiligheid"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/roltrappen-station-zaandam-blijven-zeker-nog-maand-buiten-werking/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-18T23:00:00.000Z",
-          "type": null,
-          "titel": "Roltrappen station Zaandam nog zeker maand buiten werking"
-        }
-      ]
-    },
     {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
       "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
@@ -209,51 +121,6 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/lintjes-voor-fabriek-vrijwilligers/",
-      "kop": "Lintjes voor Fabriek-vrijwilligers",
-      "meting": {
-        "stukken": 4,
-        "media": 3,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 4,
-        "eerste": "2026-11-19T23:00:00.000Z",
-        "laatste": "2026-12-18T11:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/lintjes-voor-fabriek-vrijwilligers/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-19T23:00:00.000Z",
-          "type": null,
-          "titel": "Lintjes voor Fabriek-vrijwilligers"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/vier-lintjes-en-twee-erepenningen-van-zaanstad-op-een-dag",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-21T13:00:00.000Z",
-          "type": null,
-          "titel": "Vier lintjes en twee erepenningen van Zaanstad op één dag"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514583/lange-adem-en-doorzettingsvermogen-leveren-joost-kuipers-en-leon-hamming-uit-wormerveer-erepenning-op",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-04T08:04:00.000Z",
-          "type": null,
-          "titel": "Lange adem en doorzettingsvermogen leveren Joost Kuipers en Léon Hamm…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/etalage-leegstaande-winkel-tijdelijk-visitekaartje-zaanbocht",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-18T11:30:00.000Z",
-          "type": null,
-          "titel": "Etalage leegstaande winkel tijdelijk visitekaartje Zaanbocht"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/rechter-zet-huurders-met-35-miljoen-aan-vastgoed-uit-sociale-huurwoning/",
       "kop": "Rechter zet huurders met 3,5 miljoen aan vastgoed uit sociale huurwoning",
       "meting": {
@@ -337,27 +204,20 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/wethouder-karst-onderworpen-aan-vragenvuur-over-zaanse-schans/",
-      "kop": "Wethouder Karst onderworpen aan vragenvuur over Zaanse Schans",
+      "id": "n:https://www.deorkaan.nl/zaanse-schans-vrijwillige-bijdrage-werkt-eigenlijk-nergens-en-is-nooit-kostendekkend/",
+      "kop": "Zaanse Schans: vrijwillige bijdrage werkt eigenlijk nergens en is nooit kostendekkend",
       "meting": {
-        "stukken": 11,
+        "stukken": 10,
         "media": 2,
-        "mediaStukken": 5,
+        "mediaStukken": 4,
         "echo": 0,
         "onafhankelijk": 4,
-        "dagen": 6,
-        "eerste": "2026-11-19T23:00:00.000Z",
+        "dagen": 5,
+        "eerste": "2026-11-24T23:00:00.000Z",
         "laatste": "2026-12-01T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/wethouder-karst-onderworpen-aan-vragenvuur-over-zaanse-schans/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-19T23:00:00.000Z",
-          "type": null,
-          "titel": "Wethouder Karst onderworpen aan vragenvuur over Zaanse Schans"
-        },
         {
           "k": "n:https://www.deorkaan.nl/zaanse-schans-vrijwillige-bijdrage-werkt-eigenlijk-nergens-en-is-nooit-kostendekkend/",
           "bron": "DeOrkaan",
@@ -973,51 +833,6 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/poller-omlaag-winst-of-verlies/",
-      "kop": "Poller omlaag: winst of verlies?",
-      "meting": {
-        "stukken": 4,
-        "media": 2,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 4,
-        "eerste": "2026-11-19T23:00:00.000Z",
-        "laatste": "2026-12-07T09:39:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/poller-omlaag-winst-of-verlies/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-19T23:00:00.000Z",
-          "type": null,
-          "titel": "Poller omlaag: winst of verlies?"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/nog-een-bezwaar-tegen-verdwijnen-poller-eerst-de-veiligheid-regelen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-30T23:00:00.000Z",
-          "type": null,
-          "titel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/fietsersbond-vecht-weghalen-poller-czaar-peterstraat-aan",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-07T09:39:00.000Z",
-          "type": null,
-          "titel": "Fietsersbond vecht weghalen poller Czaar Peterstraat aan"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/ov-staking-in-de-zaanstreek-lang-wachten-op-de-bus/",
       "kop": "OV-staking in de Zaanstreek: lang wachten op de bus",
       "meting": {
@@ -1153,44 +968,6 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/kunstgalerie-unknown-moet-wijken-voor-nieuwbouw-oostkade/",
-      "kop": "Kunstgalerie UNKnowN moet wijken voor nieuwbouw Oostkade",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-19T23:00:00.000Z",
-        "laatste": "2026-12-02T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/kunstgalerie-unknown-moet-wijken-voor-nieuwbouw-oostkade/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-19T23:00:00.000Z",
-          "type": null,
-          "titel": "Kunstgalerie UNKnowN moet wijken voor nieuwbouw Oostkade"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513696/kunstgalerie-unknown-in-zaandam-sluit-het-is-jammer-dat-we-weg-moeten",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-26T08:18:00.000Z",
-          "type": null,
-          "titel": "Kunstgalerie UNKnowN in Zaandam sluit: ‘Het is jammer dat we weg moet…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/ramen-ingegooid-bij-galerie-unknown-in-zaandam/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-02T23:00:00.000Z",
-          "type": null,
-          "titel": "Ramen ingegooid bij galerie UNKnowN in Zaandam"
-        }
-      ]
-    },
-    {
       "id": "b:https://www.rodi.nl/zaanstad/nieuws/513196/avondwandeling-rondom-station-zaandijk-zaanse-schans-vraagt-aandacht-voor-geweld-tegen-vrouwen-en-onveilige-plekken",
       "kop": "Avondwandeling rondom Station Zaandijk Zaanse Schans vraagt aandacht voor geweld tegen vrouwen en onveilige plekken",
       "meting": {
@@ -1229,6 +1006,82 @@
       ]
     },
     {
+      "id": "b:https://zaanstad.nieuws.nl/gemeente/vier-lintjes-en-twee-erepenningen-van-zaanstad-op-een-dag",
+      "kop": "Vier lintjes en twee erepenningen van Zaanstad op één dag",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-21T13:00:00.000Z",
+        "laatste": "2026-12-18T11:30:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/vier-lintjes-en-twee-erepenningen-van-zaanstad-op-een-dag",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-21T13:00:00.000Z",
+          "type": null,
+          "titel": "Vier lintjes en twee erepenningen van Zaanstad op één dag"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514583/lange-adem-en-doorzettingsvermogen-leveren-joost-kuipers-en-leon-hamming-uit-wormerveer-erepenning-op",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-04T08:04:00.000Z",
+          "type": null,
+          "titel": "Lange adem en doorzettingsvermogen leveren Joost Kuipers en Léon Hamm…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/etalage-leegstaande-winkel-tijdelijk-visitekaartje-zaanbocht",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-18T11:30:00.000Z",
+          "type": null,
+          "titel": "Etalage leegstaande winkel tijdelijk visitekaartje Zaanbocht"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
+      "kop": "Stroomstoring in Wormer",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-24T12:00:45.965Z",
+        "laatste": "2026-11-29T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/wormer-2026-11-24-54437e",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T12:00:45.965Z",
+          "type": null,
+          "titel": "Stroomstoring in Wormer"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/regionale-stroomstoring-trof-ruim-27000-aansluitingen",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-26T15:16:00.000Z",
+          "type": null,
+          "titel": "Regionale stroomstoring trof ruim 27.000 aansluitingen"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/brand-in-appartement-boven-obs-de-eendragt-in-wormer/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Brand in appartement boven OBS De Eendragt in Wormer"
+        }
+      ]
+    },
+    {
       "id": "b:https://zaanstad.nieuws.nl/actueel/ouders-verongelukte-finn-21-laten-hem-voortleven-in-boek",
       "kop": "Ouders verongelukte Finn (21) laten hem voortleven in boek",
       "meting": {
@@ -1263,6 +1116,44 @@
           "datum": "2026-11-26T08:39:00.000Z",
           "type": null,
           "titel": "Edith en Roy uit Zaandam schrijven boek over hun plotseling overleden…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547896.html",
+      "kop": "Aanwijzingsbesluit verblijfsontzegging omgeving De Tref te Zaandam",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-24T23:00:00.000Z",
+        "laatste": "2026-12-18T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547896.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Aanwijzingsbesluit verblijfsontzegging omgeving De Tref te Zaandam"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515905/zaanstad-neemt-extra-maatregelen-tijdens-eerste-jaarwisseling-met-vuurwerkverbod-dit-gaat-er-gebeuren",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-16T15:53:00.000Z",
+          "type": null,
+          "titel": "Zaanstad neemt extra maatregelen tijdens eerste jaarwisseling met vuu…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/vuurwerkverbod-verblijfsontzeggingen-preventie-boetes-extra-licht-en-cameratoezicht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Vuurwerkverbod: verblijfsontzeggingen, preventie, boetes, extra licht…"
         }
       ]
     },
@@ -1381,6 +1272,44 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
+      "kop": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-27T23:00:00.000Z",
+        "laatste": "2026-12-18T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-27T23:00:00.000Z",
+          "type": null,
+          "titel": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amste…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/roltrappen-station-zaandam-preventief-uit-vanwege-veiligheid",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-28T12:28:00.000Z",
+          "type": null,
+          "titel": "Roltrappen station Zaandam preventief uit vanwege veiligheid"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/roltrappen-station-zaandam-blijven-zeker-nog-maand-buiten-werking/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Roltrappen station Zaandam nog zeker maand buiten werking"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/accu-opgeladen-tractor-in-brand/",
       "kop": "Accu opgeladen, tractor in brand",
       "meting": {
@@ -1453,6 +1382,44 @@
           "datum": "2026-12-04T13:36:00.000Z",
           "type": null,
           "titel": "Eisen tegen drie betrokkenen bij moord in Zaandam bekend"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
+      "kop": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-29T23:00:00.000Z",
+        "laatste": "2026-12-07T09:39:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/nog-een-bezwaar-tegen-verdwijnen-poller-eerst-de-veiligheid-regelen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/fietsersbond-vecht-weghalen-poller-czaar-peterstraat-aan",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-07T09:39:00.000Z",
+          "type": null,
+          "titel": "Fietsersbond vecht weghalen poller Czaar Peterstraat aan"
         }
       ]
     },
@@ -1597,10 +1564,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-12-06": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
     "2026-12-07": {
       "nieuwRood": [],
       "zonderDoel": []
@@ -1674,6 +1637,10 @@
       "zonderDoel": []
     },
     "2026-12-19": {
+      "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2026-12-20": {
       "nieuwRood": [],
       "zonderDoel": []
     }
