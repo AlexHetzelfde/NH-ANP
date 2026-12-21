@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-20T21:27:34.390Z",
+  "gegenereerdOp": "2026-12-21T01:07:46.382Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 971,
-    "verhalen": 727,
-    "metMeerStukken": 122,
+    "stukken": 960,
+    "verhalen": 718,
+    "metMeerStukken": 121,
     "bijgesneden": 2,
     "teGroot": 0,
-    "aiGevraagd": 20,
+    "aiGevraagd": 14,
     "aiBanden": 0,
-    "metRoute": 3,
+    "metRoute": 2,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 5
@@ -136,57 +136,6 @@
           "datum": "2026-12-20T11:28:00.000Z",
           "type": null,
           "titel": "Toerisme speelt geen rol bij besluit opheffing camperplaats"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/fototijdreis-militaireweg-krommenie/",
-      "kop": "Fototijdreis: Militaireweg Krommenie",
-      "meting": {
-        "stukken": 4,
-        "media": 1,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 1,
-        "dagen": 4,
-        "eerste": "2026-11-21T23:00:00.000Z",
-        "laatste": "2026-12-19T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 28 dagen met stukken op 4 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/fototijdreis-militaireweg-krommenie/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-21T23:00:00.000Z",
-          "type": null,
-          "titel": "Fototijdreis: Militaireweg Krommenie"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/fototijdreis-zuiderkerk-zaandam/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-28T23:00:00.000Z",
-          "type": null,
-          "titel": "Fototijdreis: Zuiderkerk Zaandam"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/fototijdreis-tolstoistraat-zaandam/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-05T23:00:00.000Z",
-          "type": null,
-          "titel": "Fototijdreis: Tolstoistraat Zaandam"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/fototijdreis-gorterspad-zaandijk/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-19T23:00:00.000Z",
-          "type": null,
-          "titel": "Fototijdreis: Gorterspad, Zaandijk"
         }
       ]
     },
@@ -1537,6 +1486,44 @@
           "titel": "Vergunning verleend voor vernieuwing viskiosk in Assendelft"
         }
       ]
+    },
+    {
+      "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-568466.html",
+      "kop": "Verkeersbesluit instellen van een Parkeerverbodzone in Westzaan",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-09T23:00:00.000Z",
+        "laatste": "2026-12-19T11:11:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-568466.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Verkeersbesluit instellen van een Parkeerverbodzone in Westzaan"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/zeven-straten-in-westzaan-worden-een-parkeerverbodszone",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-11T12:30:00.000Z",
+          "type": null,
+          "titel": "Zeven straten in Westzaan worden een parkeerverbodszone"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515537/parkeerverbod-in-zeven-straten-westzaan-borden-staan-er-eind-2026",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-19T11:11:00.000Z",
+          "type": null,
+          "titel": "Parkeerverbod in zeven straten Westzaan: borden staan er eind 2026"
+        }
+      ]
     }
   ],
   "aiVeto": {},
@@ -1603,10 +1590,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-12-07": {
-      "nieuwRood": [],
-      "zonderDoel": []
-    },
     "2026-12-08": {
       "nieuwRood": [
         {
@@ -1680,6 +1663,10 @@
       "zonderDoel": []
     },
     "2026-12-20": {
+      "nieuwRood": [],
+      "zonderDoel": []
+    },
+    "2026-12-21": {
       "nieuwRood": [],
       "zonderDoel": []
     }
