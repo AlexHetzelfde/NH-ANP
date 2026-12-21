@@ -1,86 +1,21 @@
 {
-  "gegenereerdOp": "2026-12-21T01:07:46.382Z",
+  "gegenereerdOp": "2026-12-21T08:44:25.333Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 960,
-    "verhalen": 718,
-    "metMeerStukken": 121,
+    "stukken": 968,
+    "verhalen": 725,
+    "metMeerStukken": 122,
     "bijgesneden": 2,
     "teGroot": 0,
-    "aiGevraagd": 14,
+    "aiGevraagd": 22,
     "aiBanden": 0,
-    "metRoute": 2,
+    "metRoute": 1,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 5
   },
   "verhalen": [
-    {
-      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-11-24-0a723a",
-      "kop": "Stroomstoring in Landsmeer",
-      "meting": {
-        "stukken": 6,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 4,
-        "dagen": 6,
-        "eerste": "2026-11-24T11:00:55.107Z",
-        "laatste": "2026-12-20T04:46:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 26 dagen met stukken op 6 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-11-24-0a723a",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-24T11:00:55.107Z",
-          "type": null,
-          "titel": "Stroomstoring in Landsmeer"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/identiteit-en-voorzieningen-centraal-in-verder-overleg-oostzaan-purmerend/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "type": null,
-          "titel": "Identiteit en voorzieningen centraal in verder overleg Oostzaan – Pur…"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515893/verkocht-dit-is-de-nieuwe-eigenaar-van-restaurant-de-krokodil-in-krommenie",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-16T15:16:00.000Z",
-          "type": null,
-          "titel": "Verkocht! Dit is de nieuwe eigenaar van restaurant De Krokodil in Kro…"
-        },
-        {
-          "k": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb",
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-12-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516084/top-10-bekend-hier-haal-je-de-beste-oliebollen-van-noord-holland",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-18T09:00:00.000Z",
-          "type": null,
-          "titel": "Top 10 bekend: hier haal je dé Beste Oliebollen van Noord-Holland"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-20-d034e0",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-20T04:46:00.000Z",
-          "type": "incident",
-          "titel": "Stroomstoring in Volendam"
-        }
-      ]
-    },
     {
       "id": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
       "kop": "Vraagtekens bij schimmige regels camperplaats Wormerveer",
@@ -827,6 +762,65 @@
           "datum": "2026-12-17T23:00:00.000Z",
           "type": "incident",
           "titel": "Woningsluiting Parkrijklaan: rechter vindt drugsopslag voldoende aann…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-11-24-0a723a",
+      "kop": "Stroomstoring in Landsmeer",
+      "meting": {
+        "stukken": 6,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 6,
+        "eerste": "2026-11-24T11:00:55.107Z",
+        "laatste": "2026-12-20T04:46:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-11-24-0a723a",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-11-24T11:00:55.107Z",
+          "type": null,
+          "titel": "Stroomstoring in Landsmeer"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/identiteit-en-voorzieningen-centraal-in-verder-overleg-oostzaan-purmerend/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Identiteit en voorzieningen centraal in verder overleg Oostzaan – Pur…"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515893/verkocht-dit-is-de-nieuwe-eigenaar-van-restaurant-de-krokodil-in-krommenie",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-16T15:16:00.000Z",
+          "type": null,
+          "titel": "Verkocht! Dit is de nieuwe eigenaar van restaurant De Krokodil in Kro…"
+        },
+        {
+          "k": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb",
+          "bron": "vervoerregio-overzichten",
+          "datum": "2026-12-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516084/top-10-bekend-hier-haal-je-de-beste-oliebollen-van-noord-holland",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-18T09:00:00.000Z",
+          "type": null,
+          "titel": "Top 10 bekend: hier haal je dé Beste Oliebollen van Noord-Holland"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-20-d034e0",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-20T04:46:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Volendam"
         }
       ]
     },
