@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-22T08:43:35.707Z",
+  "gegenereerdOp": "2026-12-22T16:37:59.934Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 991,
-    "verhalen": 737,
-    "metMeerStukken": 121,
+    "stukken": 1008,
+    "verhalen": 746,
+    "metMeerStukken": 128,
     "bijgesneden": 2,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 5,
+    "metRoute": 4,
     "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 6
@@ -25,14 +25,14 @@
         "mediaStukken": 6,
         "echo": 0,
         "onafhankelijk": 3,
-        "dagen": 5,
+        "dagen": 4,
         "eerste": "2026-11-26T12:00:00.000Z",
-        "laatste": "2026-12-22T02:47:00.000Z"
+        "laatste": "2026-12-22T16:37:59.934Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 26 dagen met stukken op 5 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 26 dagen met stukken op 4 dagen en een nieuw stuk",
           "doel": null
         }
       ],
@@ -66,69 +66,18 @@
           "titel": "Tien ‘sociale starterswoningen’ opgeleverd in Oostzaan"
         },
         {
-          "k": "n:https://www.deorkaan.nl/eerste-woningen-zaam-mauritsstraat-zaandam-opleverd/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-21T23:00:00.000Z",
-          "type": null,
-          "titel": "Eerste woningen Zaam (Mauritsstraat, Zaandam) opleverd"
-        },
-        {
           "k": "b:https://zaanstad.nieuws.nl/actueel/tien-nieuwe-sociale-gezinswoningen-voor-starters-in-oostzaan",
           "bron": "zaanstad-nieuws",
           "datum": "2026-12-22T02:47:00.000Z",
           "type": null,
           "titel": "Tien nieuwe sociale gezinswoningen voor starters in Oostzaan"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/agenda/sprintrace-met-historische-roeisloepen-van-afvalplastic",
-      "kop": "Sprintrace met historische roeisloepen van afvalplastic",
-      "meting": {
-        "stukken": 4,
-        "media": 3,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 4,
-        "eerste": "2026-12-02T13:00:00.000Z",
-        "laatste": "2026-12-21T10:58:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 19 dagen met stukken op 4 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/sprintrace-met-historische-roeisloepen-van-afvalplastic",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-02T13:00:00.000Z",
-          "type": null,
-          "titel": "Sprintrace met historische roeisloepen van afvalplastic"
         },
         {
-          "k": "n:https://www.deorkaan.nl/bulle-kerst/",
+          "k": "n:https://www.deorkaan.nl/eerste-woningen-zaam-mauritsstraat-zaandam-opleverd/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
+          "datum": "2026-12-22T16:37:59.934Z",
           "type": null,
-          "titel": "KerstBull"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515471/historische-figuren-stelen-de-show-tijdens-wintermarkt-bij-bullekerk-in-zaandam-bekijk-hier-de-fotos-fotos-",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-14T10:34:00.000Z",
-          "type": null,
-          "titel": "Historische figuren stelen de show tijdens Wintermarkt bij Bullekerk…"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516272/gas-dr-op-historische-roeisloepjes-van-plastic-afval-op-de-zaan-bekijk-hier-het-fotoverslag-fotos-",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-21T10:58:00.000Z",
-          "type": null,
-          "titel": "‘Gas d’r op!’ Historische roeisloepjes van plastic afval op de Zaan:…"
+          "titel": "Eerste woningen Zaam (Mauritsstraat, Zaandam) opgeleverd"
         }
       ]
     },
@@ -319,53 +268,60 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
-      "kop": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
+      "id": "n:https://www.deorkaan.nl/kerst-2026-de-stadhuisplein-boom/",
+      "kop": "Kerst 2026: de Stadhuisplein boom",
       "meting": {
-        "stukken": 4,
-        "media": 2,
-        "mediaStukken": 4,
+        "stukken": 5,
+        "media": 1,
+        "mediaStukken": 5,
         "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 4,
-        "eerste": "2026-11-27T23:00:00.000Z",
-        "laatste": "2026-12-21T11:30:00.000Z"
+        "onafhankelijk": 1,
+        "dagen": 5,
+        "eerste": "2026-12-06T23:00:00.000Z",
+        "laatste": "2026-12-21T23:00:00.000Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 24 dagen met stukken op 4 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 15 dagen met stukken op 5 dagen en een nieuw stuk",
           "doel": null
         }
       ],
       "leden": [
         {
-          "k": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
+          "k": "n:https://www.deorkaan.nl/kerst-2026-de-stadhuisplein-boom/",
           "bron": "DeOrkaan",
-          "datum": "2026-11-27T23:00:00.000Z",
+          "datum": "2026-12-06T23:00:00.000Z",
           "type": null,
-          "titel": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amste…"
+          "titel": "Kerst 2026: de Stadhuisplein boom"
         },
         {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/roltrappen-station-zaandam-preventief-uit-vanwege-veiligheid",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-28T12:28:00.000Z",
-          "type": null,
-          "titel": "Roltrappen station Zaandam preventief uit vanwege veiligheid"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/roltrappen-station-zaandam-blijven-zeker-nog-maand-buiten-werking/",
+          "k": "n:https://www.deorkaan.nl/kerst-2026-rataplankerstmanpakken/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-18T23:00:00.000Z",
+          "datum": "2026-12-08T23:00:00.000Z",
           "type": null,
-          "titel": "Roltrappen station Zaandam nog zeker maand buiten werking"
+          "titel": "Kerst 2026: Rataplankerstmanpakken"
         },
         {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/roltrappen-prorail-station-zaandam-voorlopig-nog-buiten-bedrijf",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-21T11:30:00.000Z",
+          "k": "n:https://www.deorkaan.nl/kerst-2026-kattegatkerst/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-10T23:00:00.000Z",
           "type": null,
-          "titel": "Roltrappen ProRail station Zaandam voorlopig nog buiten bedrijf"
+          "titel": "Kerst 2026: Kattegatkerst"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/kerst-2026-hohoho/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-13T23:00:00.000Z",
+          "type": null,
+          "titel": "Kerst 2026: hohoho…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/kerst-2026-vuilnisvreugd/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-21T23:00:00.000Z",
+          "type": null,
+          "titel": "Kerst 2026: vuilnisvreugd…"
         }
       ]
     },
@@ -560,6 +516,51 @@
           "datum": "2026-12-03T16:08:00.000Z",
           "type": null,
           "titel": "Echtpaar met 22 koopwoningen en vastgoed van 3,5 miljoen moet sociale…"
+        }
+      ]
+    },
+    {
+      "id": "b:https://zaanstad.nieuws.nl/agenda/sprintrace-met-historische-roeisloepen-van-afvalplastic",
+      "kop": "Sprintrace met historische roeisloepen van afvalplastic",
+      "meting": {
+        "stukken": 4,
+        "media": 3,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 4,
+        "eerste": "2026-12-02T13:00:00.000Z",
+        "laatste": "2026-12-21T10:58:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/sprintrace-met-historische-roeisloepen-van-afvalplastic",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-02T13:00:00.000Z",
+          "type": null,
+          "titel": "Sprintrace met historische roeisloepen van afvalplastic"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/bulle-kerst/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-11T23:00:00.000Z",
+          "type": null,
+          "titel": "KerstBull"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515471/historische-figuren-stelen-de-show-tijdens-wintermarkt-bij-bullekerk-in-zaandam-bekijk-hier-de-fotos-fotos-",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-14T10:34:00.000Z",
+          "type": null,
+          "titel": "Historische figuren stelen de show tijdens Wintermarkt bij Bullekerk…"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516272/gas-dr-op-historische-roeisloepjes-van-plastic-afval-op-de-zaan-bekijk-hier-het-fotoverslag-fotos-",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-21T10:58:00.000Z",
+          "type": null,
+          "titel": "‘Gas d’r op!’ Historische roeisloepjes van plastic afval op de Zaan:…"
         }
       ]
     },
@@ -1324,6 +1325,51 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
+      "kop": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
+      "meting": {
+        "stukken": 4,
+        "media": 2,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 4,
+        "eerste": "2026-11-27T23:00:00.000Z",
+        "laatste": "2026-12-21T11:30:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-27T23:00:00.000Z",
+          "type": null,
+          "titel": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amste…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/roltrappen-station-zaandam-preventief-uit-vanwege-veiligheid",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-28T12:28:00.000Z",
+          "type": null,
+          "titel": "Roltrappen station Zaandam preventief uit vanwege veiligheid"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/roltrappen-station-zaandam-blijven-zeker-nog-maand-buiten-werking/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Roltrappen station Zaandam nog zeker maand buiten werking"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/roltrappen-prorail-station-zaandam-voorlopig-nog-buiten-bedrijf",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-21T11:30:00.000Z",
+          "type": null,
+          "titel": "Roltrappen ProRail station Zaandam voorlopig nog buiten bedrijf"
+        }
+      ]
+    },
+    {
       "id": "b:https://zaanstad.nieuws.nl/actueel/ouders-verongelukte-finn-21-laten-hem-voortleven-in-boek",
       "kop": "Ouders verongelukte Finn (21) laten hem voortleven in boek",
       "meting": {
@@ -1358,6 +1404,44 @@
           "datum": "2026-11-26T08:39:00.000Z",
           "type": null,
           "titel": "Edith en Roy uit Zaandam schrijven boek over hun plotseling overleden…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
+      "kop": "Wethouder Saskia Groenewoud (D66) stapt per direct op",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-12-06T23:00:00.000Z",
+        "laatste": "2026-12-17T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Wethouder Saskia Groenewoud (D66) stapt per direct op"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514760/d66-wethouder-saskia-groenewoud-legt-functie-neer-in-zaanstad-vanwege-persoonlijke-omstandigheden",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-07T13:43:00.000Z",
+          "type": null,
+          "titel": "D66-wethouder Saskia Groenewoud legt functie neer in Zaanstad vanwege…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/merel-kingma-nu-ook-officieel-d66-wethouder/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-17T23:00:00.000Z",
+          "type": null,
+          "titel": "Merel Kingma nu ook officieel D66-wethouder"
         }
       ]
     },
@@ -1548,82 +1632,6 @@
           "datum": "2026-12-04T13:36:00.000Z",
           "type": null,
           "titel": "Eisen tegen drie betrokkenen bij moord in Zaandam bekend"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
-      "kop": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-29T23:00:00.000Z",
-        "laatste": "2026-12-07T09:39:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/nog-een-bezwaar-tegen-verdwijnen-poller-eerst-de-veiligheid-regelen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-30T23:00:00.000Z",
-          "type": null,
-          "titel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/fietsersbond-vecht-weghalen-poller-czaar-peterstraat-aan",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-07T09:39:00.000Z",
-          "type": null,
-          "titel": "Fietsersbond vecht weghalen poller Czaar Peterstraat aan"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/ade-dreunt-na-sona-verkocht-meer-kaarten-dan-mocht/",
-      "kop": "ADE dreunt na: Sona verkocht meer kaarten dan mocht",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-12-05T23:00:00.000Z",
-        "laatste": "2026-12-15T16:41:23.423Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/ade-dreunt-na-sona-verkocht-meer-kaarten-dan-mocht/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-05T23:00:00.000Z",
-          "type": null,
-          "titel": "ADE dreunt na: Sona verkocht meer kaarten dan mocht"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vragen-over-gesjoemel-festivalorganisator-met-kaartverkoop",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-10T13:00:00.000Z",
-          "type": null,
-          "titel": "Vragen over gesjoemel festivalorganisator met kaartverkoop"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a228fdfb-2484-4823-baab-682bcdf89953",
-          "bron": "zaanstad-schriftelijke-vragen",
-          "datum": "2026-12-15T16:41:23.423Z",
-          "type": null,
-          "titel": "Schriftelijke vragen: Artikel 51 vragen CDA - DZ kaartverkoop en veil…"
         }
       ]
     }
