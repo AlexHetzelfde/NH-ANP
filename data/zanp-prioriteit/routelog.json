@@ -1,21 +1,72 @@
 {
-  "gegenereerdOp": "2026-12-21T18:50:24.004Z",
+  "gegenereerdOp": "2026-12-22T01:18:08.302Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 994,
-    "verhalen": 741,
+    "stukken": 987,
+    "verhalen": 736,
     "metMeerStukken": 121,
     "bijgesneden": 2,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 7,
-    "nieuwRood": 1,
+    "metRoute": 4,
+    "nieuwRood": 0,
     "zonderDoel": 0,
     "routeRood": 6
   },
   "verhalen": [
+    {
+      "id": "b:https://zaanstad.nieuws.nl/agenda/sprintrace-met-historische-roeisloepen-van-afvalplastic",
+      "kop": "Sprintrace met historische roeisloepen van afvalplastic",
+      "meting": {
+        "stukken": 4,
+        "media": 3,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 4,
+        "eerste": "2026-12-02T13:00:00.000Z",
+        "laatste": "2026-12-21T10:58:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 19 dagen met stukken op 4 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/sprintrace-met-historische-roeisloepen-van-afvalplastic",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-02T13:00:00.000Z",
+          "type": null,
+          "titel": "Sprintrace met historische roeisloepen van afvalplastic"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/bulle-kerst/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-11T23:00:00.000Z",
+          "type": null,
+          "titel": "KerstBull"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515471/historische-figuren-stelen-de-show-tijdens-wintermarkt-bij-bullekerk-in-zaandam-bekijk-hier-de-fotos-fotos-",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-14T10:34:00.000Z",
+          "type": null,
+          "titel": "Historische figuren stelen de show tijdens Wintermarkt bij Bullekerk…"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516272/gas-dr-op-historische-roeisloepjes-van-plastic-afval-op-de-zaan-bekijk-hier-het-fotoverslag-fotos-",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-21T10:58:00.000Z",
+          "type": null,
+          "titel": "‘Gas d’r op!’ Historische roeisloepjes van plastic afval op de Zaan:…"
+        }
+      ]
+    },
     {
       "id": "n:https://www.deorkaan.nl/cameratoezicht-elzenstraat-voor-vierde-keer-verlengd/",
       "kop": "Cameratoezicht Elzenstraat voor vierde keer verlengd",
@@ -34,11 +85,6 @@
           "route": "gepland",
           "reden": "Gepland: Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maande… op 23 december; 9 stukken in 2 media (De Orkaan, Zaanstad.nieuws.nl)",
           "doel": "a:e6273eef19"
-        },
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 20 dagen met stukken op 11 dagen en een nieuw stuk",
-          "doel": null
         }
       ],
       "leden": [
@@ -146,108 +192,6 @@
           "datum": "2026-12-20T23:00:00.000Z",
           "type": null,
           "titel": "Zaans voor ’t hekje: Elzenstraat en Parkrijklaan"
-        }
-      ]
-    },
-    {
-      "id": "b:https://www.rodi.nl/zaanstad/nieuws/513785/gezocht-kinderen-die-uit-hun-plaat-durven-gaan-voor-een-voorstelling-in-het-zaantheater",
-      "kop": "Gezocht: kinderen die uit hun plaat durven gaan voor een voorstelling in het Zaantheater",
-      "meting": {
-        "stukken": 4,
-        "media": 3,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 4,
-        "dagen": 4,
-        "eerste": "2026-11-28T10:30:00.000Z",
-        "laatste": "2026-12-20T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 23 dagen met stukken op 4 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513785/gezocht-kinderen-die-uit-hun-plaat-durven-gaan-voor-een-voorstelling-in-het-zaantheater",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-28T10:30:00.000Z",
-          "type": null,
-          "titel": "Gezocht: kinderen die uit hun plaat durven gaan voor een voorstelling…"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/abaa410b-aff9-4416-99d5-4f24c3ab5055",
-          "bron": "ibabs-ingekomen-stukken",
-          "datum": "2026-12-08T23:00:00.000Z",
-          "type": null,
-          "titel": "Bekijk onze nieuwsbrief Jeugd 0-4"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/kerstvakantie-weer-een-experience-voor-de-jeugd-en-senioren",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-14T16:00:00.000Z",
-          "type": null,
-          "titel": "Kerstvakantie weer een Experience voor de jeugd én senioren"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/waarheen-kerstvakantie-kinder-special-%e2%9c%a8/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Waarheen kerstvakantie kinder-special ✨"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/agenda/sprintrace-met-historische-roeisloepen-van-afvalplastic",
-      "kop": "Sprintrace met historische roeisloepen van afvalplastic",
-      "meting": {
-        "stukken": 4,
-        "media": 3,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 4,
-        "eerste": "2026-12-02T13:00:00.000Z",
-        "laatste": "2026-12-21T10:58:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 19 dagen met stukken op 4 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/sprintrace-met-historische-roeisloepen-van-afvalplastic",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-02T13:00:00.000Z",
-          "type": null,
-          "titel": "Sprintrace met historische roeisloepen van afvalplastic"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/bulle-kerst/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
-          "type": null,
-          "titel": "KerstBull"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515471/historische-figuren-stelen-de-show-tijdens-wintermarkt-bij-bullekerk-in-zaandam-bekijk-hier-de-fotos-fotos-",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-14T10:34:00.000Z",
-          "type": null,
-          "titel": "Historische figuren stelen de show tijdens Wintermarkt bij Bullekerk…"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516272/gas-dr-op-historische-roeisloepjes-van-plastic-afval-op-de-zaan-bekijk-hier-het-fotoverslag-fotos-",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-21T10:58:00.000Z",
-          "type": null,
-          "titel": "‘Gas d’r op!’ Historische roeisloepjes van plastic afval op de Zaan:…"
         }
       ]
     },
@@ -361,122 +305,6 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/ap-zaanse-bijstandsschandpaal-in-strijd-met-privacywet/",
-      "kop": "AP: Zaanse bijstandsschandpaal in strijd met privacywet",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-20T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 14 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/ap-zaanse-bijstandsschandpaal-in-strijd-met-privacywet/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "AP: Zaanse bijstandsschandpaal in strijd met privacywet"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/tik-op-de-vingers-van-autoriteit-persoonsgegevens",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-08T13:43:00.000Z",
-          "type": null,
-          "titel": "Tik op de vingers van Autoriteit Persoonsgegevens"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaanse-bijstandsschandpaal-vier-mensen-meldden-zich-na-publicatie/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanse bijstandsschandpaal: vier mensen meldden zich na publicatie"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/sport-laatste-kraaien-juich-in-wijdewormer-kz-onderuit/",
-      "kop": "Sport: laatste Kraaien-juich in Wijdewormer, KZ onderuit",
-      "meting": {
-        "stukken": 7,
-        "media": 1,
-        "mediaStukken": 7,
-        "echo": 0,
-        "onafhankelijk": 1,
-        "dagen": 7,
-        "eerste": "2026-11-22T23:00:00.000Z",
-        "laatste": "2026-12-20T23:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 28 dagen met stukken op 7 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/sport-laatste-kraaien-juich-in-wijdewormer-kz-onderuit/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-22T23:00:00.000Z",
-          "type": null,
-          "titel": "Sport: laatste Kraaien-juich in Wijdewormer, KZ onderuit"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sport-laatste-kwart-nekt-dames-de-zaan-kz-heeft-niet-veel-aan-gelijkspel/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Sport: laatste kwart nekt dames De Zaan, KZ heeft niet veel aan gelij…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sport-heerlijk-avondje-kvz-groen-geel-en-furore/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Sport: Heerlijk avondje KVZ, Groen Geel en Furore"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sporting-krommenie-nog-altijd-koploper-na-heerlijke-clash-met-fortuna-wormerveer-%e2%9a%bd%ef%b8%8f%f0%9f%8e%99/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
-          "type": null,
-          "titel": "Sporting Krommenie nog altijd koploper na héérlijke clash met Fortuna…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sport-strijd-om-goed-gevoel-tijdens-kerststop/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-13T23:00:00.000Z",
-          "type": null,
-          "titel": "Sport: strijd om goed gevoel tijdens kerststop"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/volleybal-compaen-leeft-toe-naar-bekerkraker-op-centercourt-%f0%9f%8e%99/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Volleybal: Compaen leeft toe naar bekerkraker op centercourt 🎙"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/sport-dos-46-en-kz-delen-punten-blijvende-herinnering-compaen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Sport: Dos ’46 en KZ delen punten, blijvende herinnering Compaen"
-        }
-      ]
-    },
-    {
       "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/a6b5defe-1075-4427-a368-4d6a1ecb0b39",
       "kop": "Aanbieding provinciaal verslag asielopvang NH - tweede cyclus spreidingswet",
       "meting": {
@@ -577,6 +405,51 @@
           "datum": "2026-12-16T23:00:00.000Z",
           "type": null,
           "titel": "Brandbrief Westerkoog: verzoek om opschorting uitvoering verleende ka…"
+        }
+      ]
+    },
+    {
+      "id": "b:https://www.rodi.nl/zaanstad/nieuws/513785/gezocht-kinderen-die-uit-hun-plaat-durven-gaan-voor-een-voorstelling-in-het-zaantheater",
+      "kop": "Gezocht: kinderen die uit hun plaat durven gaan voor een voorstelling in het Zaantheater",
+      "meting": {
+        "stukken": 4,
+        "media": 3,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 4,
+        "dagen": 4,
+        "eerste": "2026-11-28T10:30:00.000Z",
+        "laatste": "2026-12-20T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513785/gezocht-kinderen-die-uit-hun-plaat-durven-gaan-voor-een-voorstelling-in-het-zaantheater",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-11-28T10:30:00.000Z",
+          "type": null,
+          "titel": "Gezocht: kinderen die uit hun plaat durven gaan voor een voorstelling…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/abaa410b-aff9-4416-99d5-4f24c3ab5055",
+          "bron": "ibabs-ingekomen-stukken",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "type": null,
+          "titel": "Bekijk onze nieuwsbrief Jeugd 0-4"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/kerstvakantie-weer-een-experience-voor-de-jeugd-en-senioren",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-14T16:00:00.000Z",
+          "type": null,
+          "titel": "Kerstvakantie weer een Experience voor de jeugd én senioren"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/waarheen-kerstvakantie-kinder-special-%e2%9c%a8/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-20T23:00:00.000Z",
+          "type": null,
+          "titel": "Waarheen kerstvakantie kinder-special ✨"
         }
       ]
     },
@@ -1650,6 +1523,82 @@
           "titel": "Eisen tegen drie betrokkenen bij moord in Zaandam bekend"
         }
       ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
+      "kop": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-29T23:00:00.000Z",
+        "laatste": "2026-12-07T09:39:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/nog-een-bezwaar-tegen-verdwijnen-poller-eerst-de-veiligheid-regelen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/fietsersbond-vecht-weghalen-poller-czaar-peterstraat-aan",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-07T09:39:00.000Z",
+          "type": null,
+          "titel": "Fietsersbond vecht weghalen poller Czaar Peterstraat aan"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/ade-dreunt-na-sona-verkocht-meer-kaarten-dan-mocht/",
+      "kop": "ADE dreunt na: Sona verkocht meer kaarten dan mocht",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-05T23:00:00.000Z",
+        "laatste": "2026-12-15T16:41:23.423Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/ade-dreunt-na-sona-verkocht-meer-kaarten-dan-mocht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-05T23:00:00.000Z",
+          "type": null,
+          "titel": "ADE dreunt na: Sona verkocht meer kaarten dan mocht"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vragen-over-gesjoemel-festivalorganisator-met-kaartverkoop",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-10T13:00:00.000Z",
+          "type": null,
+          "titel": "Vragen over gesjoemel festivalorganisator met kaartverkoop"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a228fdfb-2484-4823-baab-682bcdf89953",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-15T16:41:23.423Z",
+          "type": null,
+          "titel": "Schriftelijke vragen: Artikel 51 vragen CDA - DZ kaartverkoop en veil…"
+        }
+      ]
     }
   ],
   "aiVeto": {},
@@ -1716,22 +1665,6 @@
     "logDagen": 14
   },
   "dagen": {
-    "2026-12-08": {
-      "nieuwRood": [
-        {
-          "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3ef0f50-0857-43db-ac35-5454720f4526",
-          "sinds": "2026-12-08T16:32:52.608Z",
-          "routes": [
-            "breed"
-          ],
-          "label": "Breed opgepikt",
-          "reden": "Breed opgepikt: 3 media in 15 uur (De Orkaan, Zaanstad.nieuws.nl, Rodi (Zaanstad))",
-          "kop": "Wethouder Saskia Groenewoud (D66) stapt per direct op",
-          "verhaal": "n:https://www.deorkaan.nl/wethouder-saskia-groenewoud-d66-stapt-per-direct-op/"
-        }
-      ],
-      "zonderDoel": []
-    },
     "2026-12-09": {
       "nieuwRood": [],
       "zonderDoel": []
@@ -1806,6 +1739,10 @@
           "verhaal": "n:https://www.deorkaan.nl/cameratoezicht-elzenstraat-voor-vierde-keer-verlengd/"
         }
       ],
+      "zonderDoel": []
+    },
+    "2026-12-22": {
+      "nieuwRood": [],
       "zonderDoel": []
     }
   }
