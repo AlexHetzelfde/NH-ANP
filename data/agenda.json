@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-23T02:07:36.216Z",
+  "gegenereerdOp": "2026-12-23T09:48:11.975Z",
   "regelVersie": "2026-10-28-1",
   "items": [
     {
@@ -78,7 +78,7 @@
       "doorlopend": false,
       "heeftTijd": true,
       "tijdBron": "veld",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -107,7 +107,7 @@
       "doorlopend": false,
       "heeftTijd": true,
       "tijdBron": "veld",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -136,7 +136,7 @@
       "doorlopend": false,
       "heeftTijd": true,
       "tijdBron": "veld",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -176,8 +176,66 @@
       "zichtbaar": true,
       "inAfwachting": false,
       "zekerheid": "afgeleid",
-      "laatstGezienOp": "2026-12-23T02:07:36.216Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "eerstGezienOp": "2026-11-28T01:52:27.342Z"
+    },
+    {
+      "id": "da77df0e1a",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR708833/20",
+      "kop": "Ondermandaatbesluit Zaanstad 2024",
+      "plaats": null,
+      "status": null,
+      "rubriek": "GEM",
+      "herkomst": "officieel",
+      "afkomst": "bron",
+      "bronId": "wetenregelgeving",
+      "bronNaam": "Lokale regelgeving — Zaanstad",
+      "start": "2026-12-18T23:00:00.000Z",
+      "eind": null,
+      "startDag": "2026-12-19",
+      "eindDag": "2026-12-19",
+      "doorlopend": false,
+      "heeftTijd": false,
+      "tijdBron": "geen",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
+      "relevantie": {
+        "zichtbaar": true,
+        "regel": null,
+        "woorden": null,
+        "regelVersie": "2026-10-28-1"
+      },
+      "zichtbaar": true,
+      "inAfwachting": false,
+      "eerstGezienOp": "2026-12-23T09:48:11.975Z"
+    },
+    {
+      "id": "ba5a69f044",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR772630/1",
+      "kop": "Participatieverordening gemeente Zaanstad 2027",
+      "plaats": null,
+      "status": null,
+      "rubriek": "GEM",
+      "herkomst": "officieel",
+      "afkomst": "bron",
+      "bronId": "wetenregelgeving",
+      "bronNaam": "Lokale regelgeving — Zaanstad",
+      "start": "2026-12-18T23:00:00.000Z",
+      "eind": null,
+      "startDag": "2026-12-19",
+      "eindDag": "2026-12-19",
+      "doorlopend": false,
+      "heeftTijd": false,
+      "tijdBron": "geen",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
+      "relevantie": {
+        "zichtbaar": true,
+        "regel": null,
+        "woorden": null,
+        "regelVersie": "2026-10-28-1"
+      },
+      "zichtbaar": true,
+      "inAfwachting": false,
+      "eerstGezienOp": "2026-12-23T09:48:11.975Z"
     },
     {
       "id": "255f9af56a",
@@ -197,7 +255,7 @@
       "doorlopend": false,
       "heeftTijd": false,
       "tijdBron": "geen",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -207,6 +265,35 @@
       "zichtbaar": true,
       "inAfwachting": false,
       "eerstGezienOp": "2026-12-01T10:41:37.892Z"
+    },
+    {
+      "id": "a85ad319c6",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR774936/1",
+      "kop": "Voorbereidingsbesluit Hembrugterrein zuidelijk deel",
+      "plaats": null,
+      "status": null,
+      "rubriek": "GEM",
+      "herkomst": "officieel",
+      "afkomst": "bron",
+      "bronId": "wetenregelgeving",
+      "bronNaam": "Lokale regelgeving — Zaanstad",
+      "start": "2026-12-22T23:00:00.000Z",
+      "eind": null,
+      "startDag": "2026-12-23",
+      "eindDag": "2026-12-23",
+      "doorlopend": false,
+      "heeftTijd": false,
+      "tijdBron": "geen",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
+      "relevantie": {
+        "zichtbaar": true,
+        "regel": null,
+        "woorden": null,
+        "regelVersie": "2026-10-28-1"
+      },
+      "zichtbaar": true,
+      "inAfwachting": false,
+      "eerstGezienOp": "2026-12-23T09:48:11.975Z"
     },
     {
       "id": "d5aff1ed85",
@@ -226,7 +313,7 @@
       "doorlopend": false,
       "heeftTijd": true,
       "tijdBron": "veld",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -255,7 +342,7 @@
       "doorlopend": false,
       "heeftTijd": true,
       "tijdBron": "tekst",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -265,6 +352,35 @@
       "zichtbaar": true,
       "inAfwachting": false,
       "eerstGezienOp": "2026-12-10T06:46:37.324Z"
+    },
+    {
+      "id": "0888671c5e",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR774861/1",
+      "kop": "Mandaat- en machtigingsbesluit IZA, AZWA en HLO gemeente Zaanstad",
+      "plaats": null,
+      "status": null,
+      "rubriek": "GEM",
+      "herkomst": "officieel",
+      "afkomst": "bron",
+      "bronId": "wetenregelgeving",
+      "bronNaam": "Lokale regelgeving — Zaanstad",
+      "start": "2026-12-23T23:00:00.000Z",
+      "eind": null,
+      "startDag": "2026-12-24",
+      "eindDag": "2026-12-24",
+      "doorlopend": false,
+      "heeftTijd": false,
+      "tijdBron": "geen",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
+      "relevantie": {
+        "zichtbaar": true,
+        "regel": null,
+        "woorden": null,
+        "regelVersie": "2026-10-28-1"
+      },
+      "zichtbaar": true,
+      "inAfwachting": false,
+      "eerstGezienOp": "2026-12-23T09:48:11.975Z"
     },
     {
       "id": "6092e2209b",
@@ -295,7 +411,7 @@
       "zichtbaar": true,
       "inAfwachting": false,
       "zekerheid": "afgeleid",
-      "laatstGezienOp": "2026-12-23T02:07:36.216Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "eerstGezienOp": "2026-12-09T02:29:18.645Z"
     },
     {
@@ -316,7 +432,7 @@
       "doorlopend": false,
       "heeftTijd": false,
       "tijdBron": "geen",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -345,7 +461,7 @@
       "doorlopend": false,
       "heeftTijd": false,
       "tijdBron": "geen",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -374,7 +490,7 @@
       "doorlopend": false,
       "heeftTijd": false,
       "tijdBron": "geen",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -403,7 +519,7 @@
       "doorlopend": false,
       "heeftTijd": false,
       "tijdBron": "geen",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -432,7 +548,7 @@
       "doorlopend": false,
       "heeftTijd": false,
       "tijdBron": "geen",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -461,7 +577,7 @@
       "doorlopend": false,
       "heeftTijd": false,
       "tijdBron": "geen",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -490,7 +606,7 @@
       "doorlopend": false,
       "heeftTijd": false,
       "tijdBron": "geen",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -500,6 +616,35 @@
       "zichtbaar": true,
       "inAfwachting": false,
       "eerstGezienOp": "2026-12-11T14:53:13.451Z"
+    },
+    {
+      "id": "c5d02bfee5",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR776020/1",
+      "kop": "Verordening maatregelen Participatiewet, IOAW en IOAZ Zaanstad",
+      "plaats": null,
+      "status": null,
+      "rubriek": "GEM",
+      "herkomst": "officieel",
+      "afkomst": "bron",
+      "bronId": "wetenregelgeving",
+      "bronNaam": "Lokale regelgeving — Zaanstad",
+      "start": "2026-12-31T23:00:00.000Z",
+      "eind": null,
+      "startDag": "2027-01-01",
+      "eindDag": "2027-01-01",
+      "doorlopend": false,
+      "heeftTijd": false,
+      "tijdBron": "geen",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
+      "relevantie": {
+        "zichtbaar": true,
+        "regel": null,
+        "woorden": null,
+        "regelVersie": "2026-10-28-1"
+      },
+      "zichtbaar": true,
+      "inAfwachting": false,
+      "eerstGezienOp": "2026-12-23T09:48:11.975Z"
     },
     {
       "id": "eb213103a6",
@@ -519,7 +664,7 @@
       "doorlopend": false,
       "heeftTijd": false,
       "tijdBron": "geen",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -548,7 +693,7 @@
       "doorlopend": false,
       "heeftTijd": false,
       "tijdBron": "geen",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -577,7 +722,7 @@
       "doorlopend": false,
       "heeftTijd": false,
       "tijdBron": "geen",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -606,7 +751,7 @@
       "doorlopend": false,
       "heeftTijd": false,
       "tijdBron": "geen",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -635,7 +780,7 @@
       "doorlopend": false,
       "heeftTijd": false,
       "tijdBron": "geen",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -664,7 +809,7 @@
       "doorlopend": false,
       "heeftTijd": false,
       "tijdBron": "geen",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -704,7 +849,7 @@
       "zichtbaar": true,
       "inAfwachting": false,
       "zekerheid": "afgeleid",
-      "laatstGezienOp": "2026-12-23T02:07:36.216Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "eerstGezienOp": "2026-12-15T16:41:07.638Z"
     },
     {
@@ -725,7 +870,7 @@
       "doorlopend": false,
       "heeftTijd": true,
       "tijdBron": "tekst",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -754,7 +899,7 @@
       "doorlopend": false,
       "heeftTijd": true,
       "tijdBron": "tekst",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -783,7 +928,7 @@
       "doorlopend": false,
       "heeftTijd": true,
       "tijdBron": "tekst",
-      "laatstGezienOp": "2026-12-22T08:43:35.707Z",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
       "relevantie": {
         "zichtbaar": true,
         "regel": null,
@@ -793,6 +938,35 @@
       "zichtbaar": true,
       "inAfwachting": false,
       "eerstGezienOp": "2026-12-22T08:43:35.707Z"
+    },
+    {
+      "id": "adbc7ea665",
+      "url": "https://loket.zaanstad.nl/mozard/!suite92.scherm1007?mObj=366828",
+      "kop": "WOO-besluit 10379482 plaatsing E9verkeersbord t.h.v. Kaaikhof 69 te Assendelft",
+      "plaats": "Stadhuis, Stadhuisplein 100, 1506 MZ Zaandam",
+      "status": null,
+      "rubriek": "GEM",
+      "herkomst": "officieel",
+      "afkomst": "bron",
+      "bronId": "zaanstad-hoorzittingen",
+      "bronNaam": "Zaanstad — Hoorzittingen",
+      "start": "2027-01-13T16:15:00.000Z",
+      "eind": null,
+      "startDag": "2027-01-13",
+      "eindDag": "2027-01-13",
+      "doorlopend": false,
+      "heeftTijd": true,
+      "tijdBron": "tekst",
+      "laatstGezienOp": "2026-12-23T09:48:11.975Z",
+      "relevantie": {
+        "zichtbaar": true,
+        "regel": null,
+        "woorden": null,
+        "regelVersie": "2026-10-28-1"
+      },
+      "zichtbaar": true,
+      "inAfwachting": false,
+      "eerstGezienOp": "2026-12-23T09:48:11.975Z"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "gegenereerdOp": "2026-12-23T02:07:36.216Z",
+  "gegenereerdOp": "2026-12-23T09:48:11.975Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 996,
-    "verhalen": 741,
-    "metMeerStukken": 130,
+    "stukken": 1004,
+    "verhalen": 744,
+    "metMeerStukken": 133,
     "bijgesneden": 2,
     "teGroot": 0,
     "aiGevraagd": 24,
@@ -654,14 +654,14 @@
       "id": "b:https://zaanstad.nieuws.nl/actueel/verlengde-stellingweg-dicht-in-het-weekend-fietstunnel-open",
       "kop": "Verlengde Stellingweg dicht in het weekend; fietstunnel open",
       "meting": {
-        "stukken": 9,
+        "stukken": 10,
         "media": 2,
-        "mediaStukken": 9,
+        "mediaStukken": 10,
         "echo": 0,
         "onafhankelijk": 2,
-        "dagen": 9,
+        "dagen": 10,
         "eerste": "2026-11-23T14:00:00.000Z",
-        "laatste": "2026-12-11T23:00:00.000Z"
+        "laatste": "2026-12-12T23:00:00.000Z"
       },
       "routes": [],
       "leden": [
@@ -727,6 +727,13 @@
           "datum": "2026-12-11T23:00:00.000Z",
           "type": null,
           "titel": "Afsluiting Den Uylbrug en kruispunt Wibautstraat 🎥 / 📸"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/maandag-voor-het-eerst-door-de-ge-frankentunnel/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-12T23:00:00.000Z",
+          "type": null,
+          "titel": "Maandag voor het eerst door de Gé Frankentunnel"
         }
       ]
     },
@@ -1037,6 +1044,65 @@
       ]
     },
     {
+      "id": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
+      "kop": "Vraagtekens bij schimmige regels camperplaats Wormerveer",
+      "meting": {
+        "stukken": 6,
+        "media": 2,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 6,
+        "eerste": "2026-11-29T14:00:00.000Z",
+        "laatste": "2026-12-21T18:50:25.246Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-29T14:00:00.000Z",
+          "type": null,
+          "titel": "Vraagtekens bij schimmige regels camperplaats Wormerveer"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/handhaving-vindt-camperplaats-wormerveer-maar-waar-moeten-de-bewoners-heen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-05T23:00:00.000Z",
+          "type": null,
+          "titel": "Handhaving bij Camperplaats Wormerveer, maar waar moeten bewoners hee…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/zeven-fracties-willen-af-van-camperplaats-in-wormerveer",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-15T14:36:00.000Z",
+          "type": null,
+          "titel": "Zeven fracties willen af van camperplaats in Wormerveer"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/98f4083d-2a25-43e6-a5ad-dd2916a5654a",
+          "bron": "zaanstad-moties",
+          "datum": "2026-12-18T17:39:01.083Z",
+          "type": null,
+          "titel": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/toerisme-speelt-geen-rol-bij-besluit-opheffing-camperplaats",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-20T11:28:00.000Z",
+          "type": null,
+          "titel": "Toerisme speelt geen rol bij besluit opheffing camperplaats"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/ee09051a-fed6-4c5a-af70-ce895434cc3e",
+          "bron": "zaanstad-moties",
+          "datum": "2026-12-21T18:50:25.246Z",
+          "type": null,
+          "titel": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Gedeputeerde_Staten_willen_ontheffing_verlenen_voor_batterijopslag_in_Wijdewormer",
       "kop": "Gedeputeerde Staten willen ontheffing verlenen voor batterijopslag in Wijdewormer",
       "meting": {
@@ -1092,110 +1158,6 @@
           "datum": "2026-12-15T23:00:00.000Z",
           "type": null,
           "titel": "Megabatterij Wijdewormer stap dichterbij: raad unaniem akkoord"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-23-b29a46",
-      "kop": "Stroomstoring in Krommenie",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 4,
-        "eerste": "2026-11-23T08:01:00.000Z",
-        "laatste": "2026-12-17T11:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/krommenie-2026-11-23-b29a46",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-23T08:01:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Krommenie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/geen-vergunning-voor-drie-woningen-noorderhoofdstraat-krommenie",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-01T15:12:00.000Z",
-          "type": null,
-          "titel": "Geen vergunning voor drie woningen Noorderhoofdstraat Krommenie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/morgen-opnieuw-oordeel-rvs-over-noorderhoofdstraat-149",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-15T12:30:00.000Z",
-          "type": null,
-          "titel": "Morgen opnieuw oordeel RvS over Noorderhoofdstraat 149"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/raad-van-state-twaalf-appartementen-krommenie-mogen-komen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-15T23:00:00.000Z",
-          "type": null,
-          "titel": "Raad van State: twaalf appartementen Krommenie mogen komen"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/rvs-wijst-bezwaren-tegen-twaalf-woningen-in-krommenie-af",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-17T11:30:00.000Z",
-          "type": null,
-          "titel": "RvS wijst bezwaren tegen twaalf woningen in Krommenie af"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
-      "kop": "Vraagtekens bij schimmige regels camperplaats Wormerveer",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 5,
-        "eerste": "2026-11-29T14:00:00.000Z",
-        "laatste": "2026-12-21T18:50:25.246Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-29T14:00:00.000Z",
-          "type": null,
-          "titel": "Vraagtekens bij schimmige regels camperplaats Wormerveer"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/handhaving-vindt-camperplaats-wormerveer-maar-waar-moeten-de-bewoners-heen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-05T23:00:00.000Z",
-          "type": null,
-          "titel": "Handhaving bij Camperplaats Wormerveer, maar waar moeten bewoners hee…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/zeven-fracties-willen-af-van-camperplaats-in-wormerveer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-15T14:36:00.000Z",
-          "type": null,
-          "titel": "Zeven fracties willen af van camperplaats in Wormerveer"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/98f4083d-2a25-43e6-a5ad-dd2916a5654a",
-          "bron": "zaanstad-moties",
-          "datum": "2026-12-18T17:39:01.083Z",
-          "type": null,
-          "titel": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/ee09051a-fed6-4c5a-af70-ce895434cc3e",
-          "bron": "zaanstad-moties",
-          "datum": "2026-12-21T18:50:25.246Z",
-          "type": null,
-          "titel": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer"
         }
       ]
     },
@@ -1590,6 +1552,44 @@
           "datum": "2026-12-15T16:41:23.423Z",
           "type": null,
           "titel": "Schriftelijke vragen: Artikel 51 vragen CDA - DZ kaartverkoop en veil…"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/ap-zaanse-bijstandsschandpaal-in-strijd-met-privacywet/",
+      "kop": "AP: Zaanse bijstandsschandpaal in strijd met privacywet",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-12-06T23:00:00.000Z",
+        "laatste": "2026-12-20T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/ap-zaanse-bijstandsschandpaal-in-strijd-met-privacywet/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "AP: Zaanse bijstandsschandpaal in strijd met privacywet"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/tik-op-de-vingers-van-autoriteit-persoonsgegevens",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-08T13:43:00.000Z",
+          "type": null,
+          "titel": "Tik op de vingers van Autoriteit Persoonsgegevens"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaanse-bijstandsschandpaal-vier-mensen-meldden-zich-na-publicatie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-20T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanse bijstandsschandpaal: vier mensen meldden zich na publicatie"
         }
       ]
     }
