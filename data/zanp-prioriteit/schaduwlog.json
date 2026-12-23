@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-23T17:10:44.614Z",
+  "gegenereerdOp": "2026-12-23T22:48:28.048Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,30 +10,30 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 6,
-      "lokaal": 6,
+      "werklijst": 1,
+      "lokaal": 1,
       "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 13,
-    "vergeten": 11,
+    "bewijsNieuw": 0,
+    "vergeten": 0,
     "tekstenOpgeruimd": 0,
     "tekstDekkingPct": 100,
     "stukken": 751,
     "bewijsStukken": 292,
-    "kandidaten": 42,
-    "metAnker": 42,
+    "kandidaten": 29,
+    "metAnker": 29,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
-      "boven": 1,
+      "boven": 0,
       "wacht": 0,
       "onderdrukt": 0,
       "veto": 0,
-      "nieuwRood": 1,
+      "nieuwRood": 0,
       "noodrem": false
     },
     "rood": 10,
@@ -45,7 +45,7 @@
       "teGroot": 0,
       "aiGevraagd": 24,
       "aiBanden": 0,
-      "metRoute": 3,
+      "metRoute": 2,
       "nieuwRood": 0,
       "zonderDoel": 1,
       "routeRood": 6
@@ -56,8 +56,8 @@
       "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-601190.html",
       "soort": "nieuws",
       "kop": "Verordening maatregelen Participatiewet, IOAW en IOAZ Zaanstad",
-      "S": 0.61,
-      "Sa": 0.61,
+      "S": 0.6,
+      "Sa": 0.6,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.74,
@@ -99,8 +99,8 @@
       "key": "a:c5d02bfee5",
       "soort": "agenda",
       "kop": "Verordening maatregelen Participatiewet, IOAW en IOAZ Zaanstad",
-      "S": 0.49,
-      "Sa": 0.49,
+      "S": 0.48,
+      "Sa": 0.48,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.72,
@@ -136,8 +136,8 @@
       "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-596711.html",
       "soort": "nieuws",
       "kop": "Mandaat- en machtigingsbesluit IZA, AZWA en HLO gemeente Zaanstad",
-      "S": 0.45,
-      "Sa": 0.45,
+      "S": 0.44,
+      "Sa": 0.44,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.61,
@@ -177,11 +177,59 @@
       ]
     },
     {
+      "key": "a:e6273eef19",
+      "soort": "agenda",
+      "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
+      "S": 0.42,
+      "Sa": 0.42,
+      "Sp": 0,
+      "route": "aanhoudend",
+      "K": 0.58,
+      "Kp": 0.33,
+      "n": 4,
+      "dagen": 4,
+      "bronnen": 2,
+      "ankers": [
+        "parkrijklan",
+        "sluiting"
+      ],
+      "bewijs": [
+        {
+          "bron": "zaanstad-hoorzittingen",
+          "datum": "2026-12-17T19:40:08.754Z",
+          "c": 0.98,
+          "plek": "kop",
+          "titel": "Spoedeisende bestuursdwang sluiting berging Badhuisstraat 13 a 12 te Koog aan de Zaan."
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-11T23:00:00.000Z",
+          "c": 0.92,
+          "plek": "kop",
+          "titel": "Woning Parkrijklaan Assendelft zes maanden dicht na drugsvondst"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-17T23:00:00.000Z",
+          "c": 0.92,
+          "plek": "kop",
+          "titel": "Woningsluiting Parkrijklaan: rechter vindt drugsopslag voldoende aannemelijk"
+        },
+        {
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "c": 0.89,
+          "plek": "kop",
+          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
+        }
+      ]
+    },
+    {
       "key": "a:0888671c5e",
       "soort": "agenda",
       "kop": "Mandaat- en machtigingsbesluit IZA, AZWA en HLO gemeente Zaanstad",
-      "S": 0.43,
-      "Sa": 0.43,
+      "S": 0.42,
+      "Sa": 0.42,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.61,
@@ -262,7 +310,7 @@
       "Sa": 0.39,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.51,
+      "K": 0.5,
       "Kp": 0.14,
       "n": 2,
       "dagen": 2,
@@ -295,108 +343,14 @@
       ]
     },
     {
-      "key": "a:e6273eef19",
-      "soort": "agenda",
-      "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
-      "S": 0.39,
-      "Sa": 0.39,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.59,
-      "Kp": 0.34,
-      "n": 4,
-      "dagen": 3,
-      "bronnen": 2,
-      "ankers": [
-        "parkrijklan",
-        "sluiting"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-12-17T19:40:08.754Z",
-          "c": 0.98,
-          "plek": "kop",
-          "titel": "Spoedeisende bestuursdwang sluiting berging Badhuisstraat 13 a 12 te Koog aan de Zaan."
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
-          "c": 0.92,
-          "plek": "kop",
-          "titel": "Woning Parkrijklaan Assendelft zes maanden dicht na drugsvondst"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-17T23:00:00.000Z",
-          "c": 0.92,
-          "plek": "kop",
-          "titel": "Woningsluiting Parkrijklaan: rechter vindt drugsopslag voldoende aannemelijk"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "c": 0.89,
-          "plek": "kop",
-          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
-        }
-      ]
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/1e01bb47-b159-4924-8e88-66c1833bb44e",
-      "soort": "nieuws",
-      "kop": "Motie verworpen: Een eerlijke afvalstoffenheffing",
-      "S": 0.27,
-      "Sa": 0.27,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.41,
-      "Kp": 0.16,
-      "n": 3,
-      "dagen": 2,
-      "bronnen": 2,
-      "ankers": [
-        "erlijk",
-        "afvalstoffenheffing",
-        "cornelis",
-        "natasja",
-        "26m110",
-        "differentiati",
-        "alsnog"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-moties",
-          "datum": "2026-12-18T17:39:01.083Z",
-          "c": 0.68,
-          "plek": "intro",
-          "titel": "Motie verworpen: actueel onderzoek naar gemeentebrede nascheiding"
-        },
-        {
-          "bron": "zaanstad-moties",
-          "datum": "2026-12-18T21:51:01.354Z",
-          "c": 0.67,
-          "plek": "intro",
-          "titel": "Motie aangenomen: Vreemd Onderzoek naar de inzet en financiering van SUS-teams in het Zaanse uitgaansgebied"
-        },
-        {
-          "bron": "zaanstad-schriftelijke-vragen",
-          "datum": "2026-12-10T23:58:06.292Z",
-          "c": 0.61,
-          "plek": "intro",
-          "titel": "Schriftelijke vragen: Artikel 51 vragen PVV Wel uitbreiden, geen extra parkeerplaatsen"
-        }
-      ]
-    },
-    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3ad99e1b-a1b6-4604-b839-163f66a24e59",
       "soort": "nieuws",
       "kop": "Afschaffing 34% seniorenkorting per 1 januari 2027 – verzoek om actie en heroverweging",
-      "S": 0.25,
-      "Sa": 0.25,
+      "S": 0.24,
+      "Sa": 0.24,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.73,
+      "K": 0.72,
       "Kp": 0.37,
       "n": 1,
       "dagen": 1,
@@ -422,92 +376,6 @@
       ]
     },
     {
-      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_zoekt_vrouwen_voor_locatiebezoek_bij_fietspad_langs_Vreelandseweg_in_Kortenhoef",
-      "soort": "nieuws",
-      "kop": "Provincie zoekt vrouwen voor locatiebezoek bij fietspad langs Vreelandseweg in Kortenhoef",
-      "S": 0.24,
-      "Sa": 0.24,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.63,
-      "Kp": 0.42,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "vrelandseweg",
-        "kortenhoef",
-        "locatiebezoek",
-        "zoekt"
-      ],
-      "bewijs": [
-        {
-          "bron": "nh-actueel",
-          "datum": "2026-12-21T16:20:12.000Z",
-          "c": 0.99,
-          "plek": "kop",
-          "titel": "Provincie zoekt vrouwen voor locatiebezoek bij bushalte Vurige Staart in Purmerend"
-        }
-      ]
-    },
-    {
-      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_zoekt_vrouwen_voor_locatiebezoek_aan_fietstunnel_in_Heerhugowaard",
-      "soort": "nieuws",
-      "kop": "Provincie zoekt vrouwen voor locatiebezoek aan fietstunnel in Heerhugowaard",
-      "S": 0.23,
-      "Sa": 0.23,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.62,
-      "Kp": 0.42,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "herhugoward",
-        "locatiebezoek",
-        "zoekt"
-      ],
-      "bewijs": [
-        {
-          "bron": "nh-actueel",
-          "datum": "2026-12-21T16:20:12.000Z",
-          "c": 0.96,
-          "plek": "kop",
-          "titel": "Provincie zoekt vrouwen voor locatiebezoek bij bushalte Vurige Staart in Purmerend"
-        }
-      ]
-    },
-    {
-      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Provincie_zoekt_vrouwen_voor_locatiebezoek_bij_bushalte_Vurige_Staart_in_Purmerend",
-      "soort": "nieuws",
-      "kop": "Provincie zoekt vrouwen voor locatiebezoek bij bushalte Vurige Staart in Purmerend",
-      "S": 0.23,
-      "Sa": 0.23,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.64,
-      "Kp": 0.44,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "vurig",
-        "start",
-        "locatiebezoek",
-        "zoekt"
-      ],
-      "bewijs": [
-        {
-          "bron": "nh-actueel",
-          "datum": "2026-12-21T16:24:43.000Z",
-          "c": 0.97,
-          "plek": "kop",
-          "titel": "Provincie zoekt vrouwen voor locatiebezoek bij fietspad langs Vreelandseweg in Kortenhoef"
-        }
-      ]
-    },
-    {
       "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/db6a6042-bf0e-4c5c-a1ac-3a0b5ff4775c",
       "soort": "nieuws",
       "kop": "Bestuursmededeling Alkmaarder- en Uitgeestermeer nav AB-vergadering 4 december 2026",
@@ -515,8 +383,8 @@
       "Sa": 0.19,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.6,
-      "Kp": 0.44,
+      "K": 0.59,
+      "Kp": 0.43,
       "n": 1,
       "dagen": 1,
       "bronnen": 1,
@@ -537,34 +405,6 @@
           "c": 0.89,
           "plek": "kop",
           "titel": "Verzoek tot behandeling zienswijze kadernota Recreatieschap Alkmaarder- en Uitgeestermeer 2028"
-        }
-      ]
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/0fa96276-2ec1-4fd3-a409-662edb8865d5",
-      "soort": "nieuws",
-      "kop": "Motie aangenomen: Vreemd Onderzoek naar de inzet en financiering van SUS-teams in het Zaanse uitgaansgebied",
-      "S": 0.15,
-      "Sa": 0.15,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.29,
-      "Kp": 0.14,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "vremd",
-        "uitgansgebied",
-        "financiering"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-17T23:00:00.000Z",
-          "c": 0.8,
-          "plek": "intro",
-          "titel": "Zaanse raad wil sussen met SUS-teams"
         }
       ]
     },
@@ -618,7 +458,7 @@
       "Sa": 0.14,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.13,
+      "K": 0.12,
       "Kp": 0,
       "n": 1,
       "dagen": 1,
@@ -637,72 +477,11 @@
       ]
     },
     {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/b63a4567-0b3a-42da-aeaa-1a4f0e1ecbad",
-      "soort": "nieuws",
-      "kop": "Motie verworpen: Grondstoffenplan – Hogere beloning recycle-keuze",
-      "S": 0.12,
-      "Sa": 0.12,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.28,
-      "Kp": 0.12,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "grondstoffenplan",
-        "hoger",
-        "beloning",
-        "recycl",
-        "keuze",
-        "schuttevaer",
-        "mariska"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-moties",
-          "datum": "2026-12-18T17:39:01.083Z",
-          "c": 0.9,
-          "plek": "kop",
-          "titel": "Motie aangenomen: (gewijzigd) Motie Grondstoffenplan – Beloon ook de laagste inkomens"
-        }
-      ]
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a3a5b6c4-112a-4de4-8c89-7f972dd7ca03",
-      "soort": "nieuws",
-      "kop": "Motie aangenomen: (gewijzigd) Motie Grondstoffenplan – Beloon ook de laagste inkomens",
-      "S": 0.12,
-      "Sa": 0.12,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.31,
-      "Kp": 0.15,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "belon",
-        "grondstoffenplan",
-        "lagst",
-        "inkomen"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-moties",
-          "datum": "2026-12-18T17:39:01.083Z",
-          "c": 0.86,
-          "plek": "kop",
-          "titel": "Motie verworpen: Grondstoffenplan – Hogere beloning recycle-keuze"
-        }
-      ]
-    },
-    {
       "key": "a:965dfce8d6",
       "soort": "agenda",
       "kop": "Subsidieregeling doorstroming 55-plussers Zaanstreek-Waterland 2027",
-      "S": 0.1,
-      "Sa": 0.1,
+      "S": 0.09,
+      "Sa": 0.09,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.25,
@@ -731,35 +510,6 @@
           "c": 1,
           "plek": "kop",
           "titel": "Subsidieregeling doorstroming 55-plussers Zaanstreek-Waterland 2027"
-        }
-      ]
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/ee09051a-fed6-4c5a-af70-ce895434cc3e",
-      "soort": "nieuws",
-      "kop": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer",
-      "S": 0.08,
-      "Sa": 0.08,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.59,
-      "Kp": 0.35,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "ophef",
-        "wandelweg",
-        "vremd",
-        "camperplat"
-      ],
-      "bewijs": [
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-05T23:00:00.000Z",
-          "c": 0.88,
-          "plek": "kop",
-          "titel": "Handhaving bij Camperplaats Wormerveer, maar waar moeten bewoners heen?"
         }
       ]
     },
@@ -832,8 +582,8 @@
       "key": "a:6f5157d149",
       "soort": "agenda",
       "kop": "Verordening begraafrechten Zaanstad 2026",
-      "S": 0.04,
-      "Sa": 0.04,
+      "S": 0.03,
+      "Sa": 0.03,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.28,
@@ -1133,100 +883,21 @@
       "bewijs": []
     },
     {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/f25ea00c-6587-493c-8a7a-fc95afce250a",
+      "key": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/N242_bij_Winkel_en_Nieuwe_Niedorp_omleiding_van_4_op_5_januari",
       "soort": "nieuws",
-      "kop": "Motie verworpen: (gewijzigd) Motie Eerst maken, dan pas breken",
+      "kop": "N242 bij Winkel en Nieuwe Niedorp: omleiding van 4 op 5 januari",
       "S": 0,
       "Sa": 0,
       "Sp": 0,
       "route": "geen",
-      "K": 0.15,
-      "Kp": 0,
+      "K": 0.47,
+      "Kp": 0.3,
       "n": 0,
       "dagen": 0,
       "bronnen": 0,
       "ankers": [
-        "grondstoffenplan",
-        "pieterson",
-        "brek",
-        "motie_erst",
-        "26m112",
-        "scheid",
-        "ladder",
-        "afwegingskader",
-        "cdoke",
-        "repair",
-        "recycl",
-        "hergebruik"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/755e8b4e-ec41-44bf-b4fa-15b33e600628",
-      "soort": "nieuws",
-      "kop": "Motie aangenomen: Vreemd Zaanse boeren voorop in Polder Westzaan",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.38,
-      "Kp": 0.23,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "vremd",
-        "polder",
-        "vorop",
-        "bomsma"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/58d064ae-1f58-4de1-b10a-389f5b766d70",
-      "soort": "nieuws",
-      "kop": "Motie verworpen: actueel onderzoek naar gemeentebrede nascheiding",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.13,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "gementebred",
-        "nascheiding",
-        "cornelis",
-        "natasja",
-        "26m109",
-        "hogbouw",
-        "drankverpakking",
-        "inzamelscenario"
-      ],
-      "bewijs": []
-    },
-    {
-      "key": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a0c1dd48-0fa8-490d-8fd0-189e4f0b231a",
-      "soort": "nieuws",
-      "kop": "Motie verworpen: Een mobiele milieustraat in Zaanse wijken en dorpen",
-      "S": 0,
-      "Sa": 0,
-      "Sp": 0,
-      "route": "geen",
-      "K": 0.13,
-      "Kp": 0,
-      "n": 0,
-      "dagen": 0,
-      "bronnen": 0,
-      "ankers": [
-        "milieustrat",
-        "mobiel",
-        "hendrik",
-        "26m108",
-        "gebiedsgericht",
-        "behersing"
+        "niedorp",
+        "winkel"
       ],
       "bewijs": []
     }
@@ -3841,9 +3512,9 @@
       },
       "a:e6273eef19": {
         "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
-        "S": 0.41,
+        "S": 0.42,
         "route": "aanhoudend",
-        "K": 0.6,
+        "K": 0.58,
         "n": 4,
         "bronnen": 2
       },
