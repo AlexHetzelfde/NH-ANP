@@ -1,11 +1,11 @@
 {
-  "gegenereerdOp": "2026-12-24T03:08:47.147Z",
+  "gegenereerdOp": "2026-12-24T11:21:24.173Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 999,
-    "verhalen": 730,
-    "metMeerStukken": 129,
+    "stukken": 1000,
+    "verhalen": 728,
+    "metMeerStukken": 131,
     "bijgesneden": 1,
     "teGroot": 0,
     "aiGevraagd": 24,
@@ -16,6 +16,94 @@
     "routeRood": 6
   },
   "verhalen": [
+    {
+      "id": "n:https://www.deorkaan.nl/drugs-aan-de-klaverweg-hennep-aan-de-vaart/",
+      "kop": "Drugs aan de Klaverweg, hennep Aan de Vaart",
+      "meting": {
+        "stukken": 3,
+        "media": 3,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 2,
+        "eerste": "2026-12-21T23:00:00.000Z",
+        "laatste": "2026-12-22T16:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "breed",
+          "reden": "Breed opgepikt: 3 media in 17 uur (De Orkaan, Rodi (Zaanstad), Zaanstad.nieuws.nl)",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/drugs-aan-de-klaverweg-hennep-aan-de-vaart/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-21T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Drugs aan de Klaverweg, hennep Aan de Vaart"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516539/harddrugs-vapes-en-hennep-twee-pandsluitingen-in-zaandam-vanwege-drugsvondsten",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-22T15:10:00.000Z",
+          "type": null,
+          "titel": "Harddrugs, vapes en hennep: Twee pandsluitingen in Zaandam vanwege dr…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/hennepplantage-in-wooncomplex-drugs-en-vapes-in-berging",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-22T16:00:00.000Z",
+          "type": null,
+          "titel": "Hennepplantage in wooncomplex; drugs en vapes in berging"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/waarheen-%f0%9f%8e%84kerst-in-de-zaanstreek-%f0%9f%8e%84/",
+      "kop": "Waarheen: 🎄kerst in de Zaanstreek 🎄",
+      "meting": {
+        "stukken": 3,
+        "media": 1,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 1,
+        "dagen": 3,
+        "eerste": "2026-12-09T23:00:00.000Z",
+        "laatste": "2026-12-23T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 14 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/waarheen-%f0%9f%8e%84kerst-in-de-zaanstreek-%f0%9f%8e%84/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Waarheen: 🎄kerst in de Zaanstreek 🎄"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/waarheen-kerstconcerten-kerststallen-kerstvoorstellingen-en-nog-veel-meer-kerst/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-16T23:00:00.000Z",
+          "type": null,
+          "titel": "Waarheen: kerstconcerten, -stallen, -voorstellingen en nog veel meer…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/waarheen-kerst-staat-voor-de-deur%f0%9f%8e%84%e2%9c%a8/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-23T23:00:00.000Z",
+          "type": null,
+          "titel": "Waarheen: kerst staat voor de deur🎄✨"
+        }
+      ]
+    },
     {
       "id": "n:https://www.deorkaan.nl/schiphol-poller-en-zaanse-schans-in-de-week-van-de-orkaan/",
       "kop": "Schiphol, poller en Zaanse Schans in de Week van De Orkaan 🎧",
@@ -29,13 +117,7 @@
         "eerste": "2026-11-27T23:00:00.000Z",
         "laatste": "2026-12-23T10:16:00.000Z"
       },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 25 dagen met stukken op 9 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
+      "routes": [],
       "leden": [
         {
           "k": "n:https://www.deorkaan.nl/schiphol-poller-en-zaanse-schans-in-de-week-van-de-orkaan/",
@@ -134,50 +216,6 @@
           "datum": "2026-12-23T10:16:00.000Z",
           "type": null,
           "titel": "Even voorstellen: Raadslid op het Pluche - Merel Kingma"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/drugs-aan-de-klaverweg-hennep-aan-de-vaart/",
-      "kop": "Drugs aan de Klaverweg, hennep Aan de Vaart",
-      "meting": {
-        "stukken": 3,
-        "media": 3,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 2,
-        "eerste": "2026-12-21T23:00:00.000Z",
-        "laatste": "2026-12-22T16:00:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "breed",
-          "reden": "Breed opgepikt: 3 media in 17 uur (De Orkaan, Rodi (Zaanstad), Zaanstad.nieuws.nl)",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/drugs-aan-de-klaverweg-hennep-aan-de-vaart/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-21T23:00:00.000Z",
-          "type": "incident",
-          "titel": "Drugs aan de Klaverweg, hennep Aan de Vaart"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516539/harddrugs-vapes-en-hennep-twee-pandsluitingen-in-zaandam-vanwege-drugsvondsten",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-22T15:10:00.000Z",
-          "type": null,
-          "titel": "Harddrugs, vapes en hennep: Twee pandsluitingen in Zaandam vanwege dr…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/hennepplantage-in-wooncomplex-drugs-en-vapes-in-berging",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-22T16:00:00.000Z",
-          "type": null,
-          "titel": "Hennepplantage in wooncomplex; drugs en vapes in berging"
         }
       ]
     },
@@ -556,6 +594,128 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/cameratoezicht-elzenstraat-voor-vierde-keer-verlengd/",
+      "kop": "Cameratoezicht Elzenstraat voor vierde keer verlengd",
+      "meting": {
+        "stukken": 14,
+        "media": 2,
+        "mediaStukken": 10,
+        "echo": 0,
+        "onafhankelijk": 5,
+        "dagen": 12,
+        "eerste": "2026-11-30T23:00:00.000Z",
+        "laatste": "2026-12-20T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/cameratoezicht-elzenstraat-voor-vierde-keer-verlengd/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Cameratoezicht Elzenstraat voor vierde keer verlengd"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/39d03aed-627f-4ce0-ba50-0464473011a0",
+          "bron": "ibabs-collegeberichten",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Kennisgeving burgemeester Hamming: Raad en bewonersbrief verlenging m…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/de-orkaan-in-2-minuten-2-december-%f0%9f%8e%a7/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-01T23:00:00.000Z",
+          "type": null,
+          "titel": "De Orkaan in 2 minuten: 2 december 🎧"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-567768.html",
+          "bron": "zaanstad-camera",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Elzenstraat in…"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-569477.html",
+          "bron": "zaanstad-camera",
+          "datum": "2026-12-03T23:00:00.000Z",
+          "type": null,
+          "titel": "Aanwijzingsbesluit verlenging tijdelijk cameratoezicht Zuiddijk te Za…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-ayasofia-moskee-woningsluiting-parkrijklaan/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-06T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/cameratoezicht-zuiddijk-opnieuw-verlengd/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-07T23:00:00.000Z",
+          "type": null,
+          "titel": "Cameratoezicht Zuiddijk opnieuw verlengd"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/buurt-klaagt-over-parkeeroverlast-moskee-kogerveld-denkt-mee/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-08T23:00:00.000Z",
+          "type": null,
+          "titel": "Buurt klaagt over parkeeroverlast, moskee Kogerveld denkt mee"
+        },
+        {
+          "k": "a:e6273eef19",
+          "bron": "zaanstad-hoorzittingen",
+          "datum": "2026-12-10T06:46:37.324Z",
+          "type": null,
+          "titel": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de…"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3cbb4e62-724b-4b5f-a173-e47c89043066",
+          "bron": "zaanstad-schriftelijke-vragen",
+          "datum": "2026-12-10T23:58:06.292Z",
+          "type": null,
+          "titel": "Schriftelijke vragen: Artikel 51 vragen PVV Wel uitbreiden, geen extr…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/woning-assendelft-zes-maanden-op-slot-vanwege-drugs",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-11T15:05:00.000Z",
+          "type": null,
+          "titel": "Woning Assendelft zes maanden op slot vanwege drugs"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/woning-parkrijklaan-assendelft-zes-maanden-dicht-na-drugsvondst/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-11T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Woning Parkrijklaan Assendelft zes maanden dicht na drugsvondst"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/pvv-trekt-van-leer-tegen-nieuwbouw-ayasofya-moskee",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-13T15:00:00.000Z",
+          "type": null,
+          "titel": "PVV trekt van leer tegen nieuwbouw Ayasofya-moskee"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/woningsluiting-parkrijklaan-rechter-vindt-drugsopslag-voldoende-aannemelijk/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-17T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Woningsluiting Parkrijklaan: rechter vindt drugsopslag voldoende aann…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-elzenstraat-en-parkrijklaan/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-20T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaans voor ’t hekje: Elzenstraat en Parkrijklaan"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/beide-directeuren-pact-zaandam-oost-stoppen-dz-stelt-35-raadsvragen/",
       "kop": "Beide directeuren Pact Zaandam-Oost stoppen: DZ stelt 35 raadsvragen",
       "meting": {
@@ -886,152 +1046,13 @@
           "datum": "2026-12-15T23:00:00.000Z",
           "type": null,
           "titel": "Staatsloterij Geluksbus rijdt langs bij inloophuis De Bron in Poelenb…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-ayasofia-moskee-woningsluiting-parkrijklaan/",
-      "kop": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan",
-      "meting": {
-        "stukken": 8,
-        "media": 2,
-        "mediaStukken": 7,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 7,
-        "eerste": "2026-12-06T23:00:00.000Z",
-        "laatste": "2026-12-20T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
+        },
         {
-          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-ayasofia-moskee-woningsluiting-parkrijklaan/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
+          "k": "a:14ff947fef",
+          "bron": "wetenregelgeving",
+          "datum": "2026-12-24T11:21:24.173Z",
           "type": null,
-          "titel": "Zaans voor ’t hekje: Ayasofia-moskee & woningsluiting Parkrijklaan"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/buurt-klaagt-over-parkeeroverlast-moskee-kogerveld-denkt-mee/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-08T23:00:00.000Z",
-          "type": null,
-          "titel": "Buurt klaagt over parkeeroverlast, moskee Kogerveld denkt mee"
-        },
-        {
-          "k": "a:e6273eef19",
-          "bron": "zaanstad-hoorzittingen",
-          "datum": "2026-12-10T06:46:37.324Z",
-          "type": null,
-          "titel": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de…"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/3cbb4e62-724b-4b5f-a173-e47c89043066",
-          "bron": "zaanstad-schriftelijke-vragen",
-          "datum": "2026-12-10T23:58:06.292Z",
-          "type": null,
-          "titel": "Schriftelijke vragen: Artikel 51 vragen PVV Wel uitbreiden, geen extr…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/woning-assendelft-zes-maanden-op-slot-vanwege-drugs",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-11T15:05:00.000Z",
-          "type": null,
-          "titel": "Woning Assendelft zes maanden op slot vanwege drugs"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/woning-parkrijklaan-assendelft-zes-maanden-dicht-na-drugsvondst/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-11T23:00:00.000Z",
-          "type": "incident",
-          "titel": "Woning Parkrijklaan Assendelft zes maanden dicht na drugsvondst"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/pvv-trekt-van-leer-tegen-nieuwbouw-ayasofya-moskee",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-13T15:00:00.000Z",
-          "type": null,
-          "titel": "PVV trekt van leer tegen nieuwbouw Ayasofya-moskee"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/woningsluiting-parkrijklaan-rechter-vindt-drugsopslag-voldoende-aannemelijk/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-17T23:00:00.000Z",
-          "type": "incident",
-          "titel": "Woningsluiting Parkrijklaan: rechter vindt drugsopslag voldoende aann…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-elzenstraat-en-parkrijklaan/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-20T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaans voor ’t hekje: Elzenstraat en Parkrijklaan"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-11-24-0a723a",
-      "kop": "Stroomstoring in Landsmeer",
-      "meting": {
-        "stukken": 7,
-        "media": 2,
-        "mediaStukken": 4,
-        "echo": 0,
-        "onafhankelijk": 4,
-        "dagen": 7,
-        "eerste": "2026-11-24T11:00:55.107Z",
-        "laatste": "2026-12-22T12:46:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/landsmeer-2026-11-24-0a723a",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-11-24T11:00:55.107Z",
-          "type": null,
-          "titel": "Stroomstoring in Landsmeer"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/identiteit-en-voorzieningen-centraal-in-verder-overleg-oostzaan-purmerend/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "type": null,
-          "titel": "Identiteit en voorzieningen centraal in verder overleg Oostzaan – Pur…"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515893/verkocht-dit-is-de-nieuwe-eigenaar-van-restaurant-de-krokodil-in-krommenie",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-16T15:16:00.000Z",
-          "type": null,
-          "titel": "Verkocht! Dit is de nieuwe eigenaar van restaurant De Krokodil in Kro…"
-        },
-        {
-          "k": "n:https://vervoerregio.bestuurlijkeinformatie.nl/Reports/Item/6d63c9a8-46ea-4bd7-b861-310bf0ded3fb",
-          "bron": "vervoerregio-overzichten",
-          "datum": "2026-12-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Inzicht in rituitval EBS en de verdeling daarvan over buslijnen"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516084/top-10-bekend-hier-haal-je-de-beste-oliebollen-van-noord-holland",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-18T09:00:00.000Z",
-          "type": null,
-          "titel": "Top 10 bekend: hier haal je dé Beste Oliebollen van Noord-Holland"
-        },
-        {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/volendam-2026-12-20-d034e0",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-20T04:46:00.000Z",
-          "type": "incident",
-          "titel": "Stroomstoring in Volendam"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516478/de-smd-en-jeugdteam-zaanstad-fuseren-en-gaan-verder-onder-nieuwe-naam-buurtsaam",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-22T12:46:00.000Z",
-          "type": null,
-          "titel": "De SMD en Jeugdteam Zaanstad fuseren en gaan verder onder nieuwe naam…"
+          "titel": "Aanwijzingsbesluit tijdelijk cameratoezicht Poelenburg en Peldersveld…"
         }
       ]
     },
@@ -1244,6 +1265,51 @@
       ]
     },
     {
+      "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547894.html",
+      "kop": "Aanwijzingsbesluit verblijfsontzegging omgeving Gibraltar te Zaandam",
+      "meting": {
+        "stukken": 4,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-11-24T23:00:00.000Z",
+        "laatste": "2026-12-18T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547894.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Aanwijzingsbesluit verblijfsontzegging omgeving Gibraltar te Zaandam"
+        },
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547896.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-11-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Aanwijzingsbesluit verblijfsontzegging omgeving De Tref te Zaandam"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515905/zaanstad-neemt-extra-maatregelen-tijdens-eerste-jaarwisseling-met-vuurwerkverbod-dit-gaat-er-gebeuren",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-16T15:53:00.000Z",
+          "type": null,
+          "titel": "Zaanstad neemt extra maatregelen tijdens eerste jaarwisseling met vuu…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/vuurwerkverbod-verblijfsontzeggingen-preventie-boetes-extra-licht-en-cameratoezicht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Vuurwerkverbod: verblijfsontzeggingen, preventie, boetes, extra licht…"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
       "kop": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
       "meting": {
@@ -1285,82 +1351,6 @@
           "datum": "2026-12-21T11:30:00.000Z",
           "type": null,
           "titel": "Roltrappen ProRail station Zaandam voorlopig nog buiten bedrijf"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/actueel/ouders-verongelukte-finn-21-laten-hem-voortleven-in-boek",
-      "kop": "Ouders verongelukte Finn (21) laten hem voortleven in boek",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 2,
-        "eerste": "2026-11-24T10:30:00.000Z",
-        "laatste": "2026-11-26T08:39:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/actueel/ouders-verongelukte-finn-21-laten-hem-voortleven-in-boek",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-24T10:30:00.000Z",
-          "type": null,
-          "titel": "Ouders verongelukte Finn (21) laten hem voortleven in boek"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513706/edith-en-roy-uit-westzaan-schrijven-boek-over-hun-plotseling-overleden-zoon-finn-21-",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-26T08:39:00.000Z",
-          "type": null,
-          "titel": "Edith en Roy uit Westzaan schrijven boek over hun plotseling overlede…"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/513706/edith-en-roy-uit-zaandam-schrijven-boek-over-hun-plotseling-overleden-zoon-finn-21-",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-11-26T08:39:00.000Z",
-          "type": null,
-          "titel": "Edith en Roy uit Zaandam schrijven boek over hun plotseling overleden…"
-        }
-      ]
-    },
-    {
-      "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547896.html",
-      "kop": "Aanwijzingsbesluit verblijfsontzegging omgeving De Tref te Zaandam",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-11-24T23:00:00.000Z",
-        "laatste": "2026-12-18T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-547896.html",
-          "bron": "bekendmakingen",
-          "datum": "2026-11-24T23:00:00.000Z",
-          "type": null,
-          "titel": "Aanwijzingsbesluit verblijfsontzegging omgeving De Tref te Zaandam"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515905/zaanstad-neemt-extra-maatregelen-tijdens-eerste-jaarwisseling-met-vuurwerkverbod-dit-gaat-er-gebeuren",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-16T15:53:00.000Z",
-          "type": null,
-          "titel": "Zaanstad neemt extra maatregelen tijdens eerste jaarwisseling met vuu…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/vuurwerkverbod-verblijfsontzeggingen-preventie-boetes-extra-licht-en-cameratoezicht/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-18T23:00:00.000Z",
-          "type": null,
-          "titel": "Vuurwerkverbod: verblijfsontzeggingen, preventie, boetes, extra licht…"
         }
       ]
     },
@@ -1627,6 +1617,44 @@
           "datum": "2026-12-18T10:30:00.000Z",
           "type": null,
           "titel": "Vergunning verleend voor vernieuwing viskiosk in Assendelft"
+        }
+      ]
+    },
+    {
+      "id": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-568466.html",
+      "kop": "Verkeersbesluit instellen van een Parkeerverbodzone in Westzaan",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-09T23:00:00.000Z",
+        "laatste": "2026-12-19T11:11:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-568466.html",
+          "bron": "bekendmakingen",
+          "datum": "2026-12-09T23:00:00.000Z",
+          "type": null,
+          "titel": "Verkeersbesluit instellen van een Parkeerverbodzone in Westzaan"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/zeven-straten-in-westzaan-worden-een-parkeerverbodszone",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-11T12:30:00.000Z",
+          "type": null,
+          "titel": "Zeven straten in Westzaan worden een parkeerverbodszone"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515537/parkeerverbod-in-zeven-straten-westzaan-borden-staan-er-eind-2026",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-19T11:11:00.000Z",
+          "type": null,
+          "titel": "Parkeerverbod in zeven straten Westzaan: borden staan er eind 2026"
         }
       ]
     }
