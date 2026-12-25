@@ -1,5 +1,5 @@
 {
-  "gegenereerdOp": "2026-12-25T19:42:48.512Z",
+  "gegenereerdOp": "2026-12-25T23:51:46.032Z",
   "modus": "schaduw",
   "stempel": "v4-22806000",
   "tau": 0.5,
@@ -10,42 +10,42 @@
     "formule": "v4-22806000",
     "routes": "r1-d3346bca",
     "tekst": {
-      "werklijst": 2,
-      "lokaal": 1,
-      "opgehaald": 1,
+      "werklijst": 0,
+      "lokaal": 0,
+      "opgehaald": 0,
       "mislukt": 0,
       "uitgesteld": 0
     },
-    "bewijsNieuw": 1,
-    "vergeten": 8,
-    "tekstenOpgeruimd": 0,
+    "bewijsNieuw": 0,
+    "vergeten": 17,
+    "tekstenOpgeruimd": 1,
     "tekstDekkingPct": 100,
-    "stukken": 716,
+    "stukken": 699,
     "bewijsStukken": 287,
-    "kandidaten": 30,
-    "metAnker": 30,
+    "kandidaten": 26,
+    "metAnker": 26,
     "zonderAnker": 0,
     "afgelast": 0,
     "dubbel": 0,
     "tau": 0.5,
     "besluit": {
-      "boven": 1,
+      "boven": 0,
       "wacht": 0,
       "onderdrukt": 0,
       "veto": 0,
-      "nieuwRood": 1,
+      "nieuwRood": 0,
       "noodrem": false
     },
     "rood": 11,
     "verhalen": {
-      "stukken": 972,
-      "verhalen": 707,
-      "metMeerStukken": 124,
+      "stukken": 951,
+      "verhalen": 698,
+      "metMeerStukken": 117,
       "bijgesneden": 1,
       "teGroot": 0,
-      "aiGevraagd": 24,
+      "aiGevraagd": 16,
       "aiBanden": 0,
-      "metRoute": 4,
+      "metRoute": 3,
       "nieuwRood": 0,
       "zonderDoel": 1,
       "routeRood": 4
@@ -161,134 +161,11 @@
       ]
     },
     {
-      "key": "a:0888671c5e",
-      "soort": "agenda",
-      "kop": "Mandaat- en machtigingsbesluit IZA, AZWA en HLO gemeente Zaanstad",
-      "S": 0.37,
-      "Sa": 0.37,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.6,
-      "Kp": 0.41,
-      "n": 3,
-      "dagen": 3,
-      "bronnen": 2,
-      "ankers": [
-        "mandat",
-        "machtigingsbesluit",
-        "cvdr774861",
-        "azwa"
-      ],
-      "bewijs": [
-        {
-          "bron": "bekendmakingen",
-          "datum": "2026-12-22T23:00:00.000Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Mandaat- en machtigingsbesluit IZA, AZWA en HLO gemeente Zaanstad"
-        },
-        {
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-12-03T23:00:00.000Z",
-          "c": 0.86,
-          "plek": "kop",
-          "titel": "Regionale werkagenda AZWA, begroting SPUK AZWA en mandaat en machtigingenbesluit AZWA"
-        },
-        {
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-12-08T23:00:00.000Z",
-          "c": 0.43,
-          "plek": "tekst",
-          "titel": "Besluitenlijst B&W Zaanstad 01-12-2026, 03-12-2026, 04-12-2026"
-        }
-      ]
-    },
-    {
-      "key": "a:9f1cf383d5",
-      "soort": "agenda",
-      "kop": "Aanwijzingsbesluit tijdelijk cameratoezicht winkelcentrum de Saen (Kaaikhof) in Assendelft en het Rosariumpark in Krommenie",
-      "S": 0.32,
-      "Sa": 0.32,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.72,
-      "Kp": 0.57,
-      "n": 3,
-      "dagen": 3,
-      "bronnen": 2,
-      "ankers": [
-        "rosariumpark",
-        "kaikhof",
-        "winkelcentrum",
-        "cvdr774856",
-        "saendelft"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-camera",
-          "datum": "2026-12-23T23:00:00.000Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Aanwijzingsbesluit tijdelijk cameratoezicht winkelcentrum de Saen (Kaaikhof) in Assendelft en het Rosariumpark in Krommenie"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-05T23:00:00.000Z",
-          "c": 0.66,
-          "plek": "intro",
-          "titel": "Nachtelijke inbraak bij CIGO in Assendelft"
-        },
-        {
-          "bron": "DeOrkaan",
-          "datum": "2026-12-18T23:00:00.000Z",
-          "c": 0.26,
-          "plek": "tekst",
-          "titel": "Vuurwerkverbod: verblijfsontzeggingen, preventie, boetes, extra licht en cameratoezicht"
-        }
-      ]
-    },
-    {
-      "key": "a:8faa13219e",
-      "soort": "agenda",
-      "kop": "Aanwijzingsbesluit tijdelijk cameratoezicht Drielse Wetering en Eemmeer 't Kalf Zaandam",
-      "S": 0.18,
-      "Sa": 0.18,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.86,
-      "Kp": 0.58,
-      "n": 2,
-      "dagen": 2,
-      "bronnen": 2,
-      "ankers": [
-        "driels",
-        "wetering",
-        "emmer",
-        "cvdr774841"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-camera",
-          "datum": "2026-12-23T23:00:00.000Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Aanwijzingsbesluit tijdelijk cameratoezicht Drielse Wetering en Eemmeer in de wijk ‘t Kalf in Zaandam"
-        },
-        {
-          "bron": "wetenregelgeving",
-          "datum": "2026-11-27T08:06:56.776Z",
-          "c": 0.34,
-          "plek": "tekst",
-          "titel": "Aanwijzingsbesluit verblijfsontzegging omgeving De Tref te Zaandam"
-        }
-      ]
-    },
-    {
       "key": "n:https://zoek.officielebekendmakingen.nl/gmb-2026-604508.html",
       "soort": "nieuws",
       "kop": "Melding saneren bodem - Dorpsstraat 476 1566BV Assendelft",
-      "S": 0.15,
-      "Sa": 0.15,
+      "S": 0.14,
+      "Sa": 0.14,
       "Sp": 0,
       "route": "aanhoudend",
       "K": 0.2,
@@ -354,34 +231,6 @@
       ]
     },
     {
-      "key": "a:14ff947fef",
-      "soort": "agenda",
-      "kop": "Aanwijzingsbesluit tijdelijk cameratoezicht Poelenburg en Peldersveld in Zaandam",
-      "S": 0.13,
-      "Sa": 0.13,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.71,
-      "Kp": 0.56,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "peldersveld",
-        "poelenburg",
-        "cvdr774804"
-      ],
-      "bewijs": [
-        {
-          "bron": "zaanstad-camera",
-          "datum": "2026-12-23T23:00:00.000Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Aanwijzingsbesluit tijdelijk cameratoezicht Poelenburg en Peldersveld in Zaandam"
-        }
-      ]
-    },
-    {
       "key": "a:4a549daec2",
       "soort": "agenda",
       "kop": "Kerstreces",
@@ -389,7 +238,7 @@
       "Sa": 0.12,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.12,
+      "K": 0.11,
       "Kp": 0,
       "n": 1,
       "dagen": 1,
@@ -441,7 +290,7 @@
       "Sa": 0.11,
       "Sp": 0,
       "route": "aanhoudend",
-      "K": 0.55,
+      "K": 0.54,
       "Kp": 0.2,
       "n": 2,
       "dagen": 2,
@@ -482,17 +331,15 @@
       "dagen": 1,
       "bronnen": 1,
       "ankers": [
-        "plusser",
         "cvdr771694",
+        "plusser",
         "waterland",
         "dorstroming",
         "senior",
-        "woningcorporatie",
         "gelijkvloers",
+        "woningcorporatie",
         "verhuiz",
-        "subsidieplafond",
-        "samenwerk",
-        "stimuler"
+        "subsidieplafond"
       ],
       "bewijs": [
         {
@@ -501,36 +348,6 @@
           "c": 1,
           "plek": "kop",
           "titel": "Subsidieregeling doorstroming 55-plussers Zaanstreek-Waterland 2027"
-        }
-      ]
-    },
-    {
-      "key": "a:ccf717eed0",
-      "soort": "agenda",
-      "kop": "Parameters 2027 voor omzetting recht van erfpacht naar vol eigendom",
-      "S": 0.02,
-      "Sa": 0.02,
-      "Sp": 0,
-      "route": "aanhoudend",
-      "K": 0.15,
-      "Kp": 0,
-      "n": 1,
-      "dagen": 1,
-      "bronnen": 1,
-      "ankers": [
-        "parameter",
-        "omzetting",
-        "erfpacht",
-        "cvdr770216",
-        "eigendom"
-      ],
-      "bewijs": [
-        {
-          "bron": "bekendmakingen",
-          "datum": "2026-11-25T23:00:00.000Z",
-          "c": 1,
-          "plek": "kop",
-          "titel": "Parameters 2027 voor omzetting recht van erfpacht naar vol eigendom"
         }
       ]
     },
@@ -551,6 +368,27 @@
         "legesverordening",
         "cvdr727831",
         "pasportwet"
+      ],
+      "bewijs": []
+    },
+    {
+      "key": "a:ccf717eed0",
+      "soort": "agenda",
+      "kop": "Parameters 2027 voor omzetting recht van erfpacht naar vol eigendom",
+      "S": 0,
+      "Sa": 0,
+      "Sp": 0,
+      "route": "geen",
+      "K": 0.15,
+      "Kp": 0,
+      "n": 0,
+      "dagen": 0,
+      "bronnen": 0,
+      "ankers": [
+        "parameter",
+        "omzetting",
+        "erfpacht",
+        "cvdr770216"
       ],
       "bewijs": []
     },
@@ -764,6 +602,7 @@
       "bronnen": 0,
       "ankers": [
         "vurwerkshow",
+        "veilig",
         "professionel",
         "veiligheidseis",
         "veiligheidsafstand",
@@ -896,208 +735,6 @@
     "aiPerVerzoek": 6
   },
   "dagen": {
-    "2026-12-12": {
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-558187.html": {
-        "kop": "Verkeersbesluit aanleg bushaltes op De Weer te Zaandam",
-        "S": 0.51,
-        "route": "aanhoudend",
-        "K": 0.81,
-        "n": 4,
-        "bronnen": 2
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-558217.html": {
-        "kop": "Verkeersbesluit aanleg bushaltes Noorderveenweg te Assendelft",
-        "S": 0.5,
-        "route": "aanhoudend",
-        "K": 0.79,
-        "n": 4,
-        "bronnen": 3
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-578028.html": {
-        "kop": "Subsidieregeling Voor- en vroegschoolse voorzieningen en onderwijsachterstandenbeleid Zaanstad 2024",
-        "S": 0.5,
-        "route": "aanhoudend",
-        "K": 0.82,
-        "n": 2,
-        "bronnen": 2
-      },
-      "a:05da63ec1f": {
-        "kop": "Subsidieregeling Voor- en vroegschoolse voorzieningen en onderwijsachterstandenbeleid Zaanstad 2024",
-        "S": 0.43,
-        "route": "aanhoudend",
-        "K": 0.85,
-        "n": 2,
-        "bronnen": 2
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-558364.html": {
-        "kop": "Verkeersbesluit aanleg bushaltes Noorderveenweg ter hoogte van Parkrijklaan te Assendelft",
-        "S": 0.4,
-        "route": "aanhoudend",
-        "K": 0.63,
-        "n": 3,
-        "bronnen": 2
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/9fea17fd-0ce5-4e9c-86cb-650cda4ddd6a": {
-        "kop": "Aanleg bushaltes vervoerplan 2027",
-        "S": 0.39,
-        "route": "aanhoudend",
-        "K": 0.79,
-        "n": 3,
-        "bronnen": 2
-      },
-      "a:e6273eef19": {
-        "kop": "Sluiting van een woning aan de Parkrijklaan 101 in Assendelft voor de duur van zes maanden.",
-        "S": 0.36,
-        "route": "aanhoudend",
-        "K": 0.64,
-        "n": 3,
-        "bronnen": 2
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-558392.html": {
-        "kop": "Verkeersbesluit aanleg bushaltes Noorderveenweg ter hoogte van Dorpsstraat te Assendelft",
-        "S": 0.35,
-        "route": "aanhoudend",
-        "K": 0.62,
-        "n": 2,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/07a186a1-80b9-4366-a604-3c46f5ce06d2": {
-        "kop": "Kennisgeving wethouder De Boer: Beoogde inzet boetegelden EBS",
-        "S": 0.27,
-        "route": "aanhoudend",
-        "K": 0.48,
-        "n": 2,
-        "bronnen": 1
-      },
-      "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Commissaris_van_de_Koning_bezoekt_Bloemendaal": {
-        "kop": "Commissaris van de Koning bezoekt Bloemendaal",
-        "S": 0.25,
-        "route": "aanhoudend",
-        "K": 0.51,
-        "n": 3,
-        "bronnen": 1
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-568502.html": {
-        "kop": "Verkeersbesluit instellen van een Parkeerverbodzone in Zaandam",
-        "S": 0.24,
-        "route": "aanhoudend",
-        "K": 0.62,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-568528.html": {
-        "kop": "Verkeersbesluit instellen eenrichtingsverkeer Ebbehout te Zaandam",
-        "S": 0.23,
-        "route": "aanhoudend",
-        "K": 0.6,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-558484.html": {
-        "kop": "Verkeersbesluit inzake het instellen van een verplichte rijrichting parkeerplaats Boerenpad te Zaandam",
-        "S": 0.23,
-        "route": "aanhoudend",
-        "K": 0.62,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/assendelft-2026-12-11-0035d4": {
-        "kop": "Stroomstoring in Assendelft",
-        "S": 0.22,
-        "route": "aanhoudend",
-        "K": 0.75,
-        "n": 2,
-        "bronnen": 2
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-568541.html": {
-        "kop": "Verkeersbesluit instellen éénrichtingsweg Elvis Presleystraat te Zaandijk",
-        "S": 0.22,
-        "route": "aanhoudend",
-        "K": 0.59,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/9da57976-c860-4920-b16c-f718746e54dc": {
-        "kop": "Start procedure afwijken bestemmingsplan Rustenburg 49 Zaandam",
-        "S": 0.1,
-        "route": "aanhoudend",
-        "K": 0.41,
-        "n": 1,
-        "bronnen": 1
-      },
-      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-577034.html": {
-        "kop": "Melding toepassen grond en baggerspecie - Nabij Vaartdijk 10 Assendelft , 15 meter richting westen",
-        "S": 0.08,
-        "route": "aanhoudend",
-        "K": 0.18,
-        "n": 2,
-        "bronnen": 1
-      },
-      "a:8f2b8b1cdd": {
-        "kop": "Raadsvergadering",
-        "S": 0.03,
-        "route": "aanhoudend",
-        "K": 0.2,
-        "n": 1,
-        "bronnen": 1
-      },
-      "a:ce65f6086a": {
-        "kop": "Is cultuur een kostenpost of motor voor de ontwikkeling van de stad?",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:346de8eb3b": {
-        "kop": "Geweigerde omgevingsvergunning O2025048257 aanleggen van een in- of uitrit Raaigras 88 Assendelt",
-        "S": 0,
-        "route": "geen",
-        "K": 0.15,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:85239de112": {
-        "kop": "Zaanstad Beraad Raadzaal",
-        "S": 0,
-        "route": "geen",
-        "K": 0.15,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:40a07b9379": {
-        "kop": "Onthulling Social Sofa voor en door jongeren in Wormerveer",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:255f9af56a": {
-        "kop": "Reces: Kerstreces tot en met 3 januari 2027",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "a:d5aff1ed85": {
-        "kop": "Zaanstad Trophy",
-        "S": 0,
-        "route": "geen",
-        "K": 0,
-        "n": 0,
-        "bronnen": 0
-      },
-      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-12-876f27": {
-        "kop": "Stroomstoring in Zaandam",
-        "S": 0,
-        "route": "geen",
-        "K": 0.56,
-        "n": 0,
-        "bronnen": 0
-      }
-    },
     "2026-12-13": {
       "n:https://zoek.officielebekendmakingen.nl/gmb-2026-558217.html": {
         "kop": "Verkeersbesluit aanleg bushaltes Noorderveenweg te Assendelft",
@@ -3624,6 +3261,208 @@
         "S": 0,
         "route": "geen",
         "K": 0.28,
+        "n": 0,
+        "bronnen": 0
+      }
+    },
+    "2026-12-26": {
+      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-604913.html": {
+        "kop": "Beleid Toezicht & handhaving Kinderopvang gemeente Zaanstad 2027",
+        "S": 0.52,
+        "route": "aanhoudend",
+        "K": 0.81,
+        "n": 3,
+        "bronnen": 2
+      },
+      "a:c5d02bfee5": {
+        "kop": "Verordening maatregelen Participatiewet, IOAW en IOAZ Zaanstad",
+        "S": 0.43,
+        "route": "aanhoudend",
+        "K": 0.71,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:dd24487694": {
+        "kop": "Beleid Toezicht & handhaving Kinderopvang gemeente Zaanstad 2027",
+        "S": 0.4,
+        "route": "aanhoudend",
+        "K": 0.8,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-604508.html": {
+        "kop": "Melding saneren bodem - Dorpsstraat 476 1566BV Assendelft",
+        "S": 0.14,
+        "route": "aanhoudend",
+        "K": 0.2,
+        "n": 2,
+        "bronnen": 1
+      },
+      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-604299.html": {
+        "kop": "Melding saneren bodem - Nabij Hyacintstraat 42 Koog aan de Zaan , 7 meter richting noorden",
+        "S": 0.14,
+        "route": "aanhoudend",
+        "K": 0.2,
+        "n": 2,
+        "bronnen": 1
+      },
+      "a:4a549daec2": {
+        "kop": "Kerstreces",
+        "S": 0.12,
+        "route": "aanhoudend",
+        "K": 0.11,
+        "n": 1,
+        "bronnen": 1
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-25-7b59e2": {
+        "kop": "Stroomstoring in Oostzaan",
+        "S": 0.11,
+        "route": "aanhoudend",
+        "K": 0.61,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:e4c7699660": {
+        "kop": "Aanwijsbesluit bij Parkeerverordening Zaanstad",
+        "S": 0.11,
+        "route": "aanhoudend",
+        "K": 0.54,
+        "n": 2,
+        "bronnen": 2
+      },
+      "a:965dfce8d6": {
+        "kop": "Subsidieregeling doorstroming 55-plussers Zaanstreek-Waterland 2027",
+        "S": 0.08,
+        "route": "aanhoudend",
+        "K": 0.25,
+        "n": 1,
+        "bronnen": 1
+      },
+      "a:418afbce63": {
+        "kop": "Legesverordening Zaanstad 2026",
+        "S": 0,
+        "route": "geen",
+        "K": 0.89,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:ccf717eed0": {
+        "kop": "Parameters 2027 voor omzetting recht van erfpacht naar vol eigendom",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:159c9608f9": {
+        "kop": "Tarievenbesluit rioolaansluitingen Zaanstad 2027",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:6f5157d149": {
+        "kop": "Verordening begraafrechten Zaanstad 2026",
+        "S": 0,
+        "route": "geen",
+        "K": 0.28,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:eb213103a6": {
+        "kop": "Verordening marktgeld Zaanstad 2026",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:872563344e": {
+        "kop": "Verordening op het beheer en het gebruik van de gemeentelijke begraafplaatsen gemeente Zaanstad 2023",
+        "S": 0,
+        "route": "geen",
+        "K": 0.9,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:bbac06af62": {
+        "kop": "Verordening precariobelasting Zaanstad 2026",
+        "S": 0,
+        "route": "geen",
+        "K": 0.28,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:ed48e71448": {
+        "kop": "Verordening reclamebelasting Zaanstad 2026",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:468e9c6b4f": {
+        "kop": "Verordening toeristenbelasting Zaanstad 2026",
+        "S": 0,
+        "route": "geen",
+        "K": 0.65,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:9142c633f6": {
+        "kop": "Verordening vermakelijkhedenretributie Zaanse Schans 2026",
+        "S": 0,
+        "route": "geen",
+        "K": 0.62,
+        "n": 0,
+        "bronnen": 0
+      },
+      "a:d7b466ad7f": {
+        "kop": "Spoedeisende bestuursdwang sluiting berging Badhuisstraat 13 a 12 te Koog aan de Zaan.",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/zuiderwoude-2026-12-24-793d5c": {
+        "kop": "Stroomstoring in Zuiderwoude",
+        "S": 0,
+        "route": "geen",
+        "K": 0.56,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://odnzkg.nl/nieuws/van-aanvraag-tot-show-zo-houden-we-vuurwerkshows-veilig/": {
+        "kop": "Van aanvraag tot show: zo houden we vuurwerkshows veilig",
+        "S": 0,
+        "route": "geen",
+        "K": 0.23,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://www.stroomstoringkaart.nl/storing/2026/zaandam-2026-12-24-90c065": {
+        "kop": "Stroomstoring in Zaandam",
+        "S": 0,
+        "route": "geen",
+        "K": 0.61,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-604284.html": {
+        "kop": "Melding graven bodem - Nabij Hyacintstraat 42 Koog aan de Zaan , 7 meter richting noorden",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
+        "n": 0,
+        "bronnen": 0
+      },
+      "n:https://zoek.officielebekendmakingen.nl/gmb-2026-605016.html": {
+        "kop": "Melding toepassen grond en baggerspecie - Nabij Marslaan 37 Krommenie , 17 meter richting zuiden",
+        "S": 0,
+        "route": "geen",
+        "K": 0.15,
         "n": 0,
         "bronnen": 0
       }
