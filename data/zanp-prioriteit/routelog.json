@@ -1,16 +1,16 @@
 {
-  "gegenereerdOp": "2026-12-25T13:31:48.787Z",
+  "gegenereerdOp": "2026-12-25T19:42:48.512Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 976,
-    "verhalen": 713,
-    "metMeerStukken": 123,
+    "stukken": 972,
+    "verhalen": 707,
+    "metMeerStukken": 124,
     "bijgesneden": 1,
     "teGroot": 0,
     "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 5,
+    "metRoute": 4,
     "nieuwRood": 0,
     "zonderDoel": 1,
     "routeRood": 4
@@ -20,9 +20,9 @@
       "id": "n:https://www.deorkaan.nl/de-38e-zaanse-fakkeloptocht-tegen-discriminatie/",
       "kop": "De 38e Zaanse fakkeloptocht tegen discriminatie",
       "meting": {
-        "stukken": 5,
+        "stukken": 6,
         "media": 3,
-        "mediaStukken": 5,
+        "mediaStukken": 6,
         "echo": 0,
         "onafhankelijk": 3,
         "dagen": 5,
@@ -71,6 +71,13 @@
           "datum": "2026-12-24T23:00:00.000Z",
           "type": null,
           "titel": "Fakkels tegen discriminatie door Krommenie en Wormerveer 🎥 / 📸"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/lichtjestocht-in-zaandam-voor-vrede-en-gelijkwaardigheid/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Lichtjestocht in Zaandam, voor ‘vrede en gelijkwaardigheid’"
         }
       ]
     },
@@ -159,50 +166,6 @@
           "datum": "2026-12-25T10:31:00.000Z",
           "type": null,
           "titel": "Tot twaalf jaar cel voor doodslag op Roemeense prostituee"
-        }
-      ]
-    },
-    {
-      "id": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/12389801-53e2-4322-a2c5-3e249b0d4e10",
-      "kop": "Kennisgeving wethouder Sahin: Herinrichting Dam en Damstraat",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-12-16T23:00:00.000Z",
-        "laatste": "2026-12-24T14:30:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 8 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Document/View/12389801-53e2-4322-a2c5-3e249b0d4e10",
-          "bron": "ibabs-collegeberichten",
-          "datum": "2026-12-16T23:00:00.000Z",
-          "type": null,
-          "titel": "Kennisgeving wethouder Sahin: Herinrichting Dam en Damstraat"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/herinrichting-damgebied-uitgesteld-tot-onbepaalde-tijd/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-17T23:00:00.000Z",
-          "type": null,
-          "titel": "Herinrichting Damgebied voor onbepaalde tijd uitgesteld"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/werk-damgebied-uitgesteld-wegens-ontbreken-aannemer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-24T14:30:00.000Z",
-          "type": null,
-          "titel": "Werk Damgebied uitgesteld wegens ontbreken aannemer"
         }
       ]
     },
@@ -1348,6 +1311,51 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
+      "kop": "Gewapende beroving bij verkoopafspraak in Krommenie",
+      "meting": {
+        "stukken": 4,
+        "media": 2,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 4,
+        "eerste": "2026-11-26T23:00:00.000Z",
+        "laatste": "2026-12-24T10:12:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-26T23:00:00.000Z",
+          "type": null,
+          "titel": "Gewapende beroving bij verkoopafspraak in Krommenie"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/112/gewapende-straatroof-serooskerkestraat-in-krommenie",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-27T09:22:00.000Z",
+          "type": "incident",
+          "titel": "Gewapende straatroof Serooskerkestraat in Krommenie"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/112/zaankanters-van-zestien-vast-voor-overvallen-en-een-straatroof",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-02T13:30:00.000Z",
+          "type": "incident",
+          "titel": "Zaankanters van zestien vast voor overvallen en een straatroof"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/112/verdachten-opgepakt-voor-runnen-bezorgservice-harddrugs",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-24T10:12:00.000Z",
+          "type": "incident",
+          "titel": "Verdachten opgepakt voor runnen 'bezorgservice' harddrugs"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.deorkaan.nl/twee-roltrappen-station-zaandam-stilgezet-na-ernstig-ongeval-in-amsterdam/",
       "kop": "Twee roltrappen Station Zaandam stilgezet na ernstig ongeval in Amsterdam",
       "meting": {
@@ -1521,44 +1529,6 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
-      "kop": "Gewapende beroving bij verkoopafspraak in Krommenie",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-26T23:00:00.000Z",
-        "laatste": "2026-12-02T13:30:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-26T23:00:00.000Z",
-          "type": null,
-          "titel": "Gewapende beroving bij verkoopafspraak in Krommenie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/112/gewapende-straatroof-serooskerkestraat-in-krommenie",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-27T09:22:00.000Z",
-          "type": "incident",
-          "titel": "Gewapende straatroof Serooskerkestraat in Krommenie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/112/zaankanters-van-zestien-vast-voor-overvallen-en-een-straatroof",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-02T13:30:00.000Z",
-          "type": "incident",
-          "titel": "Zaankanters van zestien vast voor overvallen en een straatroof"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/zaanstad-tegen-schiphol-plannen-stop-nachtvluchten/",
       "kop": "Zaanstad tegen Schiphol-plannen: stop nachtvluchten",
       "meting": {
@@ -1631,6 +1601,44 @@
           "datum": "2026-11-28T14:46:00.000Z",
           "type": null,
           "titel": "Brandweer blust tractor in loods aan Ringweg Zaandam"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
+      "kop": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-29T23:00:00.000Z",
+        "laatste": "2026-12-07T09:39:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/nog-een-bezwaar-tegen-verdwijnen-poller-eerst-de-veiligheid-regelen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-30T23:00:00.000Z",
+          "type": null,
+          "titel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/fietsersbond-vecht-weghalen-poller-czaar-peterstraat-aan",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-07T09:39:00.000Z",
+          "type": null,
+          "titel": "Fietsersbond vecht weghalen poller Czaar Peterstraat aan"
         }
       ]
     }
