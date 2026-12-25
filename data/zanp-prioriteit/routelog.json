@@ -1,21 +1,79 @@
 {
-  "gegenereerdOp": "2026-12-25T05:43:48.582Z",
+  "gegenereerdOp": "2026-12-25T13:31:48.787Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 969,
-    "verhalen": 712,
-    "metMeerStukken": 124,
+    "stukken": 976,
+    "verhalen": 713,
+    "metMeerStukken": 123,
     "bijgesneden": 1,
     "teGroot": 0,
-    "aiGevraagd": 22,
+    "aiGevraagd": 24,
     "aiBanden": 0,
-    "metRoute": 2,
+    "metRoute": 5,
     "nieuwRood": 0,
-    "zonderDoel": 2,
-    "routeRood": 5
+    "zonderDoel": 1,
+    "routeRood": 4
   },
   "verhalen": [
+    {
+      "id": "n:https://www.deorkaan.nl/de-38e-zaanse-fakkeloptocht-tegen-discriminatie/",
+      "kop": "De 38e Zaanse fakkeloptocht tegen discriminatie",
+      "meting": {
+        "stukken": 5,
+        "media": 3,
+        "mediaStukken": 5,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 5,
+        "eerste": "2026-12-16T23:00:00.000Z",
+        "laatste": "2026-12-24T23:00:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 8 dagen met stukken op 5 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/de-38e-zaanse-fakkeloptocht-tegen-discriminatie/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-16T23:00:00.000Z",
+          "type": null,
+          "titel": "De 38e Zaanse fakkeloptocht tegen discriminatie"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/agenda/genoeg-redenen-voor-jaarlijkse-fakkeloptocht-tegen-discriminatie",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-17T02:30:00.000Z",
+          "type": null,
+          "titel": "Genoeg redenen voor jaarlijkse fakkeloptocht tegen discriminatie"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fakkels-in-krommenie-lichtjes-in-zaandam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Fakkels in Krommenie, lichtjes in Zaandam…"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516056/fakkeloptocht-door-wormerveer-en-krommenie-op-kerstavond-vraagt-aandacht-voor-discriminatie-en-haat",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-20T08:07:00.000Z",
+          "type": null,
+          "titel": "Fakkeloptocht door Wormerveer en Krommenie op kerstavond vraagt aanda…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/fakkels-tegen-discriminatie-door-krommenie-en-wormerveer-%f0%9f%8e%a5-%f0%9f%93%b8/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-24T23:00:00.000Z",
+          "type": null,
+          "titel": "Fakkels tegen discriminatie door Krommenie en Wormerveer 🎥 / 📸"
+        }
+      ]
+    },
     {
       "id": "n:https://www.deorkaan.nl/kapper-dicht/",
       "kop": "Kapper dicht door drugs",
@@ -30,11 +88,6 @@
         "laatste": "2026-12-24T13:07:00.000Z"
       },
       "routes": [
-        {
-          "route": "brekend",
-          "reden": "Brekend: Kapperszaak bij Zuiddijk in Zaandam per direct dicht na vondst drugs, 2 bronnen in 1 uur (Rodi (Zaanstad), Zaanstad.nieuws.nl)",
-          "doel": null
-        },
         {
           "route": "breed",
           "reden": "Breed opgepikt: 3 media in 14 uur (De Orkaan, Rodi (Zaanstad), Zaanstad.nieuws.nl)",
@@ -62,6 +115,50 @@
           "datum": "2026-12-24T13:07:00.000Z",
           "type": null,
           "titel": "Zaandamse kapperszaak op slot gedraaid na drugsvondst"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-dood-ana-maria-fataal-ongeval-kleine-tocht/",
+      "kop": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-29T23:00:00.000Z",
+        "laatste": "2026-12-25T10:31:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 25 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-dood-ana-maria-fataal-ongeval-kleine-tocht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/om-eist-18-en-14-jaar-cel-voor-moord-op-ana-maria-in-zaandam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "OM eist 18 en 14 jaar cel voor moord op Ana Maria in Zaandam"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/tot-twaalf-jaar-cel-voor-doodslag-op-roemeense-prostituee",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-25T10:31:00.000Z",
+          "type": null,
+          "titel": "Tot twaalf jaar cel voor doodslag op Roemeense prostituee"
         }
       ]
     },
@@ -106,6 +203,50 @@
           "datum": "2026-12-24T14:30:00.000Z",
           "type": null,
           "titel": "Werk Damgebied uitgesteld wegens ontbreken aannemer"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-09-3d6640",
+      "kop": "Stroomstoring in Oostzaan",
+      "meting": {
+        "stukken": 3,
+        "media": 1,
+        "mediaStukken": 1,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-12-09T18:47:00.000Z",
+        "laatste": "2026-12-25T13:10:00.000Z"
+      },
+      "routes": [
+        {
+          "route": "vervolg",
+          "reden": "Vervolg: verhaal van 16 dagen met stukken op 3 dagen en een nieuw stuk",
+          "doel": null
+        }
+      ],
+      "leden": [
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-09-3d6640",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-09T18:47:00.000Z",
+          "type": null,
+          "titel": "Stroomstoring in Oostzaan"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/bromfietsster-zwaargewond-door-roodrijder-in-westzaan-automobiliste-krijgt-taakstraf/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-16T23:00:00.000Z",
+          "type": null,
+          "titel": "Bromfietsster zwaargewond door roodrijder in Westzaan: automobiliste…"
+        },
+        {
+          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-25-7b59e2",
+          "bron": "stroomstoringkaart",
+          "datum": "2026-12-25T13:10:00.000Z",
+          "type": "incident",
+          "titel": "Stroomstoring in Oostzaan"
         }
       ]
     },
@@ -613,44 +754,6 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/de-38e-zaanse-fakkeloptocht-tegen-discriminatie/",
-      "kop": "De 38e Zaanse fakkeloptocht tegen discriminatie",
-      "meting": {
-        "stukken": 3,
-        "media": 3,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-12-16T23:00:00.000Z",
-        "laatste": "2026-12-20T08:07:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/de-38e-zaanse-fakkeloptocht-tegen-discriminatie/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-16T23:00:00.000Z",
-          "type": null,
-          "titel": "De 38e Zaanse fakkeloptocht tegen discriminatie"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/agenda/genoeg-redenen-voor-jaarlijkse-fakkeloptocht-tegen-discriminatie",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-17T02:30:00.000Z",
-          "type": null,
-          "titel": "Genoeg redenen voor jaarlijkse fakkeloptocht tegen discriminatie"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516056/fakkeloptocht-door-wormerveer-en-krommenie-op-kerstavond-vraagt-aandacht-voor-discriminatie-en-haat",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-20T08:07:00.000Z",
-          "type": null,
-          "titel": "Fakkeloptocht door Wormerveer en Krommenie op kerstavond vraagt aanda…"
-        }
-      ]
-    },
-    {
       "id": "b:https://www.rodi.nl/zaanstad/nieuws/515969/twee-nieuwe-carillonklokken-worden-live-gegoten-op-de-burcht-in-zaandam",
       "kop": "Twee nieuwe carillonklokken worden live gegoten op De Burcht in Zaandam",
       "meting": {
@@ -1127,6 +1230,65 @@
       ]
     },
     {
+      "id": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
+      "kop": "Vraagtekens bij schimmige regels camperplaats Wormerveer",
+      "meting": {
+        "stukken": 6,
+        "media": 2,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 6,
+        "eerste": "2026-11-29T14:00:00.000Z",
+        "laatste": "2026-12-21T18:50:25.246Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-11-29T14:00:00.000Z",
+          "type": null,
+          "titel": "Vraagtekens bij schimmige regels camperplaats Wormerveer"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/handhaving-vindt-camperplaats-wormerveer-maar-waar-moeten-de-bewoners-heen/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-05T23:00:00.000Z",
+          "type": null,
+          "titel": "Handhaving bij Camperplaats Wormerveer, maar waar moeten bewoners hee…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/zeven-fracties-willen-af-van-camperplaats-in-wormerveer",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-15T14:36:00.000Z",
+          "type": null,
+          "titel": "Zeven fracties willen af van camperplaats in Wormerveer"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/98f4083d-2a25-43e6-a5ad-dd2916a5654a",
+          "bron": "zaanstad-moties",
+          "datum": "2026-12-18T17:39:01.083Z",
+          "type": null,
+          "titel": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/toerisme-speelt-geen-rol-bij-besluit-opheffing-camperplaats",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-20T11:28:00.000Z",
+          "type": null,
+          "titel": "Toerisme speelt geen rol bij besluit opheffing camperplaats"
+        },
+        {
+          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/ee09051a-fed6-4c5a-af70-ce895434cc3e",
+          "bron": "zaanstad-moties",
+          "datum": "2026-12-21T18:50:25.246Z",
+          "type": null,
+          "titel": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer"
+        }
+      ]
+    },
+    {
       "id": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/Gedeputeerde_Staten_willen_ontheffing_verlenen_voor_batterijopslag_in_Wijdewormer",
       "kop": "Gedeputeerde Staten willen ontheffing verlenen voor batterijopslag in Wijdewormer",
       "meting": {
@@ -1182,58 +1344,6 @@
           "datum": "2026-12-15T23:00:00.000Z",
           "type": null,
           "titel": "Megabatterij Wijdewormer stap dichterbij: raad unaniem akkoord"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
-      "kop": "Vraagtekens bij schimmige regels camperplaats Wormerveer",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 5,
-        "eerste": "2026-11-29T14:00:00.000Z",
-        "laatste": "2026-12-21T18:50:25.246Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/vraagtekens-bij-schimmige-regels-camperplaats-wormerveer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-29T14:00:00.000Z",
-          "type": null,
-          "titel": "Vraagtekens bij schimmige regels camperplaats Wormerveer"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/handhaving-vindt-camperplaats-wormerveer-maar-waar-moeten-de-bewoners-heen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-05T23:00:00.000Z",
-          "type": null,
-          "titel": "Handhaving bij Camperplaats Wormerveer, maar waar moeten bewoners hee…"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/zeven-fracties-willen-af-van-camperplaats-in-wormerveer",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-15T14:36:00.000Z",
-          "type": null,
-          "titel": "Zeven fracties willen af van camperplaats in Wormerveer"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/98f4083d-2a25-43e6-a5ad-dd2916a5654a",
-          "bron": "zaanstad-moties",
-          "datum": "2026-12-18T17:39:01.083Z",
-          "type": null,
-          "titel": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/ee09051a-fed6-4c5a-af70-ce895434cc3e",
-          "bron": "zaanstad-moties",
-          "datum": "2026-12-21T18:50:25.246Z",
-          "type": null,
-          "titel": "Motie aangenomen: Vreemd Opheffen camperplaats Wandelweg Wormerveer"
         }
       ]
     },
@@ -1521,82 +1631,6 @@
           "datum": "2026-11-28T14:46:00.000Z",
           "type": null,
           "titel": "Brandweer blust tractor in loods aan Ringweg Zaandam"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
-      "kop": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-29T23:00:00.000Z",
-        "laatste": "2026-12-07T09:39:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/nog-een-bezwaar-tegen-verdwijnen-poller-eerst-de-veiligheid-regelen/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-30T23:00:00.000Z",
-          "type": null,
-          "titel": "Buurtbewoonster: als poller verdwijnt moet Hogendijk echt veiliger"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/fietsersbond-vecht-weghalen-poller-czaar-peterstraat-aan",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-07T09:39:00.000Z",
-          "type": null,
-          "titel": "Fietsersbond vecht weghalen poller Czaar Peterstraat aan"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/ade-dreunt-na-sona-verkocht-meer-kaarten-dan-mocht/",
-      "kop": "ADE dreunt na: Sona verkocht meer kaarten dan mocht",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 2,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 3,
-        "eerste": "2026-12-05T23:00:00.000Z",
-        "laatste": "2026-12-15T16:41:23.423Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/ade-dreunt-na-sona-verkocht-meer-kaarten-dan-mocht/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-05T23:00:00.000Z",
-          "type": null,
-          "titel": "ADE dreunt na: Sona verkocht meer kaarten dan mocht"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vragen-over-gesjoemel-festivalorganisator-met-kaartverkoop",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-10T13:00:00.000Z",
-          "type": null,
-          "titel": "Vragen over gesjoemel festivalorganisator met kaartverkoop"
-        },
-        {
-          "k": "n:https://zaanstad.bestuurlijkeinformatie.nl/Reports/Item/a228fdfb-2484-4823-baab-682bcdf89953",
-          "bron": "zaanstad-schriftelijke-vragen",
-          "datum": "2026-12-15T16:41:23.423Z",
-          "type": null,
-          "titel": "Schriftelijke vragen: Artikel 51 vragen CDA - DZ kaartverkoop en veil…"
         }
       ]
     }
