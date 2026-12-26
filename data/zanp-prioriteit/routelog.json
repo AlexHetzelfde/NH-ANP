@@ -1,19 +1,19 @@
 {
-  "gegenereerdOp": "2026-12-26T05:38:50.341Z",
+  "gegenereerdOp": "2026-12-26T12:50:04.640Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 951,
-    "verhalen": 698,
-    "metMeerStukken": 117,
+    "stukken": 940,
+    "verhalen": 693,
+    "metMeerStukken": 112,
     "bijgesneden": 1,
     "teGroot": 0,
-    "aiGevraagd": 17,
+    "aiGevraagd": 16,
     "aiBanden": 0,
-    "metRoute": 3,
+    "metRoute": 2,
     "nieuwRood": 0,
     "zonderDoel": 1,
-    "routeRood": 4
+    "routeRood": 3
   },
   "verhalen": [
     {
@@ -57,50 +57,6 @@
           "datum": "2026-12-24T13:07:00.000Z",
           "type": null,
           "titel": "Zaandamse kapperszaak op slot gedraaid na drugsvondst"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-dood-ana-maria-fataal-ongeval-kleine-tocht/",
-      "kop": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-29T23:00:00.000Z",
-        "laatste": "2026-12-25T10:31:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "vervolg",
-          "reden": "Vervolg: verhaal van 25 dagen met stukken op 3 dagen en een nieuw stuk",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-dood-ana-maria-fataal-ongeval-kleine-tocht/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/om-eist-18-en-14-jaar-cel-voor-moord-op-ana-maria-in-zaandam/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-02T23:00:00.000Z",
-          "type": null,
-          "titel": "OM eist 18 en 14 jaar cel voor moord op Ana Maria in Zaandam"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/tot-twaalf-jaar-cel-voor-doodslag-op-roemeense-prostituee",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-25T10:31:00.000Z",
-          "type": null,
-          "titel": "Tot twaalf jaar cel voor doodslag op Roemeense prostituee"
         }
       ]
     },
@@ -260,65 +216,6 @@
           "datum": "2026-12-23T10:16:00.000Z",
           "type": null,
           "titel": "Even voorstellen: Raadslid op het Pluche - Merel Kingma"
-        }
-      ]
-    },
-    {
-      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
-      "kop": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam",
-      "meting": {
-        "stukken": 6,
-        "media": 3,
-        "mediaStukken": 6,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 4,
-        "eerste": "2026-11-26T12:00:00.000Z",
-        "laatste": "2026-12-22T16:37:59.934Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/oplevering-46-huurwoningen-parteon-anna-de-waalstraat-zaandam",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-26T12:00:00.000Z",
-          "type": null,
-          "titel": "Oplevering 46 huurwoningen Parteon Anna de Waalstraat Zaandam"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/dertig-sociale-huurwoningen-er-bij-aan-de-houthavenkade",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-03T10:19:00.000Z",
-          "type": null,
-          "titel": "Dertig sociale huurwoningen er bij aan de Houthavenkade"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514517/zaandam-krijgt-30-nieuwe-sociale-huurwoningen-voor-jongeren-en-starters-aan-houthavenkade",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-03T11:21:00.000Z",
-          "type": null,
-          "titel": "Zaandam krijgt 30 nieuwe sociale huurwoningen voor jongeren en starte…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/tien-sociale-starterswoningen-opgeleverd-in-oostzaan/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-18T23:00:00.000Z",
-          "type": null,
-          "titel": "Tien ‘sociale starterswoningen’ opgeleverd in Oostzaan"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/actueel/tien-nieuwe-sociale-gezinswoningen-voor-starters-in-oostzaan",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-22T02:47:00.000Z",
-          "type": null,
-          "titel": "Tien nieuwe sociale gezinswoningen voor starters in Oostzaan"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/eerste-woningen-zaam-mauritsstraat-zaandam-opleverd/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-22T16:37:59.934Z",
-          "type": null,
-          "titel": "Eerste woningen Zaam (Mauritsstraat, Zaandam) opgeleverd"
         }
       ]
     },
@@ -624,6 +521,51 @@
           "datum": "2026-12-03T16:08:00.000Z",
           "type": null,
           "titel": "Echtpaar met 22 koopwoningen en vastgoed van 3,5 miljoen moet sociale…"
+        }
+      ]
+    },
+    {
+      "id": "b:https://zaanstad.nieuws.nl/gemeente/dertig-sociale-huurwoningen-er-bij-aan-de-houthavenkade",
+      "kop": "Dertig sociale huurwoningen er bij aan de Houthavenkade",
+      "meting": {
+        "stukken": 4,
+        "media": 3,
+        "mediaStukken": 4,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 3,
+        "eerste": "2026-12-03T10:19:00.000Z",
+        "laatste": "2026-12-22T02:47:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/dertig-sociale-huurwoningen-er-bij-aan-de-houthavenkade",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-03T10:19:00.000Z",
+          "type": null,
+          "titel": "Dertig sociale huurwoningen er bij aan de Houthavenkade"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/514517/zaandam-krijgt-30-nieuwe-sociale-huurwoningen-voor-jongeren-en-starters-aan-houthavenkade",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-03T11:21:00.000Z",
+          "type": null,
+          "titel": "Zaandam krijgt 30 nieuwe sociale huurwoningen voor jongeren en starte…"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/tien-sociale-starterswoningen-opgeleverd-in-oostzaan/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-18T23:00:00.000Z",
+          "type": null,
+          "titel": "Tien ‘sociale starterswoningen’ opgeleverd in Oostzaan"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/actueel/tien-nieuwe-sociale-gezinswoningen-voor-starters-in-oostzaan",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-22T02:47:00.000Z",
+          "type": null,
+          "titel": "Tien nieuwe sociale gezinswoningen voor starters in Oostzaan"
         }
       ]
     },
@@ -1449,6 +1391,44 @@
           "datum": "2026-11-28T14:46:00.000Z",
           "type": null,
           "titel": "Brandweer blust tractor in loods aan Ringweg Zaandam"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-dood-ana-maria-fataal-ongeval-kleine-tocht/",
+      "kop": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-11-29T23:00:00.000Z",
+        "laatste": "2026-12-25T10:31:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-dood-ana-maria-fataal-ongeval-kleine-tocht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-11-29T23:00:00.000Z",
+          "type": null,
+          "titel": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/om-eist-18-en-14-jaar-cel-voor-moord-op-ana-maria-in-zaandam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "OM eist 18 en 14 jaar cel voor moord op Ana Maria in Zaandam"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/tot-twaalf-jaar-cel-voor-doodslag-op-roemeense-prostituee",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-25T10:31:00.000Z",
+          "type": null,
+          "titel": "Tot twaalf jaar cel voor doodslag op Roemeense prostituee"
         }
       ]
     },
