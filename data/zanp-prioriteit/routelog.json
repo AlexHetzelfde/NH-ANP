@@ -1,106 +1,76 @@
 {
-  "gegenereerdOp": "2026-12-26T12:50:04.640Z",
+  "gegenereerdOp": "2026-12-26T17:59:25.813Z",
   "modus": "schaduw",
   "stempel": "r1-d3346bca",
   "stats": {
-    "stukken": 940,
-    "verhalen": 693,
+    "stukken": 936,
+    "verhalen": 687,
     "metMeerStukken": 112,
     "bijgesneden": 1,
     "teGroot": 0,
-    "aiGevraagd": 16,
+    "aiGevraagd": 20,
     "aiBanden": 0,
-    "metRoute": 2,
+    "metRoute": 1,
     "nieuwRood": 0,
-    "zonderDoel": 1,
+    "zonderDoel": 0,
     "routeRood": 3
   },
   "verhalen": [
     {
-      "id": "n:https://www.deorkaan.nl/kapper-dicht/",
-      "kop": "Kapper dicht door drugs",
+      "id": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-dood-ana-maria-fataal-ongeval-kleine-tocht/",
+      "kop": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht",
       "meting": {
-        "stukken": 3,
-        "media": 3,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 3,
-        "dagen": 2,
-        "eerste": "2026-12-23T23:00:00.000Z",
-        "laatste": "2026-12-24T13:07:00.000Z"
-      },
-      "routes": [
-        {
-          "route": "breed",
-          "reden": "Breed opgepikt: 3 media in 14 uur (De Orkaan, Rodi (Zaanstad), Zaanstad.nieuws.nl)",
-          "doel": null
-        }
-      ],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/kapper-dicht/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-23T23:00:00.000Z",
-          "type": "incident",
-          "titel": "Kapper dicht door drugs"
-        },
-        {
-          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516721/kapperszaak-bij-zuiddijk-in-zaandam-per-direct-dicht-na-vondst-drugs",
-          "bron": "rodi-zaanstad",
-          "datum": "2026-12-24T12:47:00.000Z",
-          "type": null,
-          "titel": "Kapperszaak bij Zuiddijk in Zaandam per direct dicht na vondst drugs"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/zaandamse-kapperszaak-op-slot-gedraaid-na-drugsvondst",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-24T13:07:00.000Z",
-          "type": null,
-          "titel": "Zaandamse kapperszaak op slot gedraaid na drugsvondst"
-        }
-      ]
-    },
-    {
-      "id": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-09-3d6640",
-      "kop": "Stroomstoring in Oostzaan",
-      "meting": {
-        "stukken": 3,
-        "media": 1,
-        "mediaStukken": 1,
+        "stukken": 5,
+        "media": 2,
+        "mediaStukken": 5,
         "echo": 0,
         "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-12-09T18:47:00.000Z",
-        "laatste": "2026-12-25T13:10:00.000Z"
+        "dagen": 4,
+        "eerste": "2026-11-29T23:00:00.000Z",
+        "laatste": "2026-12-25T23:00:00.000Z"
       },
       "routes": [
         {
           "route": "vervolg",
-          "reden": "Vervolg: verhaal van 16 dagen met stukken op 3 dagen en een nieuw stuk",
+          "reden": "Vervolg: verhaal van 26 dagen met stukken op 4 dagen en een nieuw stuk",
           "doel": null
         }
       ],
       "leden": [
         {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-09-3d6640",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-09T18:47:00.000Z",
-          "type": null,
-          "titel": "Stroomstoring in Oostzaan"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/bromfietsster-zwaargewond-door-roodrijder-in-westzaan-automobiliste-krijgt-taakstraf/",
+          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-dood-ana-maria-fataal-ongeval-kleine-tocht/",
           "bron": "DeOrkaan",
-          "datum": "2026-12-16T23:00:00.000Z",
+          "datum": "2026-11-29T23:00:00.000Z",
           "type": null,
-          "titel": "Bromfietsster zwaargewond door roodrijder in Westzaan: automobiliste…"
+          "titel": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht"
         },
         {
-          "k": "n:https://www.stroomstoringkaart.nl/storing/2026/oostzaan-2026-12-25-7b59e2",
-          "bron": "stroomstoringkaart",
-          "datum": "2026-12-25T13:10:00.000Z",
-          "type": "incident",
-          "titel": "Stroomstoring in Oostzaan"
+          "k": "n:https://www.deorkaan.nl/om-eist-18-en-14-jaar-cel-voor-moord-op-ana-maria-in-zaandam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-02T23:00:00.000Z",
+          "type": null,
+          "titel": "OM eist 18 en 14 jaar cel voor moord op Ana Maria in Zaandam"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/eisen-tegen-drie-betrokkenen-bij-moord-in-zaandam-bekend",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-04T13:36:00.000Z",
+          "type": null,
+          "titel": "Eisen tegen drie betrokkenen bij moord in Zaandam bekend"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/tot-twaalf-jaar-cel-voor-doodslag-op-roemeense-prostituee",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-25T10:31:00.000Z",
+          "type": null,
+          "titel": "Tot twaalf jaar cel voor doodslag op Roemeense prostituee"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/twaalf-jaar-cel-voor-doodslag-ana-maria-in-zaandam/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-25T23:00:00.000Z",
+          "type": null,
+          "titel": "Twaalf jaar cel voor doodslag Ana Maria in Zaandam"
         }
       ]
     },
@@ -691,6 +661,44 @@
       ]
     },
     {
+      "id": "n:https://www.deorkaan.nl/kapper-dicht/",
+      "kop": "Kapper dicht door drugs",
+      "meting": {
+        "stukken": 3,
+        "media": 3,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 2,
+        "eerste": "2026-12-23T23:00:00.000Z",
+        "laatste": "2026-12-24T13:07:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.deorkaan.nl/kapper-dicht/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-23T23:00:00.000Z",
+          "type": "incident",
+          "titel": "Kapper dicht door drugs"
+        },
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/516721/kapperszaak-bij-zuiddijk-in-zaandam-per-direct-dicht-na-vondst-drugs",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-24T12:47:00.000Z",
+          "type": null,
+          "titel": "Kapperszaak bij Zuiddijk in Zaandam per direct dicht na vondst drugs"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/zaandamse-kapperszaak-op-slot-gedraaid-na-drugsvondst",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-24T13:07:00.000Z",
+          "type": null,
+          "titel": "Zaandamse kapperszaak op slot gedraaid na drugsvondst"
+        }
+      ]
+    },
+    {
       "id": "b:https://zaanstad.nieuws.nl/gemeente/rosa-en-dz-ongerust-over-gerommel-binnen-pact-zaandam-oost",
       "kop": "Rosa en DZ ongerust over gerommel binnen Pact Zaandam Oost",
       "meting": {
@@ -1049,58 +1057,6 @@
       ]
     },
     {
-      "id": "b:https://zaanstad.nieuws.nl/bedrijvigheid/nog-geen-aannemer-voor-bouw-parkeergarage-peperstraat",
-      "kop": "Nog geen aannemer voor bouw parkeergarage Peperstraat",
-      "meting": {
-        "stukken": 5,
-        "media": 2,
-        "mediaStukken": 5,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 5,
-        "eerste": "2026-11-26T13:00:00.000Z",
-        "laatste": "2026-12-22T23:00:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/nog-geen-aannemer-voor-bouw-parkeergarage-peperstraat",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-11-26T13:00:00.000Z",
-          "type": null,
-          "titel": "Nog geen aannemer voor bouw parkeergarage Peperstraat"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/opening-oostzijde-bij-peperstraat-weekje-uitgesteld/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-06T23:00:00.000Z",
-          "type": null,
-          "titel": "Opening Oostzijde bij Peperstraat weekje uitgesteld"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/kruising-peperstraat-oostzijde-weer-open/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-10T23:00:00.000Z",
-          "type": null,
-          "titel": "Kruising Peperstraat – Oostzijde weer open"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/creatieve-oplossing-schuin-oversteken-bij-savornin-lohmanstraat/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-12T23:00:00.000Z",
-          "type": null,
-          "titel": "Creatieve oplossing: schuin oversteken bij Savornin Lohmanstraat…"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/fietsersbond-bezorgd-over-nieuwe-verkeerssituatie-savornin-lohmanstraat/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-22T23:00:00.000Z",
-          "type": null,
-          "titel": "Fietsersbond bezorgd over nieuwe verkeerssituatie Savornin Lohmanstra…"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/gewapende-beroving-bij-verkoopafspraak-in-krommenie/",
       "kop": "Gewapende beroving bij verkoopafspraak in Krommenie",
       "meting": {
@@ -1395,44 +1351,6 @@
       ]
     },
     {
-      "id": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-dood-ana-maria-fataal-ongeval-kleine-tocht/",
-      "kop": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht",
-      "meting": {
-        "stukken": 3,
-        "media": 2,
-        "mediaStukken": 3,
-        "echo": 0,
-        "onafhankelijk": 2,
-        "dagen": 3,
-        "eerste": "2026-11-29T23:00:00.000Z",
-        "laatste": "2026-12-25T10:31:00.000Z"
-      },
-      "routes": [],
-      "leden": [
-        {
-          "k": "n:https://www.deorkaan.nl/zaans-voor-t-hekje-dood-ana-maria-fataal-ongeval-kleine-tocht/",
-          "bron": "DeOrkaan",
-          "datum": "2026-11-29T23:00:00.000Z",
-          "type": null,
-          "titel": "Zaans voor ’t hekje: dood Ana Maria & fataal ongeval Kleine Tocht"
-        },
-        {
-          "k": "n:https://www.deorkaan.nl/om-eist-18-en-14-jaar-cel-voor-moord-op-ana-maria-in-zaandam/",
-          "bron": "DeOrkaan",
-          "datum": "2026-12-02T23:00:00.000Z",
-          "type": null,
-          "titel": "OM eist 18 en 14 jaar cel voor moord op Ana Maria in Zaandam"
-        },
-        {
-          "k": "b:https://zaanstad.nieuws.nl/gemeente/tot-twaalf-jaar-cel-voor-doodslag-op-roemeense-prostituee",
-          "bron": "zaanstad-nieuws",
-          "datum": "2026-12-25T10:31:00.000Z",
-          "type": null,
-          "titel": "Tot twaalf jaar cel voor doodslag op Roemeense prostituee"
-        }
-      ]
-    },
-    {
       "id": "n:https://www.deorkaan.nl/zaanstad-wacht-bezwaarprocedure-niet-af-poller-definitief-gezakt/",
       "kop": "Zaanstad wacht bezwaarprocedure niet af: poller definitief gezakt",
       "meting": {
@@ -1543,6 +1461,82 @@
           "datum": "2026-12-20T23:00:00.000Z",
           "type": null,
           "titel": "Zaanse bijstandsschandpaal: vier mensen meldden zich na publicatie"
+        }
+      ]
+    },
+    {
+      "id": "b:https://www.rodi.nl/zaanstad/nieuws/515264/vishandel-plat-in-zaandam-krijgt-zeven-maanden-extra-we-blijven-positief",
+      "kop": "Vishandel Plat in Zaandam krijgt zeven maanden extra: ‘We blijven positief’",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 3,
+        "echo": 0,
+        "onafhankelijk": 2,
+        "dagen": 3,
+        "eerste": "2026-12-10T16:00:00.000Z",
+        "laatste": "2026-12-18T10:30:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "b:https://www.rodi.nl/zaanstad/nieuws/515264/vishandel-plat-in-zaandam-krijgt-zeven-maanden-extra-we-blijven-positief",
+          "bron": "rodi-zaanstad",
+          "datum": "2026-12-10T16:00:00.000Z",
+          "type": null,
+          "titel": "Vishandel Plat in Zaandam krijgt zeven maanden extra: ‘We blijven pos…"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vishandel-plat-voorlopig-veilig-op-huidige-plek-op-zuiderhout",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-12T12:00:00.000Z",
+          "type": null,
+          "titel": "Vishandel Plat voorlopig veilig op huidige plek op Zuiderhout"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/bedrijvigheid/vergunning-verleend-voor-vernieuwing-viskiosk-in-assendelft",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-18T10:30:00.000Z",
+          "type": null,
+          "titel": "Vergunning verleend voor vernieuwing viskiosk in Assendelft"
+        }
+      ]
+    },
+    {
+      "id": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
+      "kop": "38 rijksmonumenten ontvangen subsidie voor restauratie",
+      "meting": {
+        "stukken": 3,
+        "media": 2,
+        "mediaStukken": 2,
+        "echo": 0,
+        "onafhankelijk": 3,
+        "dagen": 1,
+        "eerste": "2026-12-14T09:58:20.000Z",
+        "laatste": "2026-12-14T23:00:00.000Z"
+      },
+      "routes": [],
+      "leden": [
+        {
+          "k": "n:https://www.noord-holland.nl/Actueel/Archief/2026/December_2026/38_rijksmonumenten_ontvangen_subsidie_voor_restauratie",
+          "bron": "nh-actueel",
+          "datum": "2026-12-14T09:58:20.000Z",
+          "type": null,
+          "titel": "38 rijksmonumenten ontvangen subsidie voor restauratie"
+        },
+        {
+          "k": "b:https://zaanstad.nieuws.nl/gemeente/geld-voor-restauratie-drie-kerken-en-raadhuis-zaandijk",
+          "bron": "zaanstad-nieuws",
+          "datum": "2026-12-14T11:00:00.000Z",
+          "type": null,
+          "titel": "Geld voor restauratie drie kerken en Raadhuis Zaandijk"
+        },
+        {
+          "k": "n:https://www.deorkaan.nl/half-miljoen-euro-voor-restauratie-voormalig-raadhuis-zaandijk/",
+          "bron": "DeOrkaan",
+          "datum": "2026-12-14T23:00:00.000Z",
+          "type": null,
+          "titel": "Half miljoen euro voor restauratie voormalig raadhuis Zaandijk"
         }
       ]
     }
